@@ -38488,6 +38488,31 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"CIEN E3999",
+    "course_title":"FIELDWORK",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17719",
+    "campus":null,
+    "class_id":"E3999-20271-001",
+    "course_subtitle":null,
+    "department":"Civil Engineering and Engineering Mechanics",
+    "department_code":"CIEN",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/CIEN\/E3999-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"1-1.5",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271CIEN3999E001",
+    "type":"FIELD WORK"
+  },
+  {
     "course_code":"CIEN E4011",
     "course_title":"BIG DATA IN TRANSPORTATION",
     "course_descr":null,
@@ -39058,6 +39083,33 @@
     "scheduled_days":"R",
     "section_key":"20271CIEN4258E001",
     "type":"LECTURE"
+  },
+  {
+    "course_code":"CIEN E4999",
+    "course_title":"FIELDWORK",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17720",
+    "campus":null,
+    "class_id":"E4999-20271-001",
+    "course_subtitle":null,
+    "department":"Civil Engineering and Engineering Mechanics",
+    "department_code":"CIEN",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/CIEN\/E4999-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Engineering:Graduate"
+    ],
+    "points":"1-2",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271CIEN4999E001",
+    "type":"INDEPENDENT"
   },
   {
     "course_code":"CIEN E9500",
@@ -61162,7 +61214,7 @@
     "course_code":"EECS E6895",
     "course_title":"TOPICS-INFORMATION PROCESSING",
     "course_descr":"Advanced topics spanning Electrical Engineering and Computer Science such as speech processing and recognition, image and multimedia content analysis, and other areas drawing on signal processing, information theory, machine learning, pattern recognition, and related topics. Content varies from year to year, and different topics rotate through the course numbers 6890 to 6899.\u00a0 Topic: Advanced Big Data Analytics.",
-    "instructor":null,
+    "instructor":"Ching-Yung Lin",
     "scheduled_time_start":"7:00pm",
     "scheduled_time_end":"9:30pm",
     "call_number":"16557",
@@ -61309,6 +61361,31 @@
     "scheduled_days":"W",
     "section_key":"20271EEEB6905G001",
     "type":"SEMINAR"
+  },
+  {
+    "course_code":"EEEB GU4105",
+    "course_title":"Intermediate Statistics for Ecology and",
+    "course_descr":null,
+    "instructor":"Steffen Foerster",
+    "scheduled_time_start":"6:10pm",
+    "scheduled_time_end":"8:00pm",
+    "call_number":"13950",
+    "campus":null,
+    "class_id":"W4105-20271-001",
+    "course_subtitle":"Intermed Stats-Ecology &",
+    "department":"Ecology, Evolution, and Environmental Biology",
+    "department_code":"EEEB",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/EEEB\/W4105-20271-001\/",
+    "location":"1015 EXT Schermerhorn Hall [SCH]",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"MW",
+    "section_key":"20271EEEB4105W001",
+    "type":"LECTURE"
   },
   {
     "course_code":"EEEB GU4110",
@@ -65134,7 +65211,7 @@
     "course_code":"ELEN E4314",
     "course_title":"COMMUNICATION CIRCUITS",
     "course_descr":"Principles of electronic circuits used in the generation, transmission, and reception of signal waveforms, as used in analog and digital communication systems. Nonlinearity and distortion; power amplifiers; tuned amplifiers; oscillators; multipliers and mixers; modulators and demodulators; phase-locked loops. An extensive design project is an integral part of the course.",
-    "instructor":null,
+    "instructor":"Emily Naviasky",
     "scheduled_time_start":"4:10pm",
     "scheduled_time_end":"6:40pm",
     "call_number":"17199",
@@ -67199,7 +67276,7 @@
     "course_code":"ELEN E6312",
     "course_title":"ADV ANALOG INTEGRATED CIRCUITS",
     "course_descr":"Integrated circuit device characteristics and models; temperature- and supply-independent biasing; IC operational amplifier analysis and design and their applications; feedback amplifiers, stability and frequency compensation techniques; noise in circuits and low-noise design; mismatch in circuits and low-offset design. Computer-aided analysis techniques are used in homework(s) or a design project.",
-    "instructor":null,
+    "instructor":"Harish Krishnaswamy",
     "scheduled_time_start":"4:10pm",
     "scheduled_time_end":"6:40pm",
     "call_number":"17067",
@@ -67305,7 +67382,7 @@
     "course_code":"ELEN E6414",
     "course_title":"PHOTONIC INTEGRATED CIRCUITS",
     "course_descr":"Photonic integrated circuits are important subsystem components for telecommunications, optically controlled radar, optical signal processing, and photonic local area networks. An introduction to the devices and the design of these circuits. Principle and modeling of dielectric waveguides (including silica on silicon and InP based materials), waveguide devices (simple and star couplers), and surface diffractive elements. Discussion of numerical techniques for modeling circuits, including beam propagation and finite difference codes, and design of other devices: optical isolators, demultiplexers.",
-    "instructor":null,
+    "instructor":"Michal Lipson",
     "scheduled_time_start":"4:10pm",
     "scheduled_time_end":"6:40pm",
     "call_number":"17198",
@@ -67385,13 +67462,13 @@
     "course_code":"ELEN E6771",
     "course_title":"TOPICS IN NETWORKING",
     "course_descr":"Further study of areas such as communication protocols and architectures, flow and congestion control in data networks, performance evaluation in integrated networks. Content varies from year to year, and different topics rotate through the course numbers 6770 to 6779.",
-    "instructor":null,
+    "instructor":"Doru Calin",
     "scheduled_time_start":"1:10pm",
     "scheduled_time_end":"3:40pm",
     "call_number":"16556",
     "campus":null,
     "class_id":"E6771-20271-001",
-    "course_subtitle":"5G&NxtG Programmable Ntwr",
+    "course_subtitle":"5G&6G\/NextGNetworksAIEra",
     "department":"Electrical Engineering",
     "department_code":"ELEN",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ELEN\/E6771-20271-001\/",
@@ -67592,7 +67669,7 @@
     "department":"Electrical Engineering",
     "department_code":"ELEN",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ELEN\/E6920-20271-001\/",
-    "location":null,
+    "location":"415 Schapiro [SCEP]",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Engineering:Graduate",
@@ -69324,7 +69401,7 @@
     "course_code":"ENGI E1102",
     "course_title":"THE ART OF ENGINEERING",
     "course_descr":"Bridge between the science-oriented, high school way of thinking and the engineering point of view. Fundamental concepts of math and science reviewed and re-framed in an engineering context; numerous examples of each concept drawn from all disciplines of engineering represented at Columbia. Non-technical issues of importance in professional engineering practice such as ethics, engineering project management, and societal impact. \nOnly open to Columbia Engineering first-year undergraduate students or second-year transfer students. Lab fee: $150.",
-    "instructor":null,
+    "instructor":"David G Vallancourt",
     "scheduled_time_start":"11:00am",
     "scheduled_time_end":"1:00pm",
     "call_number":"11526",
@@ -83638,7 +83715,7 @@
   },
   {
     "course_code":"FILM AF8310",
-    "course_title":"DIGITAL STORY TELLING II",
+    "course_title":"DIGITAL STORYTELLING II",
     "course_descr":null,
     "instructor":"Lance Weiler",
     "scheduled_time_start":"6:00pm",
@@ -83646,7 +83723,7 @@
     "call_number":"16548",
     "campus":null,
     "class_id":"R8310-20271-001",
-    "course_subtitle":null,
+    "course_subtitle":"DIGITAL STORY TELLING II",
     "department":"Film",
     "department_code":"FILM",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/FILM\/R8310-20271-001\/",
@@ -83665,7 +83742,7 @@
   },
   {
     "course_code":"FILM AF8316",
-    "course_title":"World-Building and Unbuilding",
+    "course_title":"Worldbuilding and Unbuilding",
     "course_descr":"What happens when we reject the classic hero\u2019s journey in favor of new myths? From folktales to franchises, this course from the Digital Storytelling Lab will explore transportive worlds and the methods used to create them. Collectively, we will deconstruct the idea that World-Building is a private practice and instead, uplift the notion that it is a creative tool to strengthen stories and expand ideas. As Author and activist Clarice Lispector writes: \u201cCreating isn't imagination, it's taking the great risk of grasping reality,\u201d but what happens when we use World-Building to shift the systems that govern our reality?\n  \nLeveraging storytelling techniques of Alternate Reality Games (ARGs) and Role Playing Games (RPGs), we will collectively build a world that transcends the classroom and moves into the outside world, ultimately bringing participants together to tackle complex issues and redefine solo authorship as a collaborative space. This course culminates in the collective experience of each other\u2019s worlds and the Alternate Reality experiences therein. There are no prerequisites for this course.",
     "instructor":null,
     "scheduled_time_start":"6:00pm",
@@ -97199,6 +97276,31 @@
     "type":"LANGUAGE"
   },
   {
+    "course_code":"HNUT GR6207",
+    "course_title":"Mechanisms of Metabolic Disease",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17703",
+    "campus":null,
+    "class_id":"G6207-20271-001",
+    "course_subtitle":"Mechs of Metabolic Diseas",
+    "department":"Human Nutrition, Institute of",
+    "department_code":"HNUT",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/HNUT\/G6207-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271HNUT6207G001",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"HNUT N6225",
     "course_title":"Lifestyle Medicine",
     "course_descr":"Lifestyle medicine is an area of medicine focusing on lifestyle modification for prevention and treatment of chronic illness.\u00a0\u00a0The course aims to describe the practice of lifestyle medicine and evidence-based understanding of 6 key principles of lifestyle medicine, including nutrition, physical activity, stress management, sleep, social connection and risk avoidance. Through the course students will learn the evidence behind the 6 principles and how to apply them in a clinical encounter. Each module will begin with asynchronous pre-class work, followed by a synchronous didactic lecture and interactive workshop, and then concluded with post-class homework on the topic.",
@@ -108314,8 +108416,8 @@
     "course_title":"ADVANCED TOPICS IN IEOR",
     "course_descr":null,
     "instructor":"Tianyi Lin",
-    "scheduled_time_start":"1:10pm",
-    "scheduled_time_end":"2:25pm",
+    "scheduled_time_start":"5:40pm",
+    "scheduled_time_end":"8:10pm",
     "call_number":"12853",
     "campus":null,
     "class_id":"E8100-20271-002",
@@ -108323,14 +108425,14 @@
     "department":"Industrial Engineering and Operations Research",
     "department_code":"IEOR",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/IEOR\/E8100-20271-002\/",
-    "location":"337 Seeley W. Mudd Building, Tuesday 5:40pm-8:10pm",
+    "location":"103 Knox Hall",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"3",
     "prerequisites":[
 
     ],
-    "scheduled_days":"MW",
+    "scheduled_days":"T",
     "section_key":"20271IEOR8100E002",
     "type":"LECTURE"
   },
@@ -127459,8 +127561,8 @@
     "course_title":"INTERMEDIATE SANSKRIT II",
     "course_descr":"Reading and grammatical analysis of a literary text, chosen from the dramatic and narrative tradition. No P\/D\/F or R credit is allowed for this class.",
     "instructor":null,
-    "scheduled_time_start":"10:10am",
-    "scheduled_time_end":"12:00pm",
+    "scheduled_time_start":"2:10pm",
+    "scheduled_time_end":"4:00pm",
     "call_number":"13579",
     "campus":null,
     "class_id":"W2402-20271-001",
@@ -127468,7 +127570,7 @@
     "department":"Middle Eastern, South Asian and African Studies",
     "department_code":"MDES",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/MDES\/W2402-20271-001\/",
-    "location":"101 Knox Hall",
+    "location":null,
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"4",
@@ -141261,6 +141363,31 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"NURS N5800",
+    "course_title":"Topics in Nursing Practice",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17708",
+    "campus":null,
+    "class_id":"N5800-20271-D02",
+    "course_subtitle":"TOPICS IN NURSING PRACTIC",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N5800-20271-D02\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271NURS5800ND02",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"NURS N5950",
     "course_title":"Nursing Leadership and Management",
     "course_descr":"This course prepares students to integrate leadership and management competencies into their professional nursing practice.\u00a0Through critical analysis of leadership theories and application of systems-thinking, students strengthen their ability to lead interprofessional teams, manage resources, and advocate for\u00a0optimal\u00a0patient and organizational outcomes in complex care environments.\u00a0The course emphasizes the development of professional identity, ethical leadership, communication, and collaboration across the care continuum.",
@@ -141865,6 +141992,33 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"NURS N6890",
+    "course_title":"Principles and Practice of Oncology II:",
+    "course_descr":null,
+    "instructor":"Shanelly Singh",
+    "scheduled_time_start":"6:00pm",
+    "scheduled_time_end":"7:50pm",
+    "call_number":"17709",
+    "campus":null,
+    "class_id":"N6890-20271-D01",
+    "course_subtitle":"PRIN & PRACTICE OF ONCOLO",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N6890-20271-D01\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":[
+      "Nursing"
+    ],
+    "points":"2",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"M",
+    "section_key":"20271NURS6890ND01",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"NURS N7002",
     "course_title":"Advanced Physiology and Pathophysiology",
     "course_descr":"This course is the second of two sequential courses that provide an in-depth exploration of human physiology and pathophysiology, with an emphasis on the relationship between health and the alterations leading to disease. Students will focus on the etiology, pathogenic mechanisms, clinical features, and therapeutic interventions of commonly occurring diseases manifesting in specific physiologic processes or organ systems.",
@@ -142199,7 +142353,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":"M",
+    "scheduled_days":"W",
     "section_key":"20271NURS8144N001",
     "type":"SEMINAR"
   },
@@ -142229,6 +142383,87 @@
     "scheduled_days":null,
     "section_key":"20271NURS8145N001",
     "type":"CLINIC"
+  },
+  {
+    "course_code":"NURS N8195",
+    "course_title":"Diagnosis and Management of Acute & Crit",
+    "course_descr":null,
+    "instructor":"Leon Chen",
+    "scheduled_time_start":"9:00am",
+    "scheduled_time_end":"11:50am",
+    "call_number":"17710",
+    "campus":null,
+    "class_id":"N8195-20271-001",
+    "course_subtitle":"DX & MGMT ACUT CRIT ILLNE",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N8195-20271-001\/",
+    "location":"LL201 Armand Hammer Health Sciences Center",
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Nursing"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"M",
+    "section_key":"20271NURS8195N001",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"NURS N8230",
+    "course_title":"PRINCIPLES AND PRACTICE OF NURSE ANESTHE",
+    "course_descr":null,
+    "instructor":"Maribeth L Massie",
+    "scheduled_time_start":"9:00am",
+    "scheduled_time_end":"11:50am",
+    "call_number":"17711",
+    "campus":null,
+    "class_id":"N8230-20271-001",
+    "course_subtitle":"PRIN & PRACTICE OF NURS A",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N8230-20271-001\/",
+    "location":"305 Armand Hammer Health Sciences Center",
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Nursing"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"W",
+    "section_key":"20271NURS8230N001",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"NURS N8231",
+    "course_title":"PRINCIPLES AND PRACTICE OF NURSE ANESTHE",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17712",
+    "campus":null,
+    "class_id":"N8231-20271-001",
+    "course_subtitle":"PRIN & PRAC NURS ANES LAB",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N8231-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Nursing"
+    ],
+    "points":"2",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271NURS8231N001",
+    "type":"LABORATORY"
   },
   {
     "course_code":"NURS N8245",
@@ -142415,6 +142650,60 @@
     ],
     "scheduled_days":"W",
     "section_key":"20271NURS8479N001",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"NURS N8481",
+    "course_title":"Intrapartum: Clinical",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17713",
+    "campus":null,
+    "class_id":"N8481-20271-001",
+    "course_subtitle":"INTRAPARTUM CLINICAL",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N8481-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Nursing"
+    ],
+    "points":"4",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271NURS8481N001",
+    "type":"CLINIC"
+  },
+  {
+    "course_code":"NURS N8484",
+    "course_title":"Midwifery Clinical Competency Skills II",
+    "course_descr":null,
+    "instructor":"Rebekah L Ruppe",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17714",
+    "campus":null,
+    "class_id":"N8484-20271-001",
+    "course_subtitle":"MIDWIFE CLIN COMPETNCY SK",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N8484-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Nursing"
+    ],
+    "points":"2",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271NURS8484N001",
     "type":"LECTURE"
   },
   {
@@ -142961,6 +143250,33 @@
     "type":"CLINIC"
   },
   {
+    "course_code":"NURS N8751",
+    "course_title":"Practicum for Cancer Symptom Management",
+    "course_descr":null,
+    "instructor":"Shanelly Singh",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17718",
+    "campus":null,
+    "class_id":"N8751-20271-001",
+    "course_subtitle":"PRAC FOR CANCER SYMPTOM M",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N8751-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Nursing"
+    ],
+    "points":"1",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271NURS8751N001",
+    "type":"CLINIC"
+  },
+  {
     "course_code":"NURS N8821",
     "course_title":"Clinical Seminar in Adult-Gerontology Ac",
     "course_descr":"Clinical Seminar in Adult-Gerontology Acute Care is designed to provide the AG-ACNP student an academic environment in which the students share their practicum experience and present case studies and journal articles for discussion with their peers. In this scholarly forum, the students are expected to present selected cases from their practicum in an organized format. The students are expected to facilitate a class dialogue and offer appropriate references.",
@@ -143067,6 +143383,33 @@
     "scheduled_days":"M",
     "section_key":"20271NURS8861N001",
     "type":"LECTURE"
+  },
+  {
+    "course_code":"NURS N8868",
+    "course_title":"Anesthesia Crisis Resource Management (A",
+    "course_descr":null,
+    "instructor":"Christian Cansino",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17715",
+    "campus":null,
+    "class_id":"N8868-20271-001",
+    "course_subtitle":"ANES CRISIS RES MGMT (ACR",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N8868-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Nursing"
+    ],
+    "points":"1",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271NURS8868N001",
+    "type":"SIMULATIONS"
   },
   {
     "course_code":"NURS N8871",
@@ -143607,6 +143950,60 @@
     "scheduled_days":null,
     "section_key":"20271NURS9290ND01",
     "type":"ONLINE COURS"
+  },
+  {
+    "course_code":"NURS N9355",
+    "course_title":"Quantitative Research and Design",
+    "course_descr":null,
+    "instructor":"Veronica Barcelona",
+    "scheduled_time_start":"9:00am",
+    "scheduled_time_end":"11:50am",
+    "call_number":"17717",
+    "campus":null,
+    "class_id":"N9355-20271-001",
+    "course_subtitle":"QUANTITATIVE RESCH & DESG",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N9355-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Nursing"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"R",
+    "section_key":"20271NURS9355N001",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"NURS N9359",
+    "course_title":"Measurement in Nursing Research",
+    "course_descr":null,
+    "instructor":"Jean-Marie Bruzzese",
+    "scheduled_time_start":"9:00am",
+    "scheduled_time_end":"11:50am",
+    "call_number":"17716",
+    "campus":null,
+    "class_id":"N9359-20271-001",
+    "course_subtitle":"MEASUREMENT IN NURS RESEA",
+    "department":"Nursing",
+    "department_code":"NURS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N9359-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Nursing"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"R",
+    "section_key":"20271NURS9359N001",
+    "type":"LECTURE"
   },
   {
     "course_code":"NURS N9405",
@@ -147150,7 +147547,7 @@
     "department":"Industrial Engineering and Operations Research",
     "department_code":"ORCS",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ORCS\/E4529-20271-001\/",
-    "location":"402 Chandler, Tuesday Thursday 10:10am-11:25am",
+    "location":"614 Schermerhorn Hall [SCH]",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Engineering:Graduate"
@@ -147159,7 +147556,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":"MW",
+    "scheduled_days":"TR",
     "section_key":"20271ORCS4529E001",
     "type":"LECTURE"
   },
@@ -166905,7 +167302,7 @@
     "department":"Psychology",
     "department_code":"PSYC",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/PSYC\/G4645-20271-001\/",
-    "location":"200B Schermerhorn Hall [SCH]",
+    "location":null,
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
@@ -195511,7 +195908,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/Q8301-20271-001\/",
-    "location":"825 Seeley W. Mudd Building",
+    "location":"325 Pupin Laboratories",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"3",
@@ -195685,7 +196082,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/W4003-20271-003\/",
-    "location":null,
+    "location":"C01 Knox Hall",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"0",
@@ -195793,7 +196190,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/W4004-20271-001\/",
-    "location":null,
+    "location":"414 Pupin Laboratories",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"0",
@@ -197162,7 +197559,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/W1202-20271-001\/",
-    "location":null,
+    "location":"C01 Knox Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
@@ -197255,7 +197652,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/W1202-20271-004\/",
-    "location":null,
+    "location":"602 Northwest Corner Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
@@ -197286,7 +197683,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/W1202-20271-005\/",
-    "location":null,
+    "location":"602 Northwest Corner Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
@@ -197344,7 +197741,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/W2002-20271-002\/",
-    "location":null,
+    "location":"417 Mathematics Building",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"0",
