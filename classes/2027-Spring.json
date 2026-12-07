@@ -12230,7 +12230,7 @@
     "course_code":"ARCH A4102",
     "course_title":"CORE STUDIO II - TUTORIAL",
     "course_descr":null,
-    "instructor":"Farah Alkhoury",
+    "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
     "call_number":"15089",
@@ -12257,7 +12257,7 @@
     "course_code":"ARCH A4102",
     "course_title":"CORE STUDIO II - TUTORIAL",
     "course_descr":null,
-    "instructor":null,
+    "instructor":"Michael Wang",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
     "call_number":"15090",
@@ -12284,7 +12284,7 @@
     "course_code":"ARCH A4102",
     "course_title":"CORE STUDIO II - TUTORIAL",
     "course_descr":null,
-    "instructor":null,
+    "instructor":"Kaja Kuehl",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
     "call_number":"15091",
@@ -12311,7 +12311,7 @@
     "course_code":"ARCH A4102",
     "course_title":"CORE STUDIO II - TUTORIAL",
     "course_descr":null,
-    "instructor":null,
+    "instructor":"Feifei Zhou",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
     "call_number":"15092",
@@ -12554,7 +12554,7 @@
     "course_code":"ARCH A4104",
     "course_title":"ADV STUDIO IV - TUTORIAL",
     "course_descr":null,
-    "instructor":null,
+    "instructor":"Christoph Kumpusch",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
     "call_number":"15580",
@@ -13092,15 +13092,15 @@
   },
   {
     "course_code":"ARCH A4155",
-    "course_title":"LIVING LABORATORY",
+    "course_title":"COPYCATS + PAPERCUTS: ON IMAGING + SELF",
     "course_descr":null,
-    "instructor":null,
+    "instructor":"Jelisa Blumberg",
     "scheduled_time_start":"9:00am",
     "scheduled_time_end":"11:00am",
     "call_number":"15740",
     "campus":null,
     "class_id":"A4155-20271-001",
-    "course_subtitle":null,
+    "course_subtitle":"COPYCATS + PAPERCUTS",
     "department":"Architecture, Planning and Preservation",
     "department_code":"ARCH",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ARCH\/A4155-20271-001\/",
@@ -13227,7 +13227,7 @@
     "course_code":"ARCH A4169",
     "course_title":"GHOSTSCAPING THE CITY: Counter-Mapping,",
     "course_descr":null,
-    "instructor":null,
+    "instructor":"Oscar A Mayorga Caballero",
     "scheduled_time_start":"9:00am",
     "scheduled_time_end":"11:00am",
     "call_number":"15742",
@@ -13459,6 +13459,33 @@
     "scheduled_days":"F",
     "section_key":"20271ARCH4407A001",
     "type":"LECTURE"
+  },
+  {
+    "course_code":"ARCH A4427",
+    "course_title":"ARCH APROPOS ART",
+    "course_descr":null,
+    "instructor":"Dimitra Tsachrelia",
+    "scheduled_time_start":"11:00am",
+    "scheduled_time_end":"1:00pm",
+    "call_number":"15598",
+    "campus":null,
+    "class_id":"A4427-20271-001",
+    "course_subtitle":null,
+    "department":"Architecture, Planning and Preservation",
+    "department_code":"ARCH",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ARCH\/A4427-20271-001\/",
+    "location":"600 Avery Hall",
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Architecture"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"R",
+    "section_key":"20271ARCH4427A001",
+    "type":"SEMINAR"
   },
   {
     "course_code":"ARCH A4432",
@@ -45906,6 +45933,33 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"COMS E6156",
+    "course_title":"TOPICS IN SOFTWARE ENGINEERING",
+    "course_descr":null,
+    "instructor":"Gail E Kaiser",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17878",
+    "campus":null,
+    "class_id":"E6156-20271-V01",
+    "course_subtitle":"TOPICS IN SOFTWARE ENGINE",
+    "department":"Video Network",
+    "department_code":"COMS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/COMS\/E6156-20271-V01\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":[
+      "Engineering:Graduate"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271COMS6156EV01",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"COMS E6178",
     "course_title":"Human-Computer Interaction",
     "course_descr":"Human\u2013computer interaction (HCI) studies (1) what computers are used for, (2) how people interact with computers, and (3) how either of those should change in the future. Topics include ubiquitous computing, mobile health, interaction techniques, social computing, mixed reality, accessibility, and ethics. Activities include readings, presentations, and discussions of research papers. Substantial HCI research project required.",
@@ -60587,7 +60641,7 @@
     "department":"Economics",
     "department_code":"ECON",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ECON\/W3412-20271-002\/",
-    "location":"301 Uris Hall",
+    "location":"203 Mathematics Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Barnard College",
@@ -85507,6 +85561,36 @@
     "type":"SEMINAR"
   },
   {
+    "course_code":"FILM GU4935",
+    "course_title":"What is Film Programming?",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":"10:10am",
+    "scheduled_time_end":"12:40pm",
+    "call_number":"17877",
+    "campus":null,
+    "class_id":"W4935-20271-001",
+    "course_subtitle":null,
+    "department":"Film",
+    "department_code":"FILM",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/FILM\/W4935-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Columbia College",
+      "GSAS",
+      "General Studies",
+      "Schools of the Arts"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"F",
+    "section_key":"20271FILM4935W001",
+    "type":"SEMINAR"
+  },
+  {
     "course_code":"FILM GU4953",
     "course_title":"Reality Television",
     "course_descr":"This course focuses on the origins, form, and social relevance of reality television. Specifically, the course will examine the industrial, economic, and ideological underpinnings of reality television to gesture toward larger themes about the evolution of television from the 1950s through the present, and the relationship between television and American culture and society. To this end, the class lectures, screenings, and discussions will emphasize (but are not limited to) topic of race, gender, sexuality, and class.",
@@ -85584,6 +85668,38 @@
     "scheduled_days":"F",
     "section_key":"20271FILM4956W002",
     "type":"DISCUSSION"
+  },
+  {
+    "course_code":"FILM GU4960",
+    "course_title":"Making Art through a Scholarly Lens",
+    "course_descr":null,
+    "instructor":"Behrang M Garakani",
+    "scheduled_time_start":"6:10pm",
+    "scheduled_time_end":"8:40pm",
+    "call_number":"17879",
+    "campus":null,
+    "class_id":"W4960-20271-001",
+    "course_subtitle":"Making Art through a Scho",
+    "department":"Film",
+    "department_code":"FILM",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/FILM\/W4960-20271-001\/",
+    "location":"504 Dodge Hall",
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Columbia College",
+      "Engineering:Undergraduate",
+      "GSAS",
+      "General Studies",
+      "Professional Studies",
+      "Schools of the Arts"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"W",
+    "section_key":"20271FILM4960W001",
+    "type":"WORKSHOP"
   },
   {
     "course_code":"FILM UN1000",
@@ -107677,6 +107793,33 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"IEOR E4601",
+    "course_title":"DYNAMIC PRICING\/REVENUE MGMT",
+    "course_descr":null,
+    "instructor":"Vineet Goyal",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17880",
+    "campus":null,
+    "class_id":"E4601-20271-V01",
+    "course_subtitle":"DYNAMIC PRICING\/REVENUE M",
+    "department":"Video Network",
+    "department_code":"IEOR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/IEOR\/E4601-20271-V01\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":[
+      "Engineering:Graduate"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271IEOR4601EV01",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"IEOR E4630",
     "course_title":"ASSET ALLOCATION",
     "course_descr":"Models for pricing and hedging equity, fixed-income, credit-derivative securities, standard tools for hedging and risk management, models and theoretical foundations for pricing equity options (standard European, American equity options, Asian options), standard Black-Scholes model (with multiasset extension), asset allocation, portfolio optimization, investments over longtime horizons, and pricing of fixed-income derivatives (Ho-Lee, Black-Derman-Toy, Heath-Jarrow-Morton interest rate model).",
@@ -108176,6 +108319,33 @@
     ],
     "scheduled_days":"T",
     "section_key":"20271IEOR4733E001",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"IEOR E4733",
+    "course_title":"ALGORITHMIC TRADING",
+    "course_descr":null,
+    "instructor":"Charles Pehlivanian",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17881",
+    "campus":null,
+    "class_id":"E4733-20271-V01",
+    "course_subtitle":null,
+    "department":"Video Network",
+    "department_code":"IEOR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/IEOR\/E4733-20271-V01\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":[
+      "Engineering:Graduate"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271IEOR4733EV01",
     "type":"LECTURE"
   },
   {
@@ -141201,6 +141371,33 @@
     "scheduled_days":null,
     "section_key":"20271NOPM5995KD01",
     "type":"PRACTICA"
+  },
+  {
+    "course_code":"NOPM PS5997",
+    "course_title":"NONPROFIT INDEPENDENT STUDY",
+    "course_descr":null,
+    "instructor":"Erwin Vincent S de Leon",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17876",
+    "campus":null,
+    "class_id":"K5997-20271-D01",
+    "course_subtitle":"NONPROFIT INDEPENDENT STU",
+    "department":"Non Profit Management",
+    "department_code":"NOPM",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NOPM\/K5997-20271-D01\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":[
+      "Professional Studies"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271NOPM5997KD01",
+    "type":"INDEPENDENT"
   },
   {
     "course_code":"NSBV BC1001",
@@ -197391,7 +197588,7 @@
     "department":"Sports Management",
     "department_code":"SPRT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SPRT\/K5220-20271-001\/",
-    "location":"212A Lewisohn Hall",
+    "location":"606 Martin Luther King Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Professional Studies"
@@ -204368,8 +204565,8 @@
     "course_title":"CREATING A PLAY II",
     "course_descr":"The Spring Semester will provide the opportunity for each student to hone their play through further drafts into a finished work.\u00a0 Students will serve as dramaturges for each other. \u00a0The semester will end with presentations of the completed plays.\u00a0 Each presentation is the responsibility of the author and their dramaturge.",
     "instructor":"Leslie Ayvazian",
-    "scheduled_time_start":"9:30am",
-    "scheduled_time_end":"12:20pm",
+    "scheduled_time_start":"10:00am",
+    "scheduled_time_end":"12:50pm",
     "call_number":"14700",
     "campus":null,
     "class_id":"R6415-20271-001",
@@ -204377,7 +204574,7 @@
     "department":"Theatre Arts",
     "department_code":"THEA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/THEA\/R6415-20271-001\/",
-    "location":"603 Dodge Hall",
+    "location":"605 Dodge Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Schools of the Arts"
@@ -204386,7 +204583,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":"W",
+    "scheduled_days":"R",
     "section_key":"20271THEA6415R001",
     "type":"WORKSHOP"
   },
