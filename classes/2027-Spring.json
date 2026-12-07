@@ -90626,7 +90626,7 @@
     "department":"French",
     "department_code":"FREN",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/FREN\/W1102-20271-008\/",
-    "location":null,
+    "location":"502 Northwest Corner Building",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"4",
@@ -136584,6 +136584,33 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"MSAE E4102",
+    "course_title":"SYNTHESIS & PROCESSING OF MATERIALS",
+    "course_descr":null,
+    "instructor":"James Im",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17882",
+    "campus":null,
+    "class_id":"E4102-20271-V01",
+    "course_subtitle":"SYNTHESIS & PROCESSING OF",
+    "department":"Video Network",
+    "department_code":"MSAE",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/MSAE\/E4102-20271-V01\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":[
+      "Engineering:Graduate"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271MSAE4102EV01",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"MSAE E4201",
     "course_title":"MATERIALS THERMODYN\/PHASE DIAG",
     "course_descr":"Review of laws of thermodynamics, thermodynamic variables and relations, free energies and equilibrium in thermodynamic system. Statistical thermodynamics. Unary, binary, and ternary phase diagrams, compounds and intermediate phases, solid solutions and Hume-Rothery rules, relationship between phase diagrams and metastability, defects in crystals. Thermodynamics of surfaces and interfaces, effect of particle size on phase equilibria, adsorption isotherms, grain boundaries, surface energy, electrochemistry, statistical mechanics.",
@@ -136638,6 +136665,33 @@
     ],
     "scheduled_days":"W",
     "section_key":"20271MSAE4202E001",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"MSAE E4202",
+    "course_title":"KINETICS OF TRANSFORMATIONS",
+    "course_descr":null,
+    "instructor":"James Im",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17883",
+    "campus":null,
+    "class_id":"E4202-20271-V01",
+    "course_subtitle":"KINETICS OF TRANSFORMATIO",
+    "department":"Video Network",
+    "department_code":"MSAE",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/MSAE\/E4202-20271-V01\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":[
+      "Engineering:Graduate"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271MSAE4202EV01",
     "type":"LECTURE"
   },
   {
