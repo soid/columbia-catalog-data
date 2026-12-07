@@ -23493,7 +23493,7 @@
     "department":"Biomedical Engineering",
     "department_code":"BMEN",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/BMEN\/E6003-20271-001\/",
-    "location":null,
+    "location":"614 Schermerhorn Hall [SCH]",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"3",
@@ -49534,6 +49534,31 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"DGOR D9008",
+    "course_title":"Oral Pathology",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17868",
+    "campus":null,
+    "class_id":"D9008-20271-001",
+    "course_subtitle":null,
+    "department":"Oral Science",
+    "department_code":"DGOR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/DGOR\/D9008-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271DGOR9008D001",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"DGOR D9009",
     "course_title":"Data Science for Clinicians",
     "course_descr":"This course introduces students to the use of clinical data in oral health research. Students follow a synthetic extraction case from Epic documentation through a TRAC request, analyst consultation, review of the returned extract, and communication of findings. Lecture 8 is provisional and considers how students could apply these skills to an AI-generated answer.",
@@ -55185,7 +55210,7 @@
     "department":"Earth and Environmental Engineering",
     "department_code":"EAEE",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/EAEE\/E4002-20271-001\/",
-    "location":"614 Schermerhorn Hall [SCH]",
+    "location":"310 Fayerweather",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"3",
@@ -64755,35 +64780,6 @@
     "type":"LECTURE"
   },
   {
-    "course_code":"ELEN E3401",
-    "course_title":"ELECTROMAGNETICS",
-    "course_descr":"Basic field concepts. Interaction of time-varying electromagnetic fields. Field calculation of lumped circuit parameters. Transition from electrostatic to quasistatic and electromagnetic regimes. Transmission lines. Energy transfer, dissipation, and storage. Waveguides. Radiation.",
-    "instructor":"Keren Bergman",
-    "scheduled_time_start":"12:00pm",
-    "scheduled_time_end":"2:00pm",
-    "call_number":"13572",
-    "campus":null,
-    "class_id":"E3401-20271-R01",
-    "course_subtitle":null,
-    "department":"Electrical Engineering",
-    "department_code":"ELEN",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ELEN\/E3401-20271-R01\/",
-    "location":"517 Hamilton Hall",
-    "method_of_instruction":"In-Person",
-    "open_to":[
-      "Columbia College",
-      "Engineering:Undergraduate",
-      "General Studies"
-    ],
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":"F",
-    "section_key":"20271ELEN3401ER01",
-    "type":"LECTURE"
-  },
-  {
     "course_code":"ELEN E3701",
     "course_title":"INTRO TO COMMUNICATION SYSTEMS",
     "course_descr":"A basic course in communication theory, stressing modern digital communication systems. Nyquist sampling, PAM and PCM\/DPCM systems, time division multipliexing, high frequency digital (ASK, OOK, FSK, PSK) systems, and AM and FM systems. An introduction to noise processes, detecting signals in the presence of noise, Shannons theorem on channel capacity, and elements of coding theory.",
@@ -67766,7 +67762,7 @@
     "course_code":"ELEN E6350",
     "course_title":"VLSI DESIGN LABORATORY",
     "course_descr":"Design of a CMOS mixed-signal integrated circuit. The class divides up into teams to work on mixed-signal integrated circuit designs. The chips are fabricated to be tested the following term. Lectures cover use of computer-aided design tools, design issues specific to the projects, and chip integration issues. This course shares lectures with E4350, but the complexity requirements of integrated circuits are higher.",
-    "instructor":null,
+    "instructor":"Petar Barac",
     "scheduled_time_start":"7:00pm",
     "scheduled_time_end":"9:30pm",
     "call_number":"16555",
@@ -70156,7 +70152,7 @@
     "call_number":"11753",
     "campus":null,
     "class_id":"E4999-20271-001",
-    "course_subtitle":"ENGINEERING FIELDWORK",
+    "course_subtitle":"MSAI",
     "department":"Engineering",
     "department_code":"ENGI",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ENGI\/E4999-20271-001\/",
@@ -70169,6 +70165,31 @@
     ],
     "scheduled_days":null,
     "section_key":"20271ENGI4999E001",
+    "type":"FIELD WORK"
+  },
+  {
+    "course_code":"ENGI E4999",
+    "course_title":"Engineering Fieldwork",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17870",
+    "campus":null,
+    "class_id":"E4999-20271-002",
+    "course_subtitle":"MBAxMS",
+    "department":"Engineering",
+    "department_code":"ENGI",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ENGI\/E4999-20271-002\/",
+    "location":null,
+    "method_of_instruction":null,
+    "open_to":null,
+    "points":"1-2",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271ENGI4999E002",
     "type":"FIELD WORK"
   },
   {
@@ -80695,7 +80716,7 @@
     "department":"Enterprise Risk Management",
     "department_code":"ERMC",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ERMC\/K5320-20271-002\/",
-    "location":"310 Fayerweather",
+    "location":"333 Uris Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Professional Studies"
@@ -107365,7 +107386,7 @@
     "department":"Industrial Engineering and Operations Research",
     "department_code":"IEOR",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/IEOR\/E4525-20271-001\/",
-    "location":"310 Fayerweather",
+    "location":"517 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Business",
@@ -124389,14 +124410,14 @@
     "department":"Latin-American & Carib RS",
     "department_code":"LCRS",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/LCRS\/G6401-20271-001\/",
-    "location":"802 International Affairs Building",
+    "location":null,
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"4",
     "prerequisites":[
 
     ],
-    "scheduled_days":"W",
+    "scheduled_days":"M",
     "section_key":"20271LCRS6401G001",
     "type":"SEMINAR"
   },
@@ -124857,7 +124878,7 @@
     "course_code":"MATH GR5380",
     "course_title":"MULTI-ASSET PORTFOLIO MGMT",
     "course_descr":"The course will cover practical issues such as: how to select an investment universe and instruments, derive long term risk\/return forecasts, create tactical models, construct and implement an efficient portfolio,to take into account constraints and transaction costs, measure and manage portfolio risk, and analyze the performance of the total portfolio.",
-    "instructor":"Inna Okounkova",
+    "instructor":null,
     "scheduled_time_start":"6:10pm",
     "scheduled_time_end":"7:25pm",
     "call_number":"13593",
@@ -124911,7 +124932,7 @@
     "course_code":"MATH GR5450",
     "course_title":"Credit Analytics",
     "course_descr":"This course uses a combination of lectures and case studies to introduce students to the modern credit\u00a0analytics. The objective for the course is to cover major analytic concepts, ideas with a focus on the\u00a0underlying mathematics used in both credit risk management and credit valuation. \u00a0We will start from an\u00a0empirical analysis of default probabilities (or PD), recovery rates and rating transitions. Then we will\u00a0introduce the essential concepts of survival analysis as a scienti\ufb01c way to study default. \u00a0For credit\u00a0portfolio we will study and compare di\ufb00erent approaches such as CreditPortfolio View, CreditRisk+ as\u00a0well as copula function approach. For valuation we will cover both single name and portfolio models.",
-    "instructor":null,
+    "instructor":"Steven Zhu",
     "scheduled_time_start":"1:10pm",
     "scheduled_time_end":"3:40pm",
     "call_number":"14520",
@@ -133404,9 +133425,9 @@
     "course_code":"MECS E6616",
     "course_title":"ROBOT LEARNING",
     "course_descr":"Robots using machine learning to achieve high performance in unscripted situations. Dimensionality reduction, classification, and regression problems in robotics. Deep Learning: Convolutional Neural Networks for robot vision, Recurrent Neural Networks, and sensorimotor robot control using neural networks. Model Predictive Control using learned dynamics models for legged robots and manipulators. Reinforcement Learning in robotics: model-based and model-free methods, deep reinforcement learning, sensorimotor control using reinforcement learning.",
-    "instructor":"Matei T Ciocarlie",
-    "scheduled_time_start":"10:10am",
-    "scheduled_time_end":"11:25am",
+    "instructor":"Ali Dadgar",
+    "scheduled_time_start":"7:00pm",
+    "scheduled_time_end":"9:30pm",
     "call_number":"12993",
     "campus":null,
     "class_id":"E6616-20271-001",
@@ -133414,7 +133435,7 @@
     "department":"Mechanical Engineering",
     "department_code":"MECS",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/MECS\/E6616-20271-001\/",
-    "location":"309 Havemeyer Hall",
+    "location":"633 Seeley W. Mudd Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Architecture",
@@ -133433,7 +133454,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":"MW",
+    "scheduled_days":"M",
     "section_key":"20271MECS6616E001",
     "type":"LECTURE"
   },
@@ -150945,7 +150966,7 @@
     "course_code":"PHED UN1002",
     "course_title":"PHYSICAL EDUCATION ACTIVITIES",
     "course_descr":"The required Physical Education program offers a variety of activities in the areas of strength training, dance, cardio fitness, martial arts, individual and dual sports, team sports, and outdoor education. It is our goal that the experiences provided by these activities will contribute to the development of an active, healthy lifestyle.",
-    "instructor":null,
+    "instructor":"Jumpie Harada",
     "scheduled_time_start":"11:00am",
     "scheduled_time_end":"11:50am",
     "call_number":"16903",
@@ -162878,6 +162899,31 @@
     ],
     "scheduled_days":null,
     "section_key":"20271POLS9010G001",
+    "type":"INDEPENDENT"
+  },
+  {
+    "course_code":"POLS GR9010",
+    "course_title":"SPECIAL RESEARCH COURSE",
+    "course_descr":null,
+    "instructor":"Michael Ting",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17872",
+    "campus":null,
+    "class_id":"G9010-20271-002",
+    "course_subtitle":null,
+    "department":"Political Science",
+    "department_code":"POLS",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/POLS\/G9010-20271-002\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"1-6",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271POLS9010G002",
     "type":"INDEPENDENT"
   },
   {
@@ -188293,6 +188339,33 @@
     "course_code":"SOCW T660A",
     "course_title":"HUMAN BEHAVIOR AND THE SOCIAL ENVIRONMEN",
     "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":"6:20pm",
+    "scheduled_time_end":"8:10pm",
+    "call_number":"16112",
+    "campus":null,
+    "class_id":"T660A-20271-002",
+    "course_subtitle":"HUMAN BEHAV\/SOC ENVIRMNT",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T660A-20271-002\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Social Work"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"R",
+    "section_key":"20271SOCW660AT002",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T660A",
+    "course_title":"HUMAN BEHAVIOR AND THE SOCIAL ENVIRONMEN",
+    "course_descr":null,
     "instructor":"Riana Anderson",
     "scheduled_time_start":"4:10pm",
     "scheduled_time_end":"6:00pm",
@@ -189529,6 +189602,33 @@
     ],
     "scheduled_days":"R",
     "section_key":"20271SOCW6801T002",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T6801",
+    "course_title":"SOCIAL WELFARE POLICY",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":"6:20pm",
+    "scheduled_time_end":"8:10pm",
+    "call_number":"16158",
+    "campus":null,
+    "class_id":"T6801-20271-003",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6801-20271-003\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Social Work"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"M",
+    "section_key":"20271SOCW6801T003",
     "type":"LECTURE"
   },
   {
@@ -198557,7 +198657,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/G5264-20271-001\/",
-    "location":null,
+    "location":"309 Havemeyer Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Engineering:Graduate",
@@ -200275,7 +200375,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/G4264-20271-001\/",
-    "location":null,
+    "location":"309 Havemeyer Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
@@ -205102,9 +205202,9 @@
     "course_code":"THEA AT8320",
     "course_title":"SHAKESPEARE IN PERFORMANCE",
     "course_descr":"This class, will primarily focus on the challenges of interpreting and performing Shakespeare.",
-    "instructor":null,
-    "scheduled_time_start":"2:10pm",
-    "scheduled_time_end":"5:00pm",
+    "instructor":"Brian Kulick",
+    "scheduled_time_start":"10:00am",
+    "scheduled_time_end":"1:00pm",
     "call_number":"16758",
     "campus":null,
     "class_id":"R8320-20271-001",
@@ -205112,7 +205212,7 @@
     "department":"Theatre Arts",
     "department_code":"THEA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/THEA\/R8320-20271-001\/",
-    "location":"2 NASH BUILDIN, Friday 10:00am-12:50pm 1 NASH BUILDIN",
+    "location":null,
     "method_of_instruction":"In-Person",
     "open_to":[
       "Schools of the Arts"
@@ -210032,7 +210132,7 @@
     "course_code":"VIAR AV5600",
     "course_title":"Intro Darkroom Photography",
     "course_descr":"Introductory course to analog photographic tools, techniques, and photo criticism. This class explores black & white, analog camera photography and darkroom processing and printing.\u00a0 Areascovered include camera operations, black and white darkroom work, 8x10 print production, and critique. With an emphasis on the student\u2019s own creative practice, this course will explore the basics of photography and its history through regular shooting assignments, demonstrations, critique, lectures, and readings. No prior photography experience is required.",
-    "instructor":"Paula L Lycan",
+    "instructor":null,
     "scheduled_time_start":"10:10am",
     "scheduled_time_end":"12:40pm",
     "call_number":"14770",
@@ -210864,7 +210964,7 @@
     "course_code":"VIAR UN1701",
     "course_title":"INTRO DARKROOM PHOTOGRAPHY",
     "course_descr":"Introductory course to analog photographic tools, techniques, and photo criticism. This class explores black & white, analog camera photography and darkroom processing and printing.\u00a0 Areascovered include camera operations, black and white darkroom work, 8x10 print production, and critique. With an emphasis on the student\u2019s own creative practice, this course will explore the basics of photography and its history through regular shooting assignments, demonstrations, critique, lectures, and readings. No prior photography experience is required.",
-    "instructor":"Paula L Lycan",
+    "instructor":null,
     "scheduled_time_start":"10:10am",
     "scheduled_time_end":"12:40pm",
     "call_number":"14688",
