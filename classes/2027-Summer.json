@@ -77,7 +77,7 @@
   {
     "course_code":"AHUM UN1399",
     "course_title":"COLLOQUIUM ON MAJOR TEXTS",
-    "course_descr":null,
+    "course_descr":"Readings in translation and discussion of texts of Middle Eastern and Indian origin. Readings may include the Quran, Islamic philosophy, Sufi poetry, the Upanishads, Buddhist sutras, the Bhagavad Gita, Indian epics and drama, and Gandhis Autobiography.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -177,7 +177,7 @@
   {
     "course_code":"ANTH UN3751",
     "course_title":"Personhood",
-    "course_descr":null,
+    "course_descr":"This seminar seeks to engage with materials that question personhood. Drawing on both fictional and non-fictional accounts, we will be involved with textual and\u00a0visual documents as well institutional contexts in order to revisit such notion under contemporary capitalism. We will cover topics like rites of passage and life cycle, the role of the nation state and local communities in defining a person, the relation between self and non-self, between the living and the dead. We will likewise address vicarious forms of personhood through the prosthetic, the avatar or the heteronomous. But we will also\u00a0look into forms of dissipation and\/or enhancement of personhood through bodybuilding, guinea-piging and pharmo-toxicities. As a whole, the course will bring to light how the question of personhood cross-culturally relates to language, performativity, religion, technology, law, gender, race, class, care, life and death.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4346,7 +4346,7 @@
   {
     "course_code":"MDES S1210",
     "course_title":"FIRST YEAR ARABIC I",
-    "course_descr":null,
+    "course_descr":"Prerequisites: Students that are not registering for MDES S1211 will be required to request professor permission (tb46@columbia.edu) to enroll.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4362,7 +4362,9 @@
     "open_to":null,
     "points":"5",
     "prerequisites":[
-
+      [
+        "MDES S1211"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272MDES1210S001",
@@ -4371,7 +4373,7 @@
   {
     "course_code":"MDES S1211",
     "course_title":"FIRST YEAR ARABIC II",
-    "course_descr":null,
+    "course_descr":"Prerequisites: MDES S1210, or the equivalent.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4387,7 +4389,9 @@
     "open_to":null,
     "points":"5",
     "prerequisites":[
-
+      [
+        "MDES S1210"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272MDES1211S001",
@@ -4396,7 +4400,7 @@
   {
     "course_code":"MDES S1214",
     "course_title":"SECOND YEAR ARABIC I",
-    "course_descr":null,
+    "course_descr":"Prerequisites: MDES UN1211-UN1212, or the equivalent.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4412,7 +4416,12 @@
     "open_to":null,
     "points":"5",
     "prerequisites":[
-
+      [
+        "MDES UN1211"
+      ],
+      [
+        "UN1212"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272MDES1214S001",
@@ -4421,7 +4430,7 @@
   {
     "course_code":"MDES S1215",
     "course_title":"SECOND YEAR ARABIC II",
-    "course_descr":null,
+    "course_descr":"Prerequisites: Prerequisites: MDES UN1211-UN1212 and UN1214 or the equivalent.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4437,7 +4446,15 @@
     "open_to":null,
     "points":"5",
     "prerequisites":[
-
+      [
+        "MDES UN1211"
+      ],
+      [
+        "UN1212"
+      ],
+      [
+        "UN1214"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272MDES1215S001",
@@ -4446,7 +4463,7 @@
   {
     "course_code":"MDES S4210",
     "course_title":"THIRD YEAR ARABIC I",
-    "course_descr":null,
+    "course_descr":"Prerequisites: MDES UN1214-UN1215, or the equivalent $15.00= Language Resource Fee, $10.00 = Materials Fee Improvement of writing and speaking skills through compositions, class discussions, and presentations in Arabic on topics such as areas and cultures of the Middle East; classical and modern Arabic literature; and current, authentic materials available from Middle Eastern sources. Review of grammatical and syntactic rules as needed.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4462,7 +4479,12 @@
     "open_to":null,
     "points":"5",
     "prerequisites":[
-
+      [
+        "MDES UN1214"
+      ],
+      [
+        "UN1215"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272MDES4210S001",
@@ -4471,7 +4493,7 @@
   {
     "course_code":"MDES S4211",
     "course_title":"THIRD YEAR ARABIC II",
-    "course_descr":null,
+    "course_descr":"Prerequisites: MDES UN1214-UN1215, or the equivalent. $15.00= Language Resource Fee, $10.00 = Materials Fee The continuation of S4210, above.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4487,7 +4509,13 @@
     "open_to":null,
     "points":"5",
     "prerequisites":[
-
+      [
+        "MDES UN1214"
+      ],
+      [
+        "UN1215",
+        "S4210"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272MDES4211S001",
@@ -4496,7 +4524,7 @@
   {
     "course_code":"MDES UN1001",
     "course_title":"CRITICAL THEORY: A GLOBAL PERSPECTIVE",
-    "course_descr":null,
+    "course_descr":"The purpose of this foundational course is to introduce Columbia undergraduate students, in the context of their Global Core curriculum, to the seminal field of critical theory. The historical domain of this course is within the last century and its geographical spectrum is global. European critical thinkers are included in this course but not privileged. Thinkers from Asia, Africa, Europe, North, South, and Latin America, are examined here in chronological order and in equal democratic footing with each other. This course as a result is decidedly cross-cultural, one step forward towards de-alienating critical thinkers from around the globe and the issues they address without pigeonholing them as something \u201cother\u201d or \u201cdifferent.\u201d The course is designed and offered in the true spirit of the \u201cGlobal Core.\u201d The purpose of the course is to reach for the common denominator of serious critical thinking about the fate of our humanity and the health of our social relations in an increasingly fragile world\u2014where the false binaries of \u201cthe West\u201d and \u201cthe Rest\u201d no longer hold. The roster of critical thinkers we will examine is by no means exhaustive but representative. Any number of other critical thinkers can be added to this roster but none of those we will examine can be excluded from them. The course is divided into thirteen successive weeks and for each week a number of seminal, original, and groundbreaking texts are identified. Each week we will examine selected passages from these texts. The course is designed as a lecture course, and my lectures are based on the totality of these texts but students will be assigned specific shorter passages to read.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4521,7 +4549,7 @@
   {
     "course_code":"MDES UN1002",
     "course_title":"CRITICAL THEORY:G.P.-DISC",
-    "course_descr":null,
+    "course_descr":"Corequisites: MDES UN1001.\u00a0Discussion sections (TWO) to accompany the course MDES UN1001, Critical Theory: A Global Perspective.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4537,7 +4565,12 @@
     "open_to":null,
     "points":"0",
     "prerequisites":[
-
+      [
+        "MDES UN1001"
+      ],
+      [
+        "MDES UN1001"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272MDES1002W001",
@@ -5792,7 +5825,7 @@
   {
     "course_code":"RUSS S1101",
     "course_title":"BEGINNING RUSSIAN I",
-    "course_descr":null,
+    "course_descr":"$15.00= Language Resource Fee, $15.00 = Materials Fee , Designed to develop all four skills: speaking, listening, reading, and writing. Taken with RUSS S1102R, equivalent to full-year elementary course.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -5808,7 +5841,9 @@
     "open_to":null,
     "points":"4",
     "prerequisites":[
-
+      [
+        "RUSS S1102"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272RUSS1101S001",
@@ -5817,7 +5852,7 @@
   {
     "course_code":"RUSS S1102",
     "course_title":"BEGINNING RUSSIAN II",
-    "course_descr":null,
+    "course_descr":"Prerequisites: RUSS UN1101 or placement test $15.00= Language Resource Fee, $15.00 = Materials Fee , Continuation of RUSS S1101H.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -5833,7 +5868,10 @@
     "open_to":null,
     "points":"4",
     "prerequisites":[
-
+      [
+        "RUSS UN1101",
+        "RUSS S1101"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272RUSS1102S001",
@@ -5842,7 +5880,7 @@
   {
     "course_code":"RUSS S2101",
     "course_title":"INTERMEDIATE RUSSIAN I",
-    "course_descr":null,
+    "course_descr":"Prerequisites: RUSS UN1101 and RUSS UN1102 or placement test $15.00= Language Resource Fee, $15.00 = Materials Fee , Builds upon skills acquired at introductory level. Emphasis on speaking, reading, writing, and grammar review. Taken with RUSS S2102R, equivalent to full-year intermediate course.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -5858,7 +5896,15 @@
     "open_to":null,
     "points":"4",
     "prerequisites":[
-
+      [
+        "RUSS S2102"
+      ],
+      [
+        "RUSS UN1101"
+      ],
+      [
+        "RUSS UN1102"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272RUSS2101S001",
@@ -5867,7 +5913,7 @@
   {
     "course_code":"RUSS S2102",
     "course_title":"INTERMEDIATE RUSSIAN II",
-    "course_descr":null,
+    "course_descr":"Prerequisites: RUSS UN2101 or placement test $15.00= Language Resource Fee, $15.00 = Materials Fee , Continuation of RUSS S2101H.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -5883,7 +5929,10 @@
     "open_to":null,
     "points":"4",
     "prerequisites":[
-
+      [
+        "RUSS UN2101",
+        "RUSS S2101"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272RUSS2102S001",
@@ -5892,7 +5941,7 @@
   {
     "course_code":"RUSS S4333",
     "course_title":"ADVANCED RUSSIAN I",
-    "course_descr":null,
+    "course_descr":"Prerequisites: RUSS UN2101 and RUSS UN2102 or placement test $15.00= Language Resource Fee, $15.00 = Materials Fee , Curriculum evolves according to needs and interests of the students. Emphasis on conversation and composition, reading and discussion of selected texts and videotapes; oral reports required. Conducted entirely in Russian.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -5908,7 +5957,12 @@
     "open_to":null,
     "points":"4",
     "prerequisites":[
-
+      [
+        "RUSS UN2101"
+      ],
+      [
+        "RUSS UN2102"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272RUSS4333S001",
@@ -5917,7 +5971,7 @@
   {
     "course_code":"RUSS S4334",
     "course_title":"ADVANCED RUSSIAN II",
-    "course_descr":null,
+    "course_descr":"Prerequisites: RUSS GU4333 or placement test $15.00= Language Resource Fee, $15.00 = Materials Fee , Continuation of RUSS S4333H.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -5933,7 +5987,10 @@
     "open_to":null,
     "points":"4",
     "prerequisites":[
-
+      [
+        "RUSS GU4333",
+        "RUSS S4333"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272RUSS4334S001",
