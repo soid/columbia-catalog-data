@@ -824,7 +824,7 @@
     "department":"Actuarial Science",
     "department_code":"ACTU",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ACTU\/K5843-20271-001\/",
-    "location":"602 Lewisohn Hall",
+    "location":"415 Schapiro [SCEP]",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"3",
@@ -2188,7 +2188,7 @@
     "department":"Art History @Barnard",
     "department_code":"AHIS",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/AHIS\/X3783-20271-001\/",
-    "location":"501 Diana Center",
+    "location":"203 Diana Center",
     "method_of_instruction":null,
     "open_to":null,
     "points":"4",
@@ -65168,7 +65168,7 @@
     "department":"Electrical Engineering",
     "department_code":"ELEN",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ELEN\/E1201-20271-001\/",
-    "location":"402 Chandler",
+    "location":"CIN ALFRED LERNE",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
@@ -65506,6 +65506,31 @@
     "scheduled_days":"TR",
     "section_key":"20271ELEN3701E001",
     "type":"LECTURE"
+  },
+  {
+    "course_code":"ELEN E3990",
+    "course_title":"FIELDWORK",
+    "course_descr":null,
+    "instructor":"Xiaodong Wang",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17975",
+    "campus":null,
+    "class_id":"E3990-20271-001",
+    "course_subtitle":null,
+    "department":"Electrical Engineering",
+    "department_code":"ELEN",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ELEN\/E3990-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"1-2",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271ELEN3990E001",
+    "type":"FIELD WORK"
   },
   {
     "course_code":"ELEN E3998",
@@ -68839,6 +68864,31 @@
     "scheduled_days":"R",
     "section_key":"20271ELEN6945E001",
     "type":"LECTURE"
+  },
+  {
+    "course_code":"ELEN E6999",
+    "course_title":"FIELDWORK",
+    "course_descr":null,
+    "instructor":"James Anderson",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17976",
+    "campus":null,
+    "class_id":"E6999-20271-001",
+    "course_subtitle":null,
+    "department":"Electrical Engineering",
+    "department_code":"ELEN",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ELEN\/E6999-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"1-1.5",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271ELEN6999E001",
+    "type":"FIELD WORK"
   },
   {
     "course_code":"ELEN E9002",
@@ -97464,6 +97514,31 @@
     "type":"INDEPENDENT"
   },
   {
+    "course_code":"HIST GR9001",
+    "course_title":"DIRECTED INDIVIDUAL READINGS",
+    "course_descr":null,
+    "instructor":"Tunc Sen",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17974",
+    "campus":null,
+    "class_id":"G9001-20271-011",
+    "course_subtitle":"DIRECTED INDIVIDUAL READI",
+    "department":"History",
+    "department_code":"HIST",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/HIST\/G9001-20271-011\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"1-4",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271HIST9001G011",
+    "type":"INDEPENDENT"
+  },
+  {
     "course_code":"HIST GU4066",
     "course_title":"Comparative Topics in Religious History:",
     "course_descr":"The course aims to introduce students to some key topics in religious history in medieval Europe and early Latin America (12th to 16th centuries), analyzed through primary and secondary sources. It also aims at exploring how to utilize the history of religious belief, practice and institutions as an effective lens for social history. Themes include: conversion, sacraments, mendicant orders, preaching, sainthood, materiality, and heresy. Coursework consists of one class presentation of a weekly topic, discussion posts, and a final research paper on a particular aspect of the course chosen in consultation with the instructors.",
@@ -108053,7 +108128,7 @@
     "department":"Industrial Engineering and Operations Research",
     "department_code":"IEOR",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/IEOR\/E4532-20271-001\/",
-    "location":"633 Seeley W. Mudd Building, Friday 9:00am-5:00pm",
+    "location":null,
     "method_of_instruction":"In-Person",
     "open_to":[
       "Engineering:Graduate",
@@ -142506,8 +142581,8 @@
     "course_title":"Public\/Private Partnerships Recitation",
     "course_descr":"This is the recitation course associated with the K5170 Public\/Private Partnerships.",
     "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "scheduled_time_start":"5:10pm",
+    "scheduled_time_end":"6:00pm",
     "call_number":"16455",
     "campus":null,
     "class_id":"K5171-20271-001",
@@ -142526,7 +142601,7 @@
         "K5170"
       ]
     ],
-    "scheduled_days":null,
+    "scheduled_days":"T",
     "section_key":"20271NOPM5171K001",
     "type":"RECITATION"
   },
@@ -173433,7 +173508,7 @@
     "department":"Columbia College",
     "department_code":"PUBH",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/PUBH\/W3100-20271-001\/",
-    "location":"CIN ALFRED LERNE",
+    "location":"402 Chandler",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"3",
@@ -190111,6 +190186,56 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"SOCW T6505",
+    "course_title":"INTRO TO STATISTICS",
+    "course_descr":null,
+    "instructor":"Melissa D Begg",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17972",
+    "campus":null,
+    "class_id":"T6505-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6505-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6505T098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T6505",
+    "course_title":"INTRO TO STATISTICS",
+    "course_descr":null,
+    "instructor":"Melissa D Begg",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17973",
+    "campus":null,
+    "class_id":"T6505-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6505-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6505T099",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"SOCW T660A",
     "course_title":"HUMAN BEHAVIOR AND THE SOCIAL ENVIRONMEN",
     "course_descr":null,
@@ -200711,7 +200836,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/G5293-20271-001\/",
-    "location":"509 Hamilton Hall",
+    "location":"303 Uris Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "GSAS"
@@ -202373,7 +202498,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/G4293-20271-001\/",
-    "location":"509 Hamilton Hall",
+    "location":"303 Uris Hall",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"3",
