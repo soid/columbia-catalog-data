@@ -4191,6 +4191,56 @@
     "type":"INDEPENDENT"
   },
   {
+    "course_code":"ANES M7201",
+    "course_title":"ANESTHESIOLOGY CLERKSHIP",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17958",
+    "campus":null,
+    "class_id":"M7201-20271-001",
+    "course_subtitle":null,
+    "department":"Anesthesiology",
+    "department_code":"ANES",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ANES\/M7201-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271ANES7201M001",
+    "type":"CLINIC"
+  },
+  {
+    "course_code":"ANES M7201",
+    "course_title":"ANESTHESIOLOGY CLERKSHIP",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17959",
+    "campus":null,
+    "class_id":"M7201-20271-009",
+    "course_subtitle":null,
+    "department":"Anesthesiology",
+    "department_code":"ANES",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ANES\/M7201-20271-009\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271ANES7201M009",
+    "type":"CLINIC"
+  },
+  {
     "course_code":"ANTH BC3872",
     "course_title":"SENIOR THESIS SEMINAR II",
     "course_descr":"Prerequisites: Must complete ANTH BC3871x. Limited to Barnard Senior Anthropology Majors. Offered every Spring. Discussion of research methods and planning and writing of a Senior Essay in Anthropology will accompany research on problems of interest to students, culminating in the writing of individual Senior Essays. The advisory system requires periodic consultation and discussion between the student and her adviser as well as the meeting of specific deadlines set by the department each semester.",
@@ -6317,7 +6367,7 @@
   {
     "course_code":"ANTH GU4414",
     "course_title":"Lab Methods: Archaeobotany",
-    "course_descr":null,
+    "course_descr":"This class teaches the basics of archaeobotany, the study of people and plant relationships in the past, with a focus on macrobotanical materials. Each week will involve a mix of seminar and laboratory practicums focused on building the skills needed to conduct independent archaeobotanical research. Students will work with an assemblage of macrobotanical remains from highland Madagascar, including seeds, wood, and other plant tissues visible with low powered microscopy.",
     "instructor":"Zoe Crossland",
     "scheduled_time_start":"2:10pm",
     "scheduled_time_end":"4:00pm",
@@ -7012,7 +7062,7 @@
   {
     "course_code":"ANTH UN3303",
     "course_title":"PRECOLUMBIAN HISTORIES-DISC",
-    "course_descr":null,
+    "course_descr":"Discussion section for ANTH UN3300",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -7028,7 +7078,9 @@
     "open_to":null,
     "points":"0",
     "prerequisites":[
-
+      [
+        "ANTH UN3300"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20271ANTH3303V006",
@@ -7037,7 +7089,7 @@
   {
     "course_code":"ANTH UN3303",
     "course_title":"PRECOLUMBIAN HISTORIES-DISC",
-    "course_descr":null,
+    "course_descr":"Discussion section for ANTH UN3300",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -7053,7 +7105,9 @@
     "open_to":null,
     "points":"0",
     "prerequisites":[
-
+      [
+        "ANTH UN3300"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20271ANTH3303V001",
@@ -7062,7 +7116,7 @@
   {
     "course_code":"ANTH UN3303",
     "course_title":"PRECOLUMBIAN HISTORIES-DISC",
-    "course_descr":null,
+    "course_descr":"Discussion section for ANTH UN3300",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -7078,7 +7132,9 @@
     "open_to":null,
     "points":"0",
     "prerequisites":[
-
+      [
+        "ANTH UN3300"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20271ANTH3303V002",
@@ -7087,7 +7143,7 @@
   {
     "course_code":"ANTH UN3303",
     "course_title":"PRECOLUMBIAN HISTORIES-DISC",
-    "course_descr":null,
+    "course_descr":"Discussion section for ANTH UN3300",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -7103,7 +7159,9 @@
     "open_to":null,
     "points":"0",
     "prerequisites":[
-
+      [
+        "ANTH UN3300"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20271ANTH3303V004",
@@ -7112,7 +7170,7 @@
   {
     "course_code":"ANTH UN3303",
     "course_title":"PRECOLUMBIAN HISTORIES-DISC",
-    "course_descr":null,
+    "course_descr":"Discussion section for ANTH UN3300",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -7128,7 +7186,9 @@
     "open_to":null,
     "points":"0",
     "prerequisites":[
-
+      [
+        "ANTH UN3300"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20271ANTH3303V005",
@@ -7137,7 +7197,7 @@
   {
     "course_code":"ANTH UN3303",
     "course_title":"PRECOLUMBIAN HISTORIES-DISC",
-    "course_descr":null,
+    "course_descr":"Discussion section for ANTH UN3300",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -7153,7 +7213,9 @@
     "open_to":null,
     "points":"0",
     "prerequisites":[
-
+      [
+        "ANTH UN3300"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20271ANTH3303V003",
@@ -35948,7 +36010,7 @@
   {
     "course_code":"CHEN E4650",
     "course_title":"POLYMER PHYSICS",
-    "course_descr":null,
+    "course_descr":"Senior undergraduate\/first-year graduate course on the physics of polymer systems. Topics include scaling behavior of chains under different conditions, mixing thermodynamics, networks and geation, polymer dynamics, including retation and entanglements. Special topics: nanocomposites.",
     "instructor":"Sanat Kumar",
     "scheduled_time_start":"11:40am",
     "scheduled_time_end":"12:55pm",
@@ -63361,7 +63423,7 @@
   {
     "course_code":"EESC GR6003",
     "course_title":"MASTERS RESEARCH",
-    "course_descr":null,
+    "course_descr":"Individual research in the students field of specialization at the masters level. DEES PhD students register for this in the semester in which thay take their Masters Exam.",
     "instructor":"Kaleigh B Matthews",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -70243,106 +70305,6 @@
     ],
     "scheduled_days":null,
     "section_key":"20271EM__7201M009",
-    "type":"CLERKSHIP"
-  },
-  {
-    "course_code":"EM__ M7201",
-    "course_title":"Emergency Medicine Clerkship",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10747",
-    "campus":null,
-    "class_id":"M7201-20271-005",
-    "course_subtitle":"Emergency Medicine Clerks",
-    "department":"Medicine",
-    "department_code":"EM__",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/EM__\/M7201-20271-005\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271EM__7201M005",
-    "type":"CLERKSHIP"
-  },
-  {
-    "course_code":"EM__ M7201",
-    "course_title":"Emergency Medicine Clerkship",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10748",
-    "campus":null,
-    "class_id":"M7201-20271-006",
-    "course_subtitle":"Emergency Medicine Clerks",
-    "department":"Medicine",
-    "department_code":"EM__",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/EM__\/M7201-20271-006\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271EM__7201M006",
-    "type":"CLERKSHIP"
-  },
-  {
-    "course_code":"EM__ M7201",
-    "course_title":"Emergency Medicine Clerkship",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10749",
-    "campus":null,
-    "class_id":"M7201-20271-007",
-    "course_subtitle":"Emergency Medicine Clerks",
-    "department":"Medicine",
-    "department_code":"EM__",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/EM__\/M7201-20271-007\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271EM__7201M007",
-    "type":"CLERKSHIP"
-  },
-  {
-    "course_code":"EM__ M7201",
-    "course_title":"Emergency Medicine Clerkship",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10750",
-    "campus":null,
-    "class_id":"M7201-20271-008",
-    "course_subtitle":"Emergency Medicine Clerks",
-    "department":"Medicine",
-    "department_code":"EM__",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/EM__\/M7201-20271-008\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271EM__7201M008",
     "type":"CLERKSHIP"
   },
   {
@@ -82902,7 +82864,7 @@
   {
     "course_code":"EXRS GR0001",
     "course_title":"EXTENDED RESIDENCE F\/T",
-    "course_descr":null,
+    "course_descr":"Extended Residence",
     "instructor":"Yinghui Mao",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -86150,7 +86112,7 @@
   {
     "course_code":"FILM GU4965",
     "course_title":"Video Games, Comparative Media & Film",
-    "course_descr":null,
+    "course_descr":"Film and video games are both moving-image media with significant influence on each other, especially over the past two decades. How deep do their similarities actually go? In what way do the possibilities available to game developers differ from those available to filmmakers? How does each medium present space, time, and action? How do game and film aesthetics differ? This course offers a comprehensive exploration of the dynamic relationship between cinema and video games. Through a combination of film screenings, gameplay, theoretical reading\/discussions, and design assignments, students will examine the historical, cultural, and narrative connections between these two media forms. The course aims to foster an understanding of how cinema and video games intersect, inform, and influence one another, providing a unique perspective on storytelling techniques within these mediums. The course will culminate in a final presentation where students will adapt an existing film or TV show into a video game (or vice versa) justifying their creative choices.",
     "instructor":"Barrie Adleberg",
     "scheduled_time_start":"10:10am",
     "scheduled_time_end":"12:40pm",
@@ -93990,7 +93952,7 @@
   {
     "course_code":"GEND GR9322",
     "course_title":"SEMINAR-GENETICS & DEVELOPMENT",
-    "course_descr":null,
+    "course_descr":"Open only to students in the department. Presentation of selected research topics.",
     "instructor":"Luke Berchowitz",
     "scheduled_time_start":"12:00pm",
     "scheduled_time_end":"1:00pm",
@@ -94017,7 +93979,7 @@
   {
     "course_code":"GEND GR9355",
     "course_title":"SPECIAL RESEARCH",
-    "course_descr":null,
+    "course_descr":"Prerequisite: member of the departments permission",
     "instructor":"Luke Berchowitz",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -107791,7 +107753,8 @@
     "location":"301 Pupin Laboratories",
     "method_of_instruction":"In-Person",
     "open_to":[
-      "Engineering:Graduate"
+      "Engineering:Graduate",
+      "Engineering:Undergraduate"
     ],
     "points":"3",
     "prerequisites":[
@@ -108090,7 +108053,7 @@
     "department":"Industrial Engineering and Operations Research",
     "department_code":"IEOR",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/IEOR\/E4532-20271-001\/",
-    "location":null,
+    "location":"633 Seeley W. Mudd Building, Friday 9:00am-5:00pm",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Engineering:Graduate",
@@ -113000,56 +112963,6 @@
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
-    "call_number":"10348",
-    "campus":null,
-    "class_id":"M7010-20271-003",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"INTC",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/INTC\/M7010-20271-003\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271INTC7010M003",
-    "type":"LECTURE"
-  },
-  {
-    "course_code":"INTC M7010",
-    "course_title":"PRIMARY CARE CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10349",
-    "campus":null,
-    "class_id":"M7010-20271-004",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"INTC",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/INTC\/M7010-20271-004\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271INTC7010M004",
-    "type":"LECTURE"
-  },
-  {
-    "course_code":"INTC M7010",
-    "course_title":"PRIMARY CARE CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
     "call_number":"10351",
     "campus":null,
     "class_id":"M7010-20271-009",
@@ -113066,106 +112979,6 @@
     ],
     "scheduled_days":null,
     "section_key":"20271INTC7010M009",
-    "type":"LECTURE"
-  },
-  {
-    "course_code":"INTC M7010",
-    "course_title":"PRIMARY CARE CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10778",
-    "campus":null,
-    "class_id":"M7010-20271-005",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"INTC",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/INTC\/M7010-20271-005\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271INTC7010M005",
-    "type":"LECTURE"
-  },
-  {
-    "course_code":"INTC M7010",
-    "course_title":"PRIMARY CARE CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10779",
-    "campus":null,
-    "class_id":"M7010-20271-006",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"INTC",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/INTC\/M7010-20271-006\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271INTC7010M006",
-    "type":"LECTURE"
-  },
-  {
-    "course_code":"INTC M7010",
-    "course_title":"PRIMARY CARE CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10780",
-    "campus":null,
-    "class_id":"M7010-20271-007",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"INTC",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/INTC\/M7010-20271-007\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271INTC7010M007",
-    "type":"LECTURE"
-  },
-  {
-    "course_code":"INTC M7010",
-    "course_title":"PRIMARY CARE CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10781",
-    "campus":null,
-    "class_id":"M7010-20271-008",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"INTC",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/INTC\/M7010-20271-008\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271INTC7010M008",
     "type":"LECTURE"
   },
   {
@@ -116112,7 +115925,7 @@
   {
     "course_code":"JOUR J6016",
     "course_title":"JOURNALISM ESSENTIALS",
-    "course_descr":null,
+    "course_descr":"Journalism Essentials\/Business - 1 credit\n  \n  \n  \nThe Business of Journalism will help you to understand the challenges and vicissitudes of this period of historic flux in the journalism industry \u2014 not just for your own career development, but because we want you to be partners and innovators in determining new ways to secure the future of journalism.\n  \n \n  \nJournalism Essentials\/Ethics - 1 credit\n  \n  \n  \nJournalism Ethics explores the ethical issues that often arise in the practice of journalism, including verification of information, the relationship between personal values and journalistic decisions, issues driven by competition, and the impact of relentless deadline pressure.\u00a0\n  \n \n  \nJournalism Essentials\/History - 1 credit\n  \n  \n  \nJournalism Essentials: This 7-week module explores the historical development of the values, practices and social roles that cluster around the institution of journalism. In this class, you'll also consider how the press has itself been a significant actor (for better or worse) in politics, war, reform, social movements and other events.\n  \n \n  \n\u00a0\n  \nJournalism Essentials\/Law - 1 credit\n  \n  \n  \nJournalism Law is designed to acquaint you with the basic protections and restrictions of the law as they apply to the practice of journalism in this global era. You\u2019ll also explore significant court cases and fundamental legal rules in the context of political and historical realities, and journalistic standards and practices, both in the United States and internationally.",
     "instructor":"Alison Overholt",
     "scheduled_time_start":"9:00am",
     "scheduled_time_end":"11:30am",
@@ -116137,7 +115950,7 @@
   {
     "course_code":"JOUR J6016",
     "course_title":"JOURNALISM ESSENTIALS",
-    "course_descr":null,
+    "course_descr":"Journalism Essentials\/Business - 1 credit\n  \n  \n  \nThe Business of Journalism will help you to understand the challenges and vicissitudes of this period of historic flux in the journalism industry \u2014 not just for your own career development, but because we want you to be partners and innovators in determining new ways to secure the future of journalism.\n  \n \n  \nJournalism Essentials\/Ethics - 1 credit\n  \n  \n  \nJournalism Ethics explores the ethical issues that often arise in the practice of journalism, including verification of information, the relationship between personal values and journalistic decisions, issues driven by competition, and the impact of relentless deadline pressure.\u00a0\n  \n \n  \nJournalism Essentials\/History - 1 credit\n  \n  \n  \nJournalism Essentials: This 7-week module explores the historical development of the values, practices and social roles that cluster around the institution of journalism. In this class, you'll also consider how the press has itself been a significant actor (for better or worse) in politics, war, reform, social movements and other events.\n  \n \n  \n\u00a0\n  \nJournalism Essentials\/Law - 1 credit\n  \n  \n  \nJournalism Law is designed to acquaint you with the basic protections and restrictions of the law as they apply to the practice of journalism in this global era. You\u2019ll also explore significant court cases and fundamental legal rules in the context of political and historical realities, and journalistic standards and practices, both in the United States and internationally.",
     "instructor":"Emily Goligoski",
     "scheduled_time_start":"9:30am",
     "scheduled_time_end":"11:30am",
@@ -116162,7 +115975,7 @@
   {
     "course_code":"JOUR J6016",
     "course_title":"JOURNALISM ESSENTIALS",
-    "course_descr":null,
+    "course_descr":"Journalism Essentials\/Business - 1 credit\n  \n  \n  \nThe Business of Journalism will help you to understand the challenges and vicissitudes of this period of historic flux in the journalism industry \u2014 not just for your own career development, but because we want you to be partners and innovators in determining new ways to secure the future of journalism.\n  \n \n  \nJournalism Essentials\/Ethics - 1 credit\n  \n  \n  \nJournalism Ethics explores the ethical issues that often arise in the practice of journalism, including verification of information, the relationship between personal values and journalistic decisions, issues driven by competition, and the impact of relentless deadline pressure.\u00a0\n  \n \n  \nJournalism Essentials\/History - 1 credit\n  \n  \n  \nJournalism Essentials: This 7-week module explores the historical development of the values, practices and social roles that cluster around the institution of journalism. In this class, you'll also consider how the press has itself been a significant actor (for better or worse) in politics, war, reform, social movements and other events.\n  \n \n  \n\u00a0\n  \nJournalism Essentials\/Law - 1 credit\n  \n  \n  \nJournalism Law is designed to acquaint you with the basic protections and restrictions of the law as they apply to the practice of journalism in this global era. You\u2019ll also explore significant court cases and fundamental legal rules in the context of political and historical realities, and journalistic standards and practices, both in the United States and internationally.",
     "instructor":"Dorian Benkoil",
     "scheduled_time_start":"1:00pm",
     "scheduled_time_end":"3:30pm",
@@ -116187,7 +116000,7 @@
   {
     "course_code":"JOUR J6016",
     "course_title":"JOURNALISM ESSENTIALS",
-    "course_descr":null,
+    "course_descr":"Journalism Essentials\/Business - 1 credit\n  \n  \n  \nThe Business of Journalism will help you to understand the challenges and vicissitudes of this period of historic flux in the journalism industry \u2014 not just for your own career development, but because we want you to be partners and innovators in determining new ways to secure the future of journalism.\n  \n \n  \nJournalism Essentials\/Ethics - 1 credit\n  \n  \n  \nJournalism Ethics explores the ethical issues that often arise in the practice of journalism, including verification of information, the relationship between personal values and journalistic decisions, issues driven by competition, and the impact of relentless deadline pressure.\u00a0\n  \n \n  \nJournalism Essentials\/History - 1 credit\n  \n  \n  \nJournalism Essentials: This 7-week module explores the historical development of the values, practices and social roles that cluster around the institution of journalism. In this class, you'll also consider how the press has itself been a significant actor (for better or worse) in politics, war, reform, social movements and other events.\n  \n \n  \n\u00a0\n  \nJournalism Essentials\/Law - 1 credit\n  \n  \n  \nJournalism Law is designed to acquaint you with the basic protections and restrictions of the law as they apply to the practice of journalism in this global era. You\u2019ll also explore significant court cases and fundamental legal rules in the context of political and historical realities, and journalistic standards and practices, both in the United States and internationally.",
     "instructor":"Cory N Schouten",
     "scheduled_time_start":"9:00am",
     "scheduled_time_end":"11:30am",
@@ -116212,7 +116025,7 @@
   {
     "course_code":"JOUR J6016",
     "course_title":"JOURNALISM ESSENTIALS",
-    "course_descr":null,
+    "course_descr":"Journalism Essentials\/Business - 1 credit\n  \n  \n  \nThe Business of Journalism will help you to understand the challenges and vicissitudes of this period of historic flux in the journalism industry \u2014 not just for your own career development, but because we want you to be partners and innovators in determining new ways to secure the future of journalism.\n  \n \n  \nJournalism Essentials\/Ethics - 1 credit\n  \n  \n  \nJournalism Ethics explores the ethical issues that often arise in the practice of journalism, including verification of information, the relationship between personal values and journalistic decisions, issues driven by competition, and the impact of relentless deadline pressure.\u00a0\n  \n \n  \nJournalism Essentials\/History - 1 credit\n  \n  \n  \nJournalism Essentials: This 7-week module explores the historical development of the values, practices and social roles that cluster around the institution of journalism. In this class, you'll also consider how the press has itself been a significant actor (for better or worse) in politics, war, reform, social movements and other events.\n  \n \n  \n\u00a0\n  \nJournalism Essentials\/Law - 1 credit\n  \n  \n  \nJournalism Law is designed to acquaint you with the basic protections and restrictions of the law as they apply to the practice of journalism in this global era. You\u2019ll also explore significant court cases and fundamental legal rules in the context of political and historical realities, and journalistic standards and practices, both in the United States and internationally.",
     "instructor":"Richard John",
     "scheduled_time_start":"9:00am",
     "scheduled_time_end":"11:30am",
@@ -116233,6 +116046,231 @@
     "scheduled_days":"F",
     "section_key":"20271JOUR6016J005",
     "type":"LECTURE"
+  },
+  {
+    "course_code":"JOUR J6016",
+    "course_title":"JOURNALISM ESSENTIALS",
+    "course_descr":null,
+    "instructor":"Richard John",
+    "scheduled_time_start":"1:00pm",
+    "scheduled_time_end":"3:30pm",
+    "call_number":"17961",
+    "campus":null,
+    "class_id":"J6016-20271-006",
+    "course_subtitle":"J Essentials-History",
+    "department":"Journalism",
+    "department_code":"JOUR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/JOUR\/J6016-20271-006\/",
+    "location":"305 Journalism Building",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"1",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"F",
+    "section_key":"20271JOUR6016J006",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"JOUR J6016",
+    "course_title":"JOURNALISM ESSENTIALS",
+    "course_descr":null,
+    "instructor":"Andie Tucher",
+    "scheduled_time_start":"1:00pm",
+    "scheduled_time_end":"3:30pm",
+    "call_number":"17962",
+    "campus":null,
+    "class_id":"J6016-20271-007",
+    "course_subtitle":"J Essentials-History",
+    "department":"Journalism",
+    "department_code":"JOUR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/JOUR\/J6016-20271-007\/",
+    "location":"607B Journalism Building",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"1",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"F",
+    "section_key":"20271JOUR6016J007",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"JOUR J6016",
+    "course_title":"JOURNALISM ESSENTIALS",
+    "course_descr":null,
+    "instructor":"Andie Tucher",
+    "scheduled_time_start":"1:00pm",
+    "scheduled_time_end":"3:30pm",
+    "call_number":"17963",
+    "campus":null,
+    "class_id":"J6016-20271-008",
+    "course_subtitle":"J Essentials-History",
+    "department":"Journalism",
+    "department_code":"JOUR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/JOUR\/J6016-20271-008\/",
+    "location":"607B Journalism Building",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"1",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"F",
+    "section_key":"20271JOUR6016J008",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"JOUR J6019",
+    "course_title":"Stabile Investigative Spring Seminar",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":"6:00pm",
+    "scheduled_time_end":"9:00pm",
+    "call_number":"17964",
+    "campus":null,
+    "class_id":"J6019-20271-001",
+    "course_subtitle":"Stabile Investigative Spr",
+    "department":"Journalism",
+    "department_code":"JOUR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/JOUR\/J6019-20271-001\/",
+    "location":"607B Journalism Building",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"W",
+    "section_key":"20271JOUR6019J001",
+    "type":"SEMINAR"
+  },
+  {
+    "course_code":"JOUR J6025",
+    "course_title":"ADV SEM IN BUSINESS JOURNALISM",
+    "course_descr":null,
+    "instructor":"Pallavi Gogoi",
+    "scheduled_time_start":"4:00pm",
+    "scheduled_time_end":"7:00pm",
+    "call_number":"17965",
+    "campus":null,
+    "class_id":"J6025-20271-001",
+    "course_subtitle":"ADV SEM IN BUSINESS JOURN",
+    "department":"Journalism",
+    "department_code":"JOUR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/JOUR\/J6025-20271-001\/",
+    "location":"706 Journalism Building",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"T",
+    "section_key":"20271JOUR6025J001",
+    "type":"SEMINAR"
+  },
+  {
+    "course_code":"JOUR J6037",
+    "course_title":"JOURNALISM, THE LAW & SOCIETY",
+    "course_descr":null,
+    "instructor":"Gail Gove",
+    "scheduled_time_start":"6:00pm",
+    "scheduled_time_end":"9:00pm",
+    "call_number":"17969",
+    "campus":null,
+    "class_id":"J6037-20271-001",
+    "course_subtitle":"JOURNALISM, THE LAW & SOC",
+    "department":"Journalism",
+    "department_code":"JOUR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/JOUR\/J6037-20271-001\/",
+    "location":"607B Journalism Building",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"2",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"W",
+    "section_key":"20271JOUR6037J001",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"JOUR J6950",
+    "course_title":"GRADUATE SEMINAR IN MAJOR",
+    "course_descr":null,
+    "instructor":"David Hajdu",
+    "scheduled_time_start":"9:30am",
+    "scheduled_time_end":"12:30pm",
+    "call_number":"17966",
+    "campus":null,
+    "class_id":"J6950-20271-001",
+    "course_subtitle":"ARTS & CULTURE",
+    "department":"Journalism",
+    "department_code":"JOUR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/JOUR\/J6950-20271-001\/",
+    "location":"511A Journalism Building",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"6",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"TR",
+    "section_key":"20271JOUR6950J001",
+    "type":"SEMINAR"
+  },
+  {
+    "course_code":"JOUR J6950",
+    "course_title":"GRADUATE SEMINAR IN MAJOR",
+    "course_descr":null,
+    "instructor":"Aida Alami",
+    "scheduled_time_start":"9:00am",
+    "scheduled_time_end":"12:00pm",
+    "call_number":"17967",
+    "campus":null,
+    "class_id":"J6950-20271-003",
+    "course_subtitle":"POLITICS & GOV JOURNALISM SEM",
+    "department":"Journalism",
+    "department_code":"JOUR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/JOUR\/J6950-20271-003\/",
+    "location":"607B Journalism Building",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"6",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"TR",
+    "section_key":"20271JOUR6950J003",
+    "type":"SEMINAR"
+  },
+  {
+    "course_code":"JOUR J9042",
+    "course_title":"COMMUNICATION RESEARCH PROBLMS",
+    "course_descr":null,
+    "instructor":"Andie Tucher",
+    "scheduled_time_start":"2:00pm",
+    "scheduled_time_end":"4:00pm",
+    "call_number":"17968",
+    "campus":null,
+    "class_id":"J9042-20271-001",
+    "course_subtitle":"COMMUNICATION RESEARCH PR",
+    "department":"Journalism",
+    "department_code":"JOUR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/JOUR\/J9042-20271-001\/",
+    "location":"502 Journalism Building",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"T",
+    "section_key":"20271JOUR9042J001",
+    "type":"INDEPENDENT"
   },
   {
     "course_code":"JPNS GR5017",
@@ -116860,6 +116898,31 @@
     "scheduled_days":"MTWR",
     "section_key":"20271JPNS3006W002",
     "type":"LANGUAGE"
+  },
+  {
+    "course_code":"JTS_ OC7000",
+    "course_title":"JTS Cross-Registration",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17970",
+    "campus":null,
+    "class_id":"G7000-20271-001",
+    "course_subtitle":"Bib Lit II: Nevi'im\/Proph",
+    "department":"Jewish Theological Seminary",
+    "department_code":"JTS_",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/JTS_\/G7000-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"1-5",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271JTS_7000G001",
+    "type":"Transfer cre"
   },
   {
     "course_code":"JWST GU4155",
@@ -129433,7 +129496,7 @@
     "course_code":"MDES UN1102",
     "course_title":"ELEMENTARY TAMIL II",
     "course_descr":"Introduces students to the basic grammatical and syntactical skills required to function adequately in a Tamil-speaking environment. Of particular interest to students planning to conduct scholarly research or fieldwork in that region of the world. Introduces students to the rich culture of the Indian subcontinent where Tamil is spoken. No P\/D\/F or R credit is allowed for this class.",
-    "instructor":null,
+    "instructor":"Jesse Pruitt",
     "scheduled_time_start":"1:10pm",
     "scheduled_time_end":"2:00pm",
     "call_number":"13578",
@@ -129608,7 +129671,7 @@
     "course_code":"MDES UN1402",
     "course_title":"ELEMENTARY SANSKRIT II",
     "course_descr":"An introduction to classical Sanskrit. Grammar, and reading of texts. No P\/D\/F or R credit is allowed for this class.",
-    "instructor":null,
+    "instructor":"Jesse Pruitt",
     "scheduled_time_start":"9:10am",
     "scheduled_time_end":"10:00am",
     "call_number":"13577",
@@ -130197,7 +130260,7 @@
     "course_code":"MDES UN2402",
     "course_title":"INTERMEDIATE SANSKRIT II",
     "course_descr":"Reading and grammatical analysis of a literary text, chosen from the dramatic and narrative tradition. No P\/D\/F or R credit is allowed for this class.",
-    "instructor":null,
+    "instructor":"Jesse Pruitt",
     "scheduled_time_start":"2:10pm",
     "scheduled_time_end":"4:00pm",
     "call_number":"13579",
@@ -133901,7 +133964,7 @@
   {
     "course_code":"MECE E4998",
     "course_title":"MS PROJECTS IN MECH ENGINEER",
-    "course_descr":null,
+    "course_descr":"Master's level independent project involving theoretical, computational, experimental, or engineering design work. May be repeated, subject to Master's Program guidelines. Students must submit both a project outline prior to registration and a final project write-up at the end of the semester.",
     "instructor":"Cody Paige",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -135103,7 +135166,7 @@
   {
     "course_code":"MECE E9001",
     "course_title":"GRADUATE RESEARCH AND STUDY II",
-    "course_descr":null,
+    "course_descr":"Theoretical or experimental study or research in graduate areas in mechanical engineering and engineering science.",
     "instructor":"Cody Paige",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -135487,56 +135550,6 @@
     ],
     "scheduled_days":null,
     "section_key":"20271MEDI7201M009",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"MEDI M7201",
-    "course_title":"MEDICINE CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10723",
-    "campus":null,
-    "class_id":"M7201-20271-003",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"MEDI",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/MEDI\/M7201-20271-003\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271MEDI7201M003",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"MEDI M7201",
-    "course_title":"MEDICINE CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10724",
-    "campus":null,
-    "class_id":"M7201-20271-004",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"MEDI",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/MEDI\/M7201-20271-004\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271MEDI7201M004",
     "type":"INTERNSHIP"
   },
   {
@@ -138888,7 +138901,7 @@
   {
     "course_code":"MUSI GR6290",
     "course_title":"Practicum in Music Composition",
-    "course_descr":null,
+    "course_descr":"This course provides an opportunity for students in the Music Department\u2019s Composition DMA program to engage in off-campus practicum or internships in music composition for academic credit that will count towards the requirements for the degree.",
     "instructor":"Zosha Di Castri",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -140292,7 +140305,7 @@
   {
     "course_code":"MUSI UN3995",
     "course_title":"HONORS RESEARCH",
-    "course_descr":null,
+    "course_descr":"Prerequisites: a formal proposal to be submitted and approved prior to registration; see the director of undergraduate studies for details. A creative\/scholarly project conducted under faculty supervision, leading to completion of an honors essay, composition, or the equivalent.",
     "instructor":"Theodore S Moore",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -141606,106 +141619,6 @@
     "type":"INTERNSHIP"
   },
   {
-    "course_code":"NEUR M7201",
-    "course_title":"NEUROLOGY CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10741",
-    "campus":null,
-    "class_id":"M7201-20271-005",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"NEUR",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NEUR\/M7201-20271-005\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271NEUR7201M005",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"NEUR M7201",
-    "course_title":"NEUROLOGY CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10742",
-    "campus":null,
-    "class_id":"M7201-20271-006",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"NEUR",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NEUR\/M7201-20271-006\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271NEUR7201M006",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"NEUR M7201",
-    "course_title":"NEUROLOGY CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10743",
-    "campus":null,
-    "class_id":"M7201-20271-007",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"NEUR",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NEUR\/M7201-20271-007\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271NEUR7201M007",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"NEUR M7201",
-    "course_title":"NEUROLOGY CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10744",
-    "campus":null,
-    "class_id":"M7201-20271-008",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"NEUR",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NEUR\/M7201-20271-008\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271NEUR7201M008",
-    "type":"INTERNSHIP"
-  },
-  {
     "course_code":"NEUR M7205",
     "course_title":"NEUROSURGERY CLERKSHIP",
     "course_descr":null,
@@ -141828,106 +141741,6 @@
     ],
     "scheduled_days":null,
     "section_key":"20271NEUR7205M009",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"NEUR M7205",
-    "course_title":"NEUROSURGERY CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10751",
-    "campus":null,
-    "class_id":"M7205-20271-005",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"NEUR",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NEUR\/M7205-20271-005\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271NEUR7205M005",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"NEUR M7205",
-    "course_title":"NEUROSURGERY CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10752",
-    "campus":null,
-    "class_id":"M7205-20271-006",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"NEUR",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NEUR\/M7205-20271-006\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271NEUR7205M006",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"NEUR M7205",
-    "course_title":"NEUROSURGERY CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10753",
-    "campus":null,
-    "class_id":"M7205-20271-007",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"NEUR",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NEUR\/M7205-20271-007\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271NEUR7205M007",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"NEUR M7205",
-    "course_title":"NEUROSURGERY CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10754",
-    "campus":null,
-    "class_id":"M7205-20271-008",
-    "course_subtitle":null,
-    "department":"Medicine",
-    "department_code":"NEUR",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/NEUR\/M7205-20271-008\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271NEUR7205M008",
     "type":"INTERNSHIP"
   },
   {
@@ -149018,106 +148831,6 @@
     ],
     "scheduled_days":null,
     "section_key":"20271OBSG7201M009",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"OBSG M7201",
-    "course_title":"OBS\/GYN CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10725",
-    "campus":null,
-    "class_id":"M7201-20271-005",
-    "course_subtitle":"OB\/GYN CLERKSHIP",
-    "department":"Medicine",
-    "department_code":"OBSG",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/OBSG\/M7201-20271-005\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271OBSG7201M005",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"OBSG M7201",
-    "course_title":"OBS\/GYN CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10726",
-    "campus":null,
-    "class_id":"M7201-20271-006",
-    "course_subtitle":"OB\/GYN CLERKSHIP",
-    "department":"Medicine",
-    "department_code":"OBSG",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/OBSG\/M7201-20271-006\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271OBSG7201M006",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"OBSG M7201",
-    "course_title":"OBS\/GYN CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10727",
-    "campus":null,
-    "class_id":"M7201-20271-007",
-    "course_subtitle":"OB\/GYN CLERKSHIP",
-    "department":"Medicine",
-    "department_code":"OBSG",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/OBSG\/M7201-20271-007\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271OBSG7201M007",
-    "type":"INTERNSHIP"
-  },
-  {
-    "course_code":"OBSG M7201",
-    "course_title":"OBS\/GYN CLERKSHIP",
-    "course_descr":null,
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"10728",
-    "campus":null,
-    "class_id":"M7201-20271-008",
-    "course_subtitle":"OB\/GYN CLERKSHIP",
-    "department":"Medicine",
-    "department_code":"OBSG",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/OBSG\/M7201-20271-008\/",
-    "location":null,
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"0",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271OBSG7201M008",
     "type":"INTERNSHIP"
   },
   {
@@ -158347,31 +158060,6 @@
     ],
     "scheduled_days":"TR",
     "section_key":"20271PHYS8040G001",
-    "type":"LECTURE"
-  },
-  {
-    "course_code":"PHYS GR8049",
-    "course_title":"QUANTUM FIELD THEORY III",
-    "course_descr":"Advanced topics at the discretion of the instructor, including string theory, supersymmetry and other aspects of beyond-standard-model physics.",
-    "instructor":"Frederik Denef",
-    "scheduled_time_start":"4:10pm",
-    "scheduled_time_end":"5:25pm",
-    "call_number":"13401",
-    "campus":null,
-    "class_id":"G8049-20271-001",
-    "course_subtitle":null,
-    "department":"Physics",
-    "department_code":"PHYS",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/PHYS\/G8049-20271-001\/",
-    "location":"412 Pupin Laboratories",
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"3",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":"MW",
-    "section_key":"20271PHYS8049G001",
     "type":"LECTURE"
   },
   {
@@ -173652,6 +173340,33 @@
     "type":"SEMINAR"
   },
   {
+    "course_code":"PUBH P8407",
+    "course_title":"Healthy Longevity: From Society to Cell",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":"8:30am",
+    "scheduled_time_end":"11:20am",
+    "call_number":"17960",
+    "campus":null,
+    "class_id":"P8407-20271-001",
+    "course_subtitle":"Healthy Longevity",
+    "department":"Public Health",
+    "department_code":"PUBH",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/PUBH\/P8407-20271-001\/",
+    "location":null,
+    "method_of_instruction":"Hybrid",
+    "open_to":[
+      "Public Health"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"M",
+    "section_key":"20271PUBH8407P001",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"PUBH P9060",
     "course_title":"ESSENTIALS TEACHING AND COMMUNICATION",
     "course_descr":null,
@@ -175296,7 +175011,7 @@
     "course_code":"REGN IA6318",
     "course_title":"Governing Digital Europe",
     "course_descr":"This course examines how the European Union governs digital technologies through its most significant regulatory and policy initiatives. Students analyse how the EU seeks to govern and secure the digital domain through the General Data Protection Regulation (GDPR), the Digital Services Act (DSA), the Digital Markets Act (DMA), cloud sovereignty initiatives such as GAIA-X, the AI Act, and cybersecurity certification. The course situates these policies within broader scholarly debates on European market integration, security, and sovereignty. Through this interdisciplinary approach, students critically assess the political, normative, and geopolitical stakes of Europe\u2019s digital transformation and its ambition to regulate a contested global digital order. Assignments allow students to specialize in a specific domain of EU digital policy or member state, and examine how particular regulatory initiatives reflect broader normative tensions in the European governance of its digital future.",
-    "instructor":null,
+    "instructor":"Fabio Cristiano",
     "scheduled_time_start":"3:10pm",
     "scheduled_time_end":"5:00pm",
     "call_number":"15099",
@@ -186509,7 +186224,7 @@
   {
     "course_code":"SOCI BC3252",
     "course_title":"Reading Theory Workshop",
-    "course_descr":null,
+    "course_descr":"This tutorial focuses on dilemmas in contemporary social theory. We will carefully read passages from canonical texts alongside extensions and critiques responding to contemporary concerns. We will collectively analyze how these theories may be used to construct knowledge and research questions rooted in participants\u2019 experiences at Barnard and Columbia.",
     "instructor":"Andrew S Anastasi",
     "scheduled_time_start":"12:10pm",
     "scheduled_time_end":"1:00pm",
@@ -188241,6 +187956,56 @@
     ],
     "scheduled_days":"W",
     "section_key":"20271SOCW0008TZ44",
+    "type":"LABORATORY"
+  },
+  {
+    "course_code":"SOCW T0008",
+    "course_title":"MOTIVATIONAL INTERVIEWING LAB",
+    "course_descr":"The skills-based lab is a 7-week \u201chands-on\u201d training for all students enrolled in Foundation Year Field. The aim of the lab is to equip social work students with universal engagement and communication skills to support both professional development in the field and personal growth. The lab is designed to be highly interactive, with a strong emphasis on \u201cexperiential learning\u201d through role\/real play and ongoing feedback. The lab is led by certified skills-based lab instructors, who serve as facilitators in the process of student learning and practice.",
+    "instructor":"Andrew Hamid",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16297",
+    "campus":null,
+    "class_id":"T0008-20271-098",
+    "course_subtitle":"MOTIVATIONAL INTERVIEWING",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T0008-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW0008T098",
+    "type":"LABORATORY"
+  },
+  {
+    "course_code":"SOCW T0008",
+    "course_title":"MOTIVATIONAL INTERVIEWING LAB",
+    "course_descr":"The skills-based lab is a 7-week \u201chands-on\u201d training for all students enrolled in Foundation Year Field. The aim of the lab is to equip social work students with universal engagement and communication skills to support both professional development in the field and personal growth. The lab is designed to be highly interactive, with a strong emphasis on \u201cexperiential learning\u201d through role\/real play and ongoing feedback. The lab is led by certified skills-based lab instructors, who serve as facilitators in the process of student learning and practice.",
+    "instructor":"Andrew Hamid",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16298",
+    "campus":null,
+    "class_id":"T0008-20271-099",
+    "course_subtitle":"MOTIVATIONAL INTERVIEWING",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T0008-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW0008T099",
     "type":"LABORATORY"
   },
   {
@@ -190061,6 +189826,56 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"SOCW T6416",
+    "course_title":"PROGRAM EVAL IN SOCIAL SVCS",
+    "course_descr":null,
+    "instructor":"Monique Jethwani",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16295",
+    "campus":null,
+    "class_id":"T6416-20271-098",
+    "course_subtitle":"PROGRAM EVAL IN SOCIAL SV",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6416-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6416T098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T6416",
+    "course_title":"PROGRAM EVAL IN SOCIAL SVCS",
+    "course_descr":null,
+    "instructor":"Monique Jethwani",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16296",
+    "campus":null,
+    "class_id":"T6416-20271-099",
+    "course_subtitle":"PROGRAM EVAL IN SOCIAL SV",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6416-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6416T099",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"SOCW T6501",
     "course_title":"SOCIAL WORK RESEARCH",
     "course_descr":null,
@@ -190196,6 +190011,56 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"SOCW T6501",
+    "course_title":"SOCIAL WORK RESEARCH",
+    "course_descr":null,
+    "instructor":"Victoria A Frye",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16299",
+    "campus":null,
+    "class_id":"T6501-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6501-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6501T098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T6501",
+    "course_title":"SOCIAL WORK RESEARCH",
+    "course_descr":null,
+    "instructor":"Victoria A Frye",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16300",
+    "campus":null,
+    "class_id":"T6501-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6501-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6501T099",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"SOCW T6505",
     "course_title":"INTRO TO STATISTICS",
     "course_descr":null,
@@ -190299,6 +190164,56 @@
     ],
     "scheduled_days":"R",
     "section_key":"20271SOCW660ATD20",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T660A",
+    "course_title":"HUMAN BEHAVIOR AND THE SOCIAL ENVIRONMEN",
+    "course_descr":null,
+    "instructor":"Brenda Jones Harden",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16301",
+    "campus":null,
+    "class_id":"T660A-20271-098",
+    "course_subtitle":"HUMAN BEHAV\/SOC ENVIRMNT",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T660A-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW660AT098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T660A",
+    "course_title":"HUMAN BEHAVIOR AND THE SOCIAL ENVIRONMEN",
+    "course_descr":null,
+    "instructor":"Brenda Jones Harden",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16302",
+    "campus":null,
+    "class_id":"T660A-20271-099",
+    "course_subtitle":"HUMAN BEHAV\/SOC ENVIRMNT",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T660A-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW660AT099",
     "type":"LECTURE"
   },
   {
@@ -191463,6 +191378,56 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"SOCW T6801",
+    "course_title":"SOCIAL WELFARE POLICY",
+    "course_descr":null,
+    "instructor":"Neeraj Kaushal",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16303",
+    "campus":null,
+    "class_id":"T6801-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6801-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6801T098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T6801",
+    "course_title":"SOCIAL WELFARE POLICY",
+    "course_descr":null,
+    "instructor":"Neeraj Kaushal",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16306",
+    "campus":null,
+    "class_id":"T6801-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6801-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6801T099",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"SOCW T7100",
     "course_title":"FOUNDATIONS OF SW PRACTICE",
     "course_descr":null,
@@ -191541,6 +191506,56 @@
     ],
     "scheduled_days":"W",
     "section_key":"20271SOCW7100T003",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7100",
+    "course_title":"FOUNDATIONS OF SW PRACTICE",
+    "course_descr":null,
+    "instructor":"Richard T Hara",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16308",
+    "campus":null,
+    "class_id":"T7100-20271-098",
+    "course_subtitle":"FOUNDATIONS OF SW PRACTIC",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7100-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7100T098",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7100",
+    "course_title":"FOUNDATIONS OF SW PRACTICE",
+    "course_descr":null,
+    "instructor":"Richard T Hara",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16310",
+    "campus":null,
+    "class_id":"T7100-20271-099",
+    "course_subtitle":"FOUNDATIONS OF SW PRACTIC",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7100-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7100T099",
     "type":"PRACTICA"
   },
   {
@@ -191682,7 +191697,7 @@
     "course_code":"SOCW T7102",
     "course_title":"SOCIAL WORK PRACTICE II",
     "course_descr":null,
-    "instructor":"Faculty",
+    "instructor":"Beth Forhman",
     "scheduled_time_start":"2:00pm",
     "scheduled_time_end":"5:00pm",
     "call_number":"16169",
@@ -192006,7 +192021,57 @@
     "course_code":"SOCW T7102",
     "course_title":"SOCIAL WORK PRACTICE II",
     "course_descr":null,
-    "instructor":"Faculty",
+    "instructor":"Craig S Schwalbe",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16312",
+    "campus":null,
+    "class_id":"T7102-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7102-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7102T098",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7102",
+    "course_title":"SOCIAL WORK PRACTICE II",
+    "course_descr":null,
+    "instructor":"Craig S Schwalbe",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16313",
+    "campus":null,
+    "class_id":"T7102-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7102-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7102T099",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7102",
+    "course_title":"SOCIAL WORK PRACTICE II",
+    "course_descr":null,
+    "instructor":"Elena Hernandez-Cordova",
     "scheduled_time_start":"9:00am",
     "scheduled_time_end":"12:00pm",
     "call_number":"16389",
@@ -192486,6 +192551,56 @@
     ],
     "scheduled_days":"M",
     "section_key":"20271SOCW7103TD26",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7103",
+    "course_title":"ADVOCACY IN SW PRACTICE",
+    "course_descr":null,
+    "instructor":"Brooke S West",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16314",
+    "campus":null,
+    "class_id":"T7103-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7103-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7103T098",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7103",
+    "course_title":"ADVOCACY IN SW PRACTICE",
+    "course_descr":null,
+    "instructor":"Brooke S West",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16315",
+    "campus":null,
+    "class_id":"T7103-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7103-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7103T099",
     "type":"PRACTICA"
   },
   {
@@ -194793,6 +194908,56 @@
     ],
     "scheduled_days":"M",
     "section_key":"20271SOCW7501TD20",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T7501",
+    "course_title":"CLINICAL CASE EVALUATION",
+    "course_descr":null,
+    "instructor":"Amy S Kapadia",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16316",
+    "campus":null,
+    "class_id":"T7501-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7501-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7501T098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T7501",
+    "course_title":"CLINICAL CASE EVALUATION",
+    "course_descr":null,
+    "instructor":"Amy S Kapadia",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16317",
+    "campus":null,
+    "class_id":"T7501-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7501-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7501T099",
     "type":"LECTURE"
   },
   {
@@ -202995,11 +203160,7 @@
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/G2108-20271-001\/",
     "location":null,
     "method_of_instruction":"In-Person",
-    "open_to":[
-      "Columbia College",
-      "Engineering:Undergraduate",
-      "General Studies"
-    ],
+    "open_to":null,
     "points":"3",
     "prerequisites":[
 
