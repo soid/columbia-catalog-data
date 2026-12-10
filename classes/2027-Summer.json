@@ -6923,7 +6923,7 @@
   {
     "course_code":"STAT S4204",
     "course_title":"STATISTICAL INFERENCE",
-    "course_descr":"Prerequisites: STAT W3105 Intro. to Probability or STAT W4105 Probability, or the equivalent. Calculus-based introduction to the theory of statistics. Useful distributions, law of large numbers and central limit theorem, point estimation, hypothesis testing, confidence intervals, maximum likelihood, likelihood ratio tests, nonparametric procedures, theory of least squares and analysis of variance.",
+    "course_descr":"Prerequisites: STAT GU4203. At least one semester of calculus is required; two or three semesters are strongly recommended. Calculus-based introduction to the theory of statistics. Useful distributions, law of large numbers and central limit theorem, point estimation, hypothesis testing, confidence intervals maximum likelihood, likelihood ratio tests, nonparametric procedures, theory of least squares and analysis of variance.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -6940,8 +6940,7 @@
     "points":"3",
     "prerequisites":[
       [
-        "STAT W3105",
-        "STAT W4105"
+        "STAT GU4203"
       ]
     ],
     "scheduled_days":null,
