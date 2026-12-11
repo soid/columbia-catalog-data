@@ -6419,7 +6419,7 @@
   {
     "course_code":"ANTH GU4414",
     "course_title":"Lab Methods: Archaeobotany",
-    "course_descr":null,
+    "course_descr":"This class teaches the basics of archaeobotany, the study of people and plant relationships in the past, with a focus on macrobotanical materials. Each week will involve a mix of seminar and laboratory practicums focused on building the skills needed to conduct independent archaeobotanical research. Students will work with an assemblage of macrobotanical remains from highland Madagascar, including seeds, wood, and other plant tissues visible with low powered microscopy.",
     "instructor":"Zoe Crossland",
     "scheduled_time_start":"10:00am",
     "scheduled_time_end":"12:00pm",
@@ -6444,7 +6444,7 @@
   {
     "course_code":"ANTH GU4414",
     "course_title":"Lab Methods: Archaeobotany",
-    "course_descr":null,
+    "course_descr":"This class teaches the basics of archaeobotany, the study of people and plant relationships in the past, with a focus on macrobotanical materials. Each week will involve a mix of seminar and laboratory practicums focused on building the skills needed to conduct independent archaeobotanical research. Students will work with an assemblage of macrobotanical remains from highland Madagascar, including seeds, wood, and other plant tissues visible with low powered microscopy.",
     "instructor":"Zoe Crossland",
     "scheduled_time_start":"10:00am",
     "scheduled_time_end":"12:00pm",
@@ -23904,7 +23904,7 @@
     "department":"Biomedical Engineering",
     "department_code":"BMEN",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/BMEN\/E4590-20271-001\/",
-    "location":null,
+    "location":"702 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Engineering:Graduate",
@@ -25019,6 +25019,34 @@
     ],
     "scheduled_days":null,
     "section_key":"20271BMEN9100E039",
+    "type":"INDEPENDENT"
+  },
+  {
+    "course_code":"BMEN E9100",
+    "course_title":"MASTERS RESEARCH",
+    "course_descr":null,
+    "instructor":"Gordana Vunjak-Novakovic",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17998",
+    "campus":null,
+    "class_id":"E9100-20271-040",
+    "course_subtitle":null,
+    "department":"Biomedical Engineering",
+    "department_code":"BMEN",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/BMEN\/E9100-20271-040\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Engineering:Graduate",
+      "Engineering:Undergraduate"
+    ],
+    "points":"1-6",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271BMEN9100E040",
     "type":"INDEPENDENT"
   },
   {
@@ -35686,7 +35714,7 @@
   {
     "course_code":"CHEN E3999",
     "course_title":"UNDERGRADUATE FIELDWORK",
-    "course_descr":null,
+    "course_descr":"Provides work experience on chemical engineering in relevant intern or fieldwork experience as part of their program of study as determined by the instructor. Written application must be made prior to registration outlining proposed internship\/study program. A written report describing the experience and how it relates to the chemical engineering core curriculum is required. Employer feedback on student performance and the quality of the report are the basis of the grade. This course may not be taken for pass\/fail or audited. May not be used as a technical or non\u00adtechnical elective. May be repeated for credit, but no more than 3 points total of CHEN E3999 may be used for degree credit.\u00a0International students must also consult with the International Students and Scholars Office.",
     "instructor":"Daniel Esposito",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -35707,7 +35735,9 @@
     ],
     "points":"1-2",
     "prerequisites":[
-
+      [
+        "CHEN E3999"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20271CHEN3999E001",
@@ -57989,6 +58019,31 @@
     "type":"INDEPENDENT"
   },
   {
+    "course_code":"ECON BC3098",
+    "course_title":"GUIDED RESEARCH IN ECONOMICS",
+    "course_descr":null,
+    "instructor":"Thuy Nguyen",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"01202",
+    "campus":null,
+    "class_id":"X3098-20271-002",
+    "course_subtitle":"GUIDED RESEARCH IN ECONOM",
+    "department":"Economics @Barnard",
+    "department_code":"ECON",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ECON\/X3098-20271-002\/",
+    "location":null,
+    "method_of_instruction":null,
+    "open_to":null,
+    "points":"1-2",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271ECON3098X002",
+    "type":"INDEPENDENT"
+  },
+  {
     "course_code":"ECON BC3118",
     "course_title":"ECONOMETRICS LAB\/RECITATION",
     "course_descr":null,
@@ -68471,7 +68526,7 @@
   {
     "course_code":"ELEN E6002",
     "course_title":"ADVANCED PROJECTS",
-    "course_descr":null,
+    "course_descr":"May be repeated for up to 6 points of credit. Graduate-level projects in various areas of electrical engineering and computer science. In consultation with an instructor, each student designs his or her project depending on the students previous training and experience. Students should consult with a professor in their area for detailed arrangements no later than the last day of registration.",
     "instructor":"Zishen Wan",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -90870,6 +90925,31 @@
     "type":"SEMINAR"
   },
   {
+    "course_code":"FREN GU4270",
+    "course_title":"Theater, Controversy, and Cultural Autho",
+    "course_descr":null,
+    "instructor":"Alexis Stanley",
+    "scheduled_time_start":"6:10pm",
+    "scheduled_time_end":"8:00pm",
+    "call_number":"17995",
+    "campus":null,
+    "class_id":"W4270-20271-001",
+    "course_subtitle":"Theater, Controversy, Cul",
+    "department":"French",
+    "department_code":"FREN",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/FREN\/W4270-20271-001\/",
+    "location":"308A Lewisohn Hall",
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"T",
+    "section_key":"20271FREN4270W001",
+    "type":"SEMINAR"
+  },
+  {
     "course_code":"FREN GU4819",
     "course_title":"IMAGES OF THE FRENCH REVOLUTION",
     "course_descr":"Along with the American Revolution which immediately preceded it, the French Revolution was the most important political event in modern history. The bloody end of the 18th century ushered in modernity, retrospectively marking a definitive break between \u201cearly modern\u201d and \u201cmodern\u201d eras. The French Revolution has been endlessly and variously mythologized and analyzed, as well as depicted in polemical writings, novels, poetry, theater, film, and opera. This course is designed as an overview of responses to the ten-year event, concentrating on popular depictions in Francophone and Anglophone works. We will start with contemporary responses and move on through 19th- and 20th-century literary representations of the Revolution, including plays and films, both adaptations of literary responses and original treatments. Readings will include works by Wordsworth, Coleridge, Burke, Wollestonecraft, Sade, and Dickens, along with more recent responses.",
@@ -103984,7 +104064,7 @@
     "course_code":"HUMA UN1121",
     "course_title":"Art Humanities",
     "course_descr":"Discussion and analysis of the artistic qualities and significance of selected works of painting, sculpture, and architecture from the Parthenon in Athens to works of the 20th century.",
-    "instructor":"Seher Agarwala",
+    "instructor":"Irina T Oryshkevich",
     "scheduled_time_start":"8:40am",
     "scheduled_time_end":"9:55am",
     "call_number":"12047",
@@ -104071,7 +104151,7 @@
     "course_code":"HUMA UN1121",
     "course_title":"Art Humanities",
     "course_descr":"Discussion and analysis of the artistic qualities and significance of selected works of painting, sculpture, and architecture from the Parthenon in Athens to works of the 20th century.",
-    "instructor":"Seher Agarwala",
+    "instructor":"Irina T Oryshkevich",
     "scheduled_time_start":"10:10am",
     "scheduled_time_end":"11:25am",
     "call_number":"12050",
@@ -104477,7 +104557,7 @@
     "course_code":"HUMA UN1121",
     "course_title":"Art Humanities",
     "course_descr":"Discussion and analysis of the artistic qualities and significance of selected works of painting, sculpture, and architecture from the Parthenon in Athens to works of the 20th century.",
-    "instructor":"Irina T Oryshkevich",
+    "instructor":"Seher Agarwala",
     "scheduled_time_start":"5:40pm",
     "scheduled_time_end":"6:55pm",
     "call_number":"12065",
@@ -104564,7 +104644,7 @@
     "course_code":"HUMA UN1121",
     "course_title":"Art Humanities",
     "course_descr":"Discussion and analysis of the artistic qualities and significance of selected works of painting, sculpture, and architecture from the Parthenon in Athens to works of the 20th century.",
-    "instructor":"Irina T Oryshkevich",
+    "instructor":"Seher Agarwala",
     "scheduled_time_start":"7:40pm",
     "scheduled_time_end":"8:55pm",
     "call_number":"12068",
@@ -105288,7 +105368,7 @@
   {
     "course_code":"HUMA UN1121",
     "course_title":"Art Humanities",
-    "course_descr":null,
+    "course_descr":"Discussion and analysis of the artistic qualities and significance of selected works of painting, sculpture, and architecture from the Parthenon in Athens to works of the 20th century.",
     "instructor":"Holger A Klein",
     "scheduled_time_start":"10:10am",
     "scheduled_time_end":"11:25am",
@@ -105956,7 +106036,7 @@
     "course_code":"HUMA UN1123",
     "course_title":"Music Humanities",
     "course_descr":"Analysis and discussion of representative works from the Middle Ages to the present.",
-    "instructor":null,
+    "instructor":"Ralph R Whyte",
     "scheduled_time_start":"8:40am",
     "scheduled_time_end":"9:55am",
     "call_number":"10904",
@@ -108003,10 +108083,7 @@
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/IEOR\/E4402-20271-001\/",
     "location":"301 Pupin Laboratories",
     "method_of_instruction":"In-Person",
-    "open_to":[
-      "Engineering:Graduate",
-      "Engineering:Undergraduate"
-    ],
+    "open_to":null,
     "points":"3",
     "prerequisites":[
 
@@ -129540,8 +129617,8 @@
   },
   {
     "course_code":"MDES GU4328",
-    "course_title":"The Resilience of Memory: Armenian Genoc",
-    "course_descr":"Genocide has indelibly marked the last century. Survivors of these crimes have sought justice and reparations, while also struggling to keep alive the memory of all that was lost. Words and images are employed in this struggle. The literary, performing, and visual arts play key roles in resisting the destruction of memory. Genocide is a crime whose aim is not just the annihilation of biological individuals but of social groups and their cultural heritage. Words (in the form of poetry, memoir, drama, fiction) and images (in the form of photography, film, painting) are used to combat the forgetting, the denial, and the distorting of genocidal crimes.\n  \nThis course will explore the ways these forms of memory resilience work in the case of the Armenian Genocide. While often under-appreciated, Armenians began a process of reflection upon and resistance against their cultural loss in the decades after 1915. Yet it took another generation for artists and writers to foreground this resistance in their creative output. In parallel to the Jewish response to the Holocaust, the 1960\u2019s and 70\u2019s saw the awakening of a greater Armenian public response to the genocide. Along with memorialization and demands for justice, a heightened critical reflection on the meaning of loss took place. Historical studies of the genocide multiplied adding to our understanding of the nature and causes of the violence. Alongside such scholarship the broader discipline of memory studies has immeasurable added to our understanding of 1915. \u00a0\n  \nThe literature and critical study of the Holocaust and other genocides will help us understand the Armenian resilience of memory. The art and literature we explore will be supplemented by dialogue (in-person or virtually) with writers and artists whose works of resistance continue to be created today.",
+    "course_title":"The Resilience of Memory: Literary and V",
+    "course_descr":"Genocide has indelibly marked the last century. Survivors of these crimes have sought justice and reparations, while also struggling to keep alive the memory of all that was lost. Words and images are employed in this struggle. The literary, performing, and visual arts play key roles in resisting the destruction of memory. Genocide is a crime whose aim is not just the annihilation of biological individuals, but destruction of social groups and their cultural heritage. Words (in the form of poetry, memoir, drama, fiction) and images (in the form of photography, film, painting) are used to combat the forgetting, the denial, and the distorting of genocidal crimes.\n  \nThis course will explore the ways these forms of memory resilience work in the case of the Armenian Genocide (1915 \u2013 1923). While often under-appreciated, Armenians began a process of reflection upon and resistance against their cultural loss during the genocide and in the decades immediately after 1915. Yet it took another generation for artists and writers to foreground this resistance in their creative output. In parallel to the Jewish response to the Holocaust, the 1960\u2019s and 70\u2019s saw the awakening of a greater Armenian public response to the injustice and the trauma of the genocide. Along with memorialization and demands for justice, a heightened critical reflection on the meaning of loss took place. Historical studies of the genocide multiplied, adding to our understanding of the nature and causes of the violence. The third generation of artists and writers have now added to this canon. Alongside such scholarship the broader discipline of memory studies has immeasurably added to our understanding of their responses to this crime. The arts, both the literary and visual, have pushed back against the silence and denial of the crime.\n  \nCritical literature on the Holocaust and other genocides will help us understand the Armenian resilience of memory. The art and literature we explore will be supplemented by dialogue (in-person or virtually) with writers and artists whose works of resistance continue to be created today.",
     "instructor":"Armen Marsoobian",
     "scheduled_time_start":"12:10pm",
     "scheduled_time_end":"2:00pm",
@@ -144308,7 +144385,9 @@
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/NURS\/N4235-20271-D01\/",
     "location":null,
     "method_of_instruction":"On-Line Only",
-    "open_to":null,
+    "open_to":[
+      "Nursing"
+    ],
     "points":"1",
     "prerequisites":[
 
@@ -161457,6 +161536,60 @@
     "scheduled_days":null,
     "section_key":"20271PHYS3900W001",
     "type":"INDEPENDENT"
+  },
+  {
+    "course_code":"PHYT M8003",
+    "course_title":"Clinical Education Seminar I",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17996",
+    "campus":null,
+    "class_id":"M8003-20271-081",
+    "course_subtitle":"Clinical Education",
+    "department":"Physical Therapy",
+    "department_code":"PHYT",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/PHYT\/M8003-20271-081\/",
+    "location":null,
+    "method_of_instruction":"Hybrid 20-79",
+    "open_to":[
+      "Physical Therapy"
+    ],
+    "points":"1",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271PHYT8003M081",
+    "type":"SEMINAR"
+  },
+  {
+    "course_code":"PHYT M8005",
+    "course_title":"Clinical Education Seminar III",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17997",
+    "campus":null,
+    "class_id":"M8005-20271-082",
+    "course_subtitle":"Clinical Education",
+    "department":"Physical Therapy",
+    "department_code":"PHYT",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/PHYT\/M8005-20271-082\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Physical Therapy"
+    ],
+    "points":"1",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271PHYT8005M082",
+    "type":"SEMINAR"
   },
   {
     "course_code":"PLAN A4022",
@@ -201624,7 +201757,7 @@
   {
     "course_code":"STAT GU4203",
     "course_title":"PROBABILITY THEORY",
-    "course_descr":null,
+    "course_descr":"Prerequisites: At least one semester, and preferably two, of calculus. An introductory course (STAT UN1201, preferably) is strongly recommended. A calculus-based introduction to probability theory. A quick review of multivariate calculus is provided. Topics covered include random variables, conditional probability, expectation, independence, Bayes\u2019 rule, important distributions, joint distributions, moment generating functions, central limit theorem, laws of large numbers and Markov\u2019s inequality.",
     "instructor":"Gabriel Young",
     "scheduled_time_start":"1:10pm",
     "scheduled_time_end":"2:25pm",
@@ -201644,7 +201777,9 @@
     ],
     "points":"3",
     "prerequisites":[
-
+      [
+        "STAT UN1201"
+      ]
     ],
     "scheduled_days":"TR",
     "section_key":"20271STAT4203W003",
@@ -208642,7 +208777,7 @@
   {
     "course_code":"THTR UN3999",
     "course_title":"INDEPENDENT STUDY",
-    "course_descr":null,
+    "course_descr":"Prerequisites: Permission of the instructor and the chair required. Students submit, before the semester begins, a detailed proposal for independent research to a faculty sponsor.",
     "instructor":"Brian Kulick",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
