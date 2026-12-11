@@ -826,7 +826,7 @@
     "department":"Actuarial Science",
     "department_code":"ACTU",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ACTU\/K5842-20271-001\/",
-    "location":null,
+    "location":"607 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"3",
@@ -17320,6 +17320,7 @@
     "location":"20-200 Presbyterian Hospital",
     "method_of_instruction":"In-Person",
     "open_to":[
+      "Engineering:Graduate",
       "GSAS"
     ],
     "points":"3",
@@ -46612,7 +46613,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":"WR",
+    "scheduled_days":"TR",
     "section_key":"20271COMS3997X005",
     "type":"SEMINAR"
   },
@@ -68468,6 +68469,31 @@
     "type":"INDEPENDENT"
   },
   {
+    "course_code":"ELEN E6002",
+    "course_title":"ADVANCED PROJECTS",
+    "course_descr":null,
+    "instructor":"Zishen Wan",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"17994",
+    "campus":null,
+    "class_id":"E6002-20271-039",
+    "course_subtitle":null,
+    "department":"Electrical Engineering",
+    "department_code":"ELEN",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ELEN\/E6002-20271-039\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"1-4",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271ELEN6002E039",
+    "type":"INDEPENDENT"
+  },
+  {
     "course_code":"ELEN E6312",
     "course_title":"ADV ANALOG INTEGRATED CIRCUITS",
     "course_descr":"Integrated circuit device characteristics and models; temperature- and supply-independent biasing; IC operational amplifier analysis and design and their applications; feedback amplifiers, stability and frequency compensation techniques; noise in circuits and low-noise design; mismatch in circuits and low-offset design. Computer-aided analysis techniques are used in homework(s) or a design project.",
@@ -80758,7 +80784,7 @@
     "department":"Enterprise Risk Management",
     "department_code":"ERMC",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ERMC\/K5100-20271-001\/",
-    "location":null,
+    "location":"332 Uris Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Professional Studies"
@@ -81838,7 +81864,7 @@
     "department":"Enterprise Risk Management",
     "department_code":"ERMC",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ERMC\/K5390-20271-D02\/",
-    "location":null,
+    "location":"ONLINE ONLY",
     "method_of_instruction":"On-Line Only",
     "open_to":[
       "Professional Studies"
@@ -85968,7 +85994,7 @@
     "course_descr":null,
     "instructor":"Jane Gaines",
     "scheduled_time_start":"2:10pm",
-    "scheduled_time_end":"4:55pm",
+    "scheduled_time_end":"5:55pm",
     "call_number":"13022",
     "campus":null,
     "class_id":"W5010-20271-001",
@@ -85976,7 +86002,7 @@
     "department":"Film",
     "department_code":"FILM",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/FILM\/W5010-20271-001\/",
-    "location":"511 Dodge Hall",
+    "location":null,
     "method_of_instruction":"In-Person",
     "open_to":[
       "GSAS",
@@ -86408,7 +86434,7 @@
     "course_descr":"This course rethinks the ;birth of cinema; from the vantage of ;when old media was new.; Following standard approaches, it moves from actualities to fiction, from the ;cinema of attractions; to narrative, from the cinematographe to cinema, from cottage industry to studio system. Units in silent film music, early genres, film piracy and copyright, word and moving image, and restoration--the film archivists dilemma in the digital era. FILM W2011",
     "instructor":"Jane Gaines",
     "scheduled_time_start":"2:10pm",
-    "scheduled_time_end":"4:55pm",
+    "scheduled_time_end":"5:55pm",
     "call_number":"12896",
     "campus":null,
     "class_id":"W2010-20271-001",
@@ -141695,7 +141721,7 @@
     "department":"Negotiation & Conflict Resolution",
     "department_code":"NECR",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/NECR\/K6250-20271-002\/",
-    "location":"212D Lewisohn Hall, Saturday 10:00am-4:00pm 212D Lewisohn Hall, Tuesday 6:10pm-8:40pm 411 Hamilton Hall",
+    "location":"606 Martin Luther King Building, Saturday 10:00am-4:00pm 606 Martin Luther King Building, Tuesday 6:10pm-8:40pm 411 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Professional Studies"
@@ -176042,7 +176068,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":"TR",
+    "scheduled_days":"MW",
     "section_key":"20271RELI1612W001",
     "type":"LECTURE"
   },
@@ -189726,6 +189752,56 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"SOCW T6416",
+    "course_title":"PROGRAM EVAL IN SOCIAL SVCS",
+    "course_descr":null,
+    "instructor":"Monique Jethwani",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16295",
+    "campus":null,
+    "class_id":"T6416-20271-098",
+    "course_subtitle":"PROGRAM EVAL IN SOCIAL SV",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6416-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6416T098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T6416",
+    "course_title":"PROGRAM EVAL IN SOCIAL SVCS",
+    "course_descr":null,
+    "instructor":"Monique Jethwani",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16296",
+    "campus":null,
+    "class_id":"T6416-20271-099",
+    "course_subtitle":"PROGRAM EVAL IN SOCIAL SV",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6416-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6416T099",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"SOCW T6501",
     "course_title":"SOCIAL WORK RESEARCH",
     "course_descr":null,
@@ -189858,6 +189934,56 @@
     ],
     "scheduled_days":"R",
     "section_key":"20271SOCW6501TD20",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T6501",
+    "course_title":"SOCIAL WORK RESEARCH",
+    "course_descr":null,
+    "instructor":"Victoria A Frye",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16299",
+    "campus":null,
+    "class_id":"T6501-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6501-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6501T098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T6501",
+    "course_title":"SOCIAL WORK RESEARCH",
+    "course_descr":null,
+    "instructor":"Victoria A Frye",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16300",
+    "campus":null,
+    "class_id":"T6501-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6501-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6501T099",
     "type":"LECTURE"
   },
   {
@@ -190014,6 +190140,56 @@
     ],
     "scheduled_days":"R",
     "section_key":"20271SOCW660ATD20",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T660A",
+    "course_title":"HUMAN BEHAVIOR AND THE SOCIAL ENVIRONMEN",
+    "course_descr":null,
+    "instructor":"Brenda Jones Harden",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16301",
+    "campus":null,
+    "class_id":"T660A-20271-098",
+    "course_subtitle":"HUMAN BEHAV\/SOC ENVIRMNT",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T660A-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW660AT098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T660A",
+    "course_title":"HUMAN BEHAVIOR AND THE SOCIAL ENVIRONMEN",
+    "course_descr":null,
+    "instructor":"Brenda Jones Harden",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16302",
+    "campus":null,
+    "class_id":"T660A-20271-099",
+    "course_subtitle":"HUMAN BEHAV\/SOC ENVIRMNT",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T660A-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW660AT099",
     "type":"LECTURE"
   },
   {
@@ -191178,6 +191354,56 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"SOCW T6801",
+    "course_title":"SOCIAL WELFARE POLICY",
+    "course_descr":null,
+    "instructor":"Neeraj Kaushal",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16303",
+    "campus":null,
+    "class_id":"T6801-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6801-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6801T098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T6801",
+    "course_title":"SOCIAL WELFARE POLICY",
+    "course_descr":null,
+    "instructor":"Neeraj Kaushal",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16306",
+    "campus":null,
+    "class_id":"T6801-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6801-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6801T099",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"SOCW T7100",
     "course_title":"FOUNDATIONS OF SW PRACTICE",
     "course_descr":null,
@@ -191256,6 +191482,56 @@
     ],
     "scheduled_days":"W",
     "section_key":"20271SOCW7100T003",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7100",
+    "course_title":"FOUNDATIONS OF SW PRACTICE",
+    "course_descr":null,
+    "instructor":"Richard T Hara",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16308",
+    "campus":null,
+    "class_id":"T7100-20271-098",
+    "course_subtitle":"FOUNDATIONS OF SW PRACTIC",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7100-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7100T098",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7100",
+    "course_title":"FOUNDATIONS OF SW PRACTICE",
+    "course_descr":null,
+    "instructor":"Richard T Hara",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16310",
+    "campus":null,
+    "class_id":"T7100-20271-099",
+    "course_subtitle":"FOUNDATIONS OF SW PRACTIC",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7100-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7100T099",
     "type":"PRACTICA"
   },
   {
@@ -191715,6 +191991,56 @@
     ],
     "scheduled_days":"R",
     "section_key":"20271SOCW7102TD26",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7102",
+    "course_title":"SOCIAL WORK PRACTICE II",
+    "course_descr":null,
+    "instructor":"Craig S Schwalbe",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16312",
+    "campus":null,
+    "class_id":"T7102-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7102-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7102T098",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7102",
+    "course_title":"SOCIAL WORK PRACTICE II",
+    "course_descr":null,
+    "instructor":"Craig S Schwalbe",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16313",
+    "campus":null,
+    "class_id":"T7102-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7102-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7102T099",
     "type":"PRACTICA"
   },
   {
@@ -192201,6 +192527,56 @@
     ],
     "scheduled_days":"M",
     "section_key":"20271SOCW7103TD26",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7103",
+    "course_title":"ADVOCACY IN SW PRACTICE",
+    "course_descr":null,
+    "instructor":"Brooke S West",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16314",
+    "campus":null,
+    "class_id":"T7103-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7103-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7103T098",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T7103",
+    "course_title":"ADVOCACY IN SW PRACTICE",
+    "course_descr":null,
+    "instructor":"Brooke S West",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16315",
+    "campus":null,
+    "class_id":"T7103-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7103-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7103T099",
     "type":"PRACTICA"
   },
   {
@@ -194508,6 +194884,56 @@
     ],
     "scheduled_days":"M",
     "section_key":"20271SOCW7501TD20",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T7501",
+    "course_title":"CLINICAL CASE EVALUATION",
+    "course_descr":null,
+    "instructor":"Amy S Kapadia",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16316",
+    "campus":null,
+    "class_id":"T7501-20271-098",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7501-20271-098\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7501T098",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"SOCW T7501",
+    "course_title":"CLINICAL CASE EVALUATION",
+    "course_descr":null,
+    "instructor":"Amy S Kapadia",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"16317",
+    "campus":null,
+    "class_id":"T7501-20271-099",
+    "course_subtitle":null,
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T7501-20271-099\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW7501T099",
     "type":"LECTURE"
   },
   {
@@ -198500,7 +198926,7 @@
     "department":"Enterprise Risk Management",
     "department_code":"SPMG",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SPMG\/K5009-20271-001\/",
-    "location":null,
+    "location":"329 Uris Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Professional Studies"
@@ -199888,7 +200314,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/W5231-20271-001\/",
-    "location":"329 Pupin Laboratories",
+    "location":"517 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Engineering:Graduate",
@@ -201594,7 +202020,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/W4231-20271-001\/",
-    "location":"329 Pupin Laboratories",
+    "location":"517 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
