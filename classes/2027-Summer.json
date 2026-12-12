@@ -325,6 +325,31 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"AHUM S2901",
+    "course_title":"MASTERPIECES-INDIAN ART & ARCH",
+    "course_descr":null,
+    "instructor":"Mikael B Muehlbauer",
+    "scheduled_time_start":"1:00pm",
+    "scheduled_time_end":"4:10pm",
+    "call_number":"10328",
+    "campus":null,
+    "class_id":"S2901-20272-001",
+    "course_subtitle":"MASTERPIECES-INDIAN ART &",
+    "department":"Summer Session (SUMM)",
+    "department_code":"AHUM",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/AHUM\/S2901-20272-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"MW",
+    "section_key":"20272AHUM2901S001",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"AHUM UN1399",
     "course_title":"COLLOQUIUM ON MAJOR TEXTS",
     "course_descr":"Readings in translation and discussion of texts of Middle Eastern and Indian origin. Readings may include the Quran, Islamic philosophy, Sufi poetry, the Upanishads, Buddhist sutras, the Bhagavad Gita, Indian epics and drama, and Gandhis Autobiography.",
@@ -448,6 +473,31 @@
     "scheduled_days":"MW",
     "section_key":"20272ANTH3751W001",
     "type":"SEMINAR"
+  },
+  {
+    "course_code":"ASTR S1403",
+    "course_title":"EARTH, MOON AND PLANETS",
+    "course_descr":null,
+    "instructor":"James H Applegate",
+    "scheduled_time_start":"1:00pm",
+    "scheduled_time_end":"4:10pm",
+    "call_number":"10327",
+    "campus":null,
+    "class_id":"S1403-20272-001",
+    "course_subtitle":null,
+    "department":"Summer Session (SUMM)",
+    "department_code":"ASTR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ASTR\/S1403-20272-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"TR",
+    "section_key":"20272ASTR1403S001",
+    "type":"LECTURE"
   },
   {
     "course_code":"ASTR UN1404",
@@ -639,9 +689,9 @@
     "course_code":"CHEM S0001",
     "course_title":"PREPARATION-COLLEGE CHEMISTRY",
     "course_descr":"This course is preparation for Chemistry UN1403 or the equivalent, as well as for other science courses. It is intended for students who have not attended school for some time or who do not have a firm grasp of high school chemistry. Topics include inorganic nomenclature, chemical reactions, chemical bonding and its relation to molecular structure, stoichiometry, periodic properties of elements, chemical equilibrium, gas laws, acids and bases, and electrochemistry.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Luis A Avila",
+    "scheduled_time_start":"6:15pm",
+    "scheduled_time_end":"7:50pm",
     "call_number":"10212",
     "campus":null,
     "class_id":"S0001-20272-001",
@@ -658,7 +708,7 @@
         "UN1403"
       ]
     ],
-    "scheduled_days":null,
+    "scheduled_days":"MTWR",
     "section_key":"20272CHEM0001S001",
     "type":"LECTURE"
   },
@@ -666,9 +716,9 @@
     "course_code":"CHEM S0001",
     "course_title":"PREPARATION-COLLEGE CHEMISTRY",
     "course_descr":"This course is preparation for Chemistry UN1403 or the equivalent, as well as for other science courses. It is intended for students who have not attended school for some time or who do not have a firm grasp of high school chemistry. Topics include inorganic nomenclature, chemical reactions, chemical bonding and its relation to molecular structure, stoichiometry, periodic properties of elements, chemical equilibrium, gas laws, acids and bases, and electrochemistry.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Sarah J Hansen",
+    "scheduled_time_start":"6:10pm",
+    "scheduled_time_end":"7:35pm",
     "call_number":"10213",
     "campus":null,
     "class_id":"S0001-20272-D01",
@@ -676,7 +726,7 @@
     "department":"Summer Session (SUMM)",
     "department_code":"CHEM",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/CHEM\/S0001-20272-D01\/",
-    "location":null,
+    "location":"ONLINE ONLY",
     "method_of_instruction":"On-Line Only",
     "open_to":null,
     "points":"0",
@@ -685,7 +735,7 @@
         "UN1403"
       ]
     ],
-    "scheduled_days":null,
+    "scheduled_days":"TR",
     "section_key":"20272CHEM0001SD01",
     "type":"LECTURE"
   },
@@ -693,9 +743,9 @@
     "course_code":"CHEM S1403",
     "course_title":"GENERAL CHEMISTRY I-LECTURES",
     "course_descr":"Prerequisites: high school chemistry and algebra, CHEM S0001, or the department's permission. Topics include stoichiometry, states of matter, nuclear properties, electronic structures of atoms, periodic properties, chemical bonding, molecular geometry, introduction to quantum mechanics and atomic theory, introduction to organic, biological chemistry and inorganic coordination chemistry. Topical subjects may include spectroscopy, solid state and materials science, polymer science and macromolecular structures. The order of presentation of topics may differ from the order presented here. Students are required to attend the separate daily morning recitations which accompany the lectures (total time block: MTWR 9:30-12:20). Registering for CHEM S1403D will automatically register students for the recitation section. Students who wish to take the full sequence of General Chemistry Lectures and General Chemistry Laboratory should also register for CHEM S1404Q and CHEM S1500 (see below). This course is equivalent to CHEM W1403 General Chemistry I Lecture.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Jason G Polisar",
+    "scheduled_time_start":"9:30am",
+    "scheduled_time_end":"12:20pm",
     "call_number":"10214",
     "campus":null,
     "class_id":"S1403-20272-001",
@@ -720,7 +770,7 @@
         "CHEM W1403"
       ]
     ],
-    "scheduled_days":null,
+    "scheduled_days":"MTWR",
     "section_key":"20272CHEM1403S001",
     "type":"LECTURE"
   },
@@ -728,9 +778,9 @@
     "course_code":"CHEM S1404",
     "course_title":"GENERAL CHEMISTRY II-LECTURES",
     "course_descr":"Prerequisites: CHEM S1403 General Chemistry I Lecture or the equivalent. Topics include gases, kinetic theory of gases, states of matter: liquids and solids, chemical equilibria, acids and bases, applications of equilibria, thermochemistry and spontaneous processes (energy, enthalpy, entropy, free energy) as well as chemical kinetics and electrochemistry. The order of presentation of topics may differ from the order presented here. Students must also attend the daily morning recitations which accompany the lectures (total time block: MTWR 9:30-12:20). Registering for CHEM S1404Q will automatically register students for the recitation section. The continuation of CHEM S1403D General Chemistry I Lecture. Students who wish to take the full sequence of General Chemistry Lectures and General Chemistry Laboratory should also register for CHEM S1403D and CHEM S1500 (see below). This course is equivalent to CHEM UN1404 General Chemistry II Lecture.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Jason G Polisar",
+    "scheduled_time_start":"9:30am",
+    "scheduled_time_end":"12:20pm",
     "call_number":"10215",
     "campus":null,
     "class_id":"S1404-20272-001",
@@ -756,7 +806,7 @@
         "CHEM UN1404"
       ]
     ],
-    "scheduled_days":null,
+    "scheduled_days":"MTWR",
     "section_key":"20272CHEM1404S001",
     "type":"LECTURE"
   },
@@ -899,9 +949,9 @@
     "course_code":"CHEM S1500",
     "course_title":"GENERAL CHEMISTRY: LABORATORY",
     "course_descr":"Prerequisites: (CHEM UN1403) Introduction to basic experimental techniques in chemistry, including quantitative procedures, chemical analysis, and descriptive chemistry. To be enrolled in CHEM S1500X you must also register for CHEM S1501 Lab Lecture.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Sarah J Hansen",
+    "scheduled_time_start":"12:10pm",
+    "scheduled_time_end":"4:50pm",
     "call_number":"10220",
     "campus":null,
     "class_id":"S1500-20272-001",
@@ -922,7 +972,7 @@
         "CHEM UN1403"
       ]
     ],
-    "scheduled_days":null,
+    "scheduled_days":"MW",
     "section_key":"20272CHEM1500S001",
     "type":"LABORATORY"
   },
@@ -1051,9 +1101,9 @@
     "course_code":"CHEM S2443",
     "course_title":"ORGANIC CHEMISTRY I-LECTURES",
     "course_descr":"Prerequisites: CHEM S1403 General Chemistry I Lecture, CHEM S1404 General Chemistry II Lecture and CHEM S1500 General Chemistry Lab or their equivalents taken within the previous five years. Principles of organic chemistry. The structure and reactivity of organic molecules from the standpoint of modern theories of chemistry. Stereochemistry, reactions of organic molecules, mechanisms of organic reactions, syntheses and degradations of organic molecules, spectroscopic techniques of structure determination. Please note that students must attend a recitation for this class. Students who wish to take the full organic chemistry lecture sequence and laboratory should also register for CHEM S2444Q Organic Chemistry II Lecture and CHEM S2543Q Organic Chemistry Lab (see below). This course is equivalent to CHEM UN2443 Organic Chemistry I Lecture.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Talha Siddiqui",
+    "scheduled_time_start":"9:30am",
+    "scheduled_time_end":"12:20pm",
     "call_number":"10225",
     "campus":null,
     "class_id":"S2443-20272-001",
@@ -1081,7 +1131,7 @@
         "CHEM UN2443"
       ]
     ],
-    "scheduled_days":null,
+    "scheduled_days":"MTWR",
     "section_key":"20272CHEM2443S001",
     "type":"LECTURE"
   },
@@ -1089,9 +1139,9 @@
     "course_code":"CHEM S2444",
     "course_title":"ORGANIC CHEMISTRY II-LECTURES",
     "course_descr":"Prerequisites: CHEM S2443D Organic Chemistry I Lecture or the equivalent. The principles of organic chemistry. The structure and reactivity of organic molecules are examined from the standpoint of modern theories of chemistry. Topics include stereochemistry, reactions of organic molecules, mechanisms of organic reactions, syntheses and degradations of organic molecules, and spectroscopic techniques of structure determination. This course is a continuation of CHEM S2443D Organic Chemistry I Lecture. Please note that students must attend a recitation for this class. Students who wish to take the full organic chemistry lecture sequence and laboratory should also register for CHEM S2443D Organic Chemistry I Lecture and CHEM S2543Q Organic Chemistry Lab - see below. This course is equivalent to CHEM UN2444 Organic Chemistry II Lecture.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Talha Siddiqui",
+    "scheduled_time_start":"9:30am",
+    "scheduled_time_end":"12:20pm",
     "call_number":"10226",
     "campus":null,
     "class_id":"S2444-20272-001",
@@ -1116,7 +1166,7 @@
         "CHEM UN2444"
       ]
     ],
-    "scheduled_days":null,
+    "scheduled_days":"MTWR",
     "section_key":"20272CHEM2444S001",
     "type":"LECTURE"
   },
@@ -1124,9 +1174,9 @@
     "course_code":"CHEM S2444",
     "course_title":"ORGANIC CHEMISTRY II-LECTURES",
     "course_descr":"Prerequisites: CHEM S2443D Organic Chemistry I Lecture or the equivalent. The principles of organic chemistry. The structure and reactivity of organic molecules are examined from the standpoint of modern theories of chemistry. Topics include stereochemistry, reactions of organic molecules, mechanisms of organic reactions, syntheses and degradations of organic molecules, and spectroscopic techniques of structure determination. This course is a continuation of CHEM S2443D Organic Chemistry I Lecture. Please note that students must attend a recitation for this class. Students who wish to take the full organic chemistry lecture sequence and laboratory should also register for CHEM S2443D Organic Chemistry I Lecture and CHEM S2543Q Organic Chemistry Lab - see below. This course is equivalent to CHEM UN2444 Organic Chemistry II Lecture.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Christopher Eckdahl",
+    "scheduled_time_start":"5:35pm",
+    "scheduled_time_end":"8:05pm",
     "call_number":"10227",
     "campus":null,
     "class_id":"S2444-20272-002",
@@ -1151,7 +1201,7 @@
         "CHEM UN2444"
       ]
     ],
-    "scheduled_days":null,
+    "scheduled_days":"TR",
     "section_key":"20272CHEM2444S002",
     "type":"LECTURE"
   },
@@ -1976,9 +2026,9 @@
     "course_code":"EEEB S1001",
     "course_title":"BIODIVERSITY",
     "course_descr":"An introduction to the enormous diversity of life on Earth. From bacteria to mammals, this course will survey species diversity, with an emphasis on ecological interactions and conservation. The course will also use basics of genetics and evolutionary biology to explore how diversity is generated and maintained. No previous knowledge of science is assumed. Fulfills a science requirement for most Columbia and GS undergraduates.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Palani R Akana",
+    "scheduled_time_start":"9:00am",
+    "scheduled_time_end":"12:10pm",
     "call_number":"10205",
     "campus":null,
     "class_id":"S1001-20272-001",
@@ -1993,7 +2043,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":null,
+    "scheduled_days":"MW",
     "section_key":"20272EEEB1001S001",
     "type":"LECTURE"
   },
@@ -2001,9 +2051,9 @@
     "course_code":"EEEB S1115",
     "course_title":"THE LIFE AQUATIC",
     "course_descr":"Water covers the majority of the earth\u2019s surface but what of the life in these waters? Rivers, wetlands, lakes, estuaries and oceans provide habitat for an extraordinary diversity of animals. This course explores the amazing array of aquatic animals that occupy both freshwater and marine ecosystems as well as the natural and human activities that impact their survival. No previous knowledge of science is assumed. Fulfills the science requirement for most Columbia and GS undergraduates.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Mercer R Brugler",
+    "scheduled_time_start":"3:00pm",
+    "scheduled_time_end":"6:10pm",
     "call_number":"10207",
     "campus":null,
     "class_id":"S1115-20272-D01",
@@ -2011,14 +2061,14 @@
     "department":"Summer Session (SUMM)",
     "department_code":"EEEB",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/EEEB\/S1115-20272-D01\/",
-    "location":null,
+    "location":"ONLINE ONLY",
     "method_of_instruction":"On-Line Only",
     "open_to":null,
     "points":"3",
     "prerequisites":[
 
     ],
-    "scheduled_days":null,
+    "scheduled_days":"TR",
     "section_key":"20272EEEB1115SD01",
     "type":"LECTURE"
   },
@@ -2026,9 +2076,9 @@
     "course_code":"EEEB S1115",
     "course_title":"THE LIFE AQUATIC",
     "course_descr":"Water covers the majority of the earth\u2019s surface but what of the life in these waters? Rivers, wetlands, lakes, estuaries and oceans provide habitat for an extraordinary diversity of animals. This course explores the amazing array of aquatic animals that occupy both freshwater and marine ecosystems as well as the natural and human activities that impact their survival. No previous knowledge of science is assumed. Fulfills the science requirement for most Columbia and GS undergraduates.",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Mercer R Brugler",
+    "scheduled_time_start":"3:00pm",
+    "scheduled_time_end":"6:10pm",
     "call_number":"10208",
     "campus":null,
     "class_id":"S1115-20272-D02",
@@ -2036,14 +2086,14 @@
     "department":"Summer Session (SUMM)",
     "department_code":"EEEB",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/EEEB\/S1115-20272-D02\/",
-    "location":null,
+    "location":"ONLINE ONLY",
     "method_of_instruction":"On-Line Only",
     "open_to":null,
     "points":"3",
     "prerequisites":[
 
     ],
-    "scheduled_days":null,
+    "scheduled_days":"TR",
     "section_key":"20272EEEB1115SD02",
     "type":"LECTURE"
   },
@@ -2051,9 +2101,9 @@
     "course_code":"EEEB S3015",
     "course_title":"ANIMAL BEHAVIOR THRU FIELDWORK",
     "course_descr":"Why do birds sing? Why do wolves hunt in packs, but spiders hunt alone? Why are worker bees willing to die to protect the queen? Using evolutionary principles as the unifying theme, we will survey the study of animal behavior, including the history, basic principles, and research methods.\u00a0\n  \nFieldwork as an important component of this course.\u00a0 Through a range of approaches, students will gain familiarity with the scientific method, behavioral observation and research design.\u00a0\u00a0 Although this is listed as a 3000-level course, no prior biology experience is required. Fulfills the science requirement for most Columbia and GS undergraduates",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Malcolm Rosenthal",
+    "scheduled_time_start":"1:00pm",
+    "scheduled_time_end":"4:10pm",
     "call_number":"10209",
     "campus":null,
     "class_id":"S3015-20272-D01",
@@ -2061,14 +2111,14 @@
     "department":"Summer Session (SUMM)",
     "department_code":"EEEB",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/EEEB\/S3015-20272-D01\/",
-    "location":null,
+    "location":"ONLINE ONLY",
     "method_of_instruction":"On-Line Only",
     "open_to":null,
     "points":"3",
     "prerequisites":[
 
     ],
-    "scheduled_days":null,
+    "scheduled_days":"MW",
     "section_key":"20272EEEB3015SD01",
     "type":"LECTURE"
   },
@@ -2358,6 +2408,56 @@
     "type":"SEMINAR"
   },
   {
+    "course_code":"ENGL UN3004",
+    "course_title":"British Cinema: Documentary, Fantasy, Na",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"10323",
+    "campus":null,
+    "class_id":"W3004-20272-001",
+    "course_subtitle":"British Cinema: Documenta",
+    "department":"Summer Session (SUMM)",
+    "department_code":"ENGL",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ENGL\/W3004-20272-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20272ENGL3004W001",
+    "type":"SEMINAR"
+  },
+  {
+    "course_code":"ENGL UN3012",
+    "course_title":"Henry James and Edith Wharton",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"10324",
+    "campus":null,
+    "class_id":"W3012-20272-001",
+    "course_subtitle":"Henry James and Edith Wha",
+    "department":"Summer Session (SUMM)",
+    "department_code":"ENGL",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ENGL\/W3012-20272-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20272ENGL3012W001",
+    "type":"SEMINAR"
+  },
+  {
     "course_code":"ENGL UN3049",
     "course_title":"Victorian Crime Stoppers",
     "course_descr":"Who were the crime stoppers of the nineteenth century, a century marked by the establishment of the police force? \nIn 1829, Home Secretary Sir Robert Peel founded the Metropolitan Police, giving rise to the slang nicknames \u201cBobbies\u201d for constables in England and \u201cPeelers\u201d in Ireland, terms that are still recognized today. In this course we move from the seemingly absent institutionalized justice system in representations of crime in fiction (\nOliver Twist\n) to its codification in the press (\nThe Illustrated Police News, Penny Dreadfuls, \nand the infamous case of Jack the Ripper). This leads us to look in depth at the rise of detective fiction, sensation fiction, and the gothic in the long 19th century. From medicine, psychology, criminology to phrenology, mesmerism, and studies on hysteria, we examine scientific and pseudo-scientific discourses that framed and questioned the nature of crime, morality, policing, and the boundaries of good and evil. We consider how Edgar Allan Poe and Arthur Conan Doyle pioneered the detective genre, but also how crime appeared, not just as theft or murder, but as (proto-)crimes against humanity (\nThe Island of Doctor Moreau \nand the question of vivisection) or the denunciations of the crimes of the British empire (Joseph Conrad\u2019s \nHeart of Darkness\n). We also examine gothic and sensational reactions to crime alongside the rise of psychoanalysis, spiritualism, and questions of gender and sexuality. Throughout, the course asks students to consider\u00a0moral, ethical, and cultural questions in Victorian literature: how do literature and science construct notions of good and evil? How are race, gender, class, empire, and sexuality implicated in ideas of crime and criminality? Why were the Victorians and why are we still drawn to stories of transgression and detection?",
@@ -2505,6 +2605,56 @@
     ],
     "scheduled_days":null,
     "section_key":"20272ENGL3699W001",
+    "type":"SEMINAR"
+  },
+  {
+    "course_code":"ENGL UN3794",
+    "course_title":"Trees",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"10325",
+    "campus":null,
+    "class_id":"W3794-20272-001",
+    "course_subtitle":null,
+    "department":"Summer Session (SUMM)",
+    "department_code":"ENGL",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ENGL\/W3794-20272-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"4",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20272ENGL3794W001",
+    "type":"SEMINAR"
+  },
+  {
+    "course_code":"ENGL UN3809",
+    "course_title":"Middlemarch",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"10326",
+    "campus":null,
+    "class_id":"W3809-20272-001",
+    "course_subtitle":null,
+    "department":"Summer Session (SUMM)",
+    "department_code":"ENGL",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/ENGL\/W3809-20272-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20272ENGL3809W001",
     "type":"SEMINAR"
   },
   {
@@ -5105,7 +5255,7 @@
     "course_code":"PHIL S3350",
     "course_title":"EXISTENTIALISM",
     "course_descr":"A survey of major themes of Existentialist philosophy in Europe from the mid 19th century to the mid 20th century, this class will focus on Kierkegaard, Heidegger, and Sartre and their influences on philosophical conceptions of the human being and the form of its freedom, and the consequences of anxiety, nihilism, and despair in the face of death.",
-    "instructor":null,
+    "instructor":"Taylor Carman",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
     "call_number":"10176",
@@ -5130,7 +5280,7 @@
     "course_code":"PHIL S3601",
     "course_title":"METAPHYSICS",
     "course_descr":"This course will survey topics in contemporary metaphysics. We will focus on material objects, time, modality, causation, properties, and natural kinds. We will begin by considering what objects there are in general (ontology) and what to say about certain puzzling entities (such as holes). Then we will turn to debates about material objects and puzzles about composite objects and the notion of parthood. Next is the issue of how material objects persist over time and survive change in their parts. We shall consider two important views on persistence. We then turn to two issues related to persistence: personal identity over time, and puzzles about time travel. This will lead us into the next part of the course on modality and causation, which concerns the notions of possibility, necessity, laws of nature, and causation. We will consider different views about 'possible worlds'. We will then consider the nature of laws and causation and then turn to the problem of free will. We will look at debates in the metaphysics of properties between realists and nominalists about properties. Then we'll consider causal powers, dispositions, and natural kinds. The section will conclude with problems about the metaphysics of socially constructed kinds such as race or gender.",
-    "instructor":null,
+    "instructor":"Melissa S Fusco",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
     "call_number":"10175",
@@ -5155,7 +5305,7 @@
     "course_code":"PHIL S3751",
     "course_title":"POLITICAL PHILOSOPHY",
     "course_descr":"Six major concepts of political philosophy including authority, rights, equality, justice, liberty and democracy are examined in three different ways. First the conceptual issues are analyzed through contemporary essays on these topics by authors like Peters, Hart, Williams, Berlin, Rawls and Schumpeter. Second the classical sources on these topics are discussed through readings from Hobbes, Locke, Hume, Marx, Plato, Mill and Rousseau. Third some attention is paid to relevant contexts of application of these concepts in political society, including such political movements as anarchism, international human rights, conservative, liberal, and Marxist economic policies as well as competing models of democracy.",
-    "instructor":null,
+    "instructor":"Anthony E Garruzzo",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
     "call_number":"10177",
@@ -6251,9 +6401,9 @@
     "course_code":"RELI S2305",
     "course_title":"ISLAM",
     "course_descr":"This course is designed as an introduction to the Islamic religion, both in its pre-modern and modern manifestations. The semester begins with a survey of the central elements that unite a diverse community of Muslim peoples from a variety of geographical and cultural backgrounds. This includes a look at the Prophet and the Qur'an and the ways in which both were actualized in the development of ritual, jurisprudence, theology, and sufism\/mysticism. The course then shifts to the modern period, examining the impact of colonization and the rise of liberal secularism on the Muslim world. The tension between traditional Sunni and Shi'i systems of authority and movements for 'modernization' and\/or 'reform' feature prominently in these readings. Topics range from intellectual attempts at societal\/religious reform (e.g. Islamic Revivalism, Modernism, Progressivism) and political re-interpretations of traditional Islamic motifs (e.g. Third-Worldism and Jihadist discourse) to efforts at accommodating scientific and technological innovations (e.g. evolution, bioethics ). The class ends by examining the efforts of American and European Muslim communities to carve out distinct spheres of identity in the larger global Muslim community ( umma) through expressions of popular culture (e.g. Hip-Hop).",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Najam I Haider",
+    "scheduled_time_start":"1:00pm",
+    "scheduled_time_end":"5:00pm",
     "call_number":"10201",
     "campus":null,
     "class_id":"S2305-20272-001",
@@ -6268,7 +6418,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":null,
+    "scheduled_days":"MW",
     "section_key":"20272RELI2305S001",
     "type":"LECTURE"
   },
@@ -6276,9 +6426,9 @@
     "course_code":"RELI S2305",
     "course_title":"ISLAM",
     "course_descr":"This course is designed as an introduction to the Islamic religion, both in its pre-modern and modern manifestations. The semester begins with a survey of the central elements that unite a diverse community of Muslim peoples from a variety of geographical and cultural backgrounds. This includes a look at the Prophet and the Qur'an and the ways in which both were actualized in the development of ritual, jurisprudence, theology, and sufism\/mysticism. The course then shifts to the modern period, examining the impact of colonization and the rise of liberal secularism on the Muslim world. The tension between traditional Sunni and Shi'i systems of authority and movements for 'modernization' and\/or 'reform' feature prominently in these readings. Topics range from intellectual attempts at societal\/religious reform (e.g. Islamic Revivalism, Modernism, Progressivism) and political re-interpretations of traditional Islamic motifs (e.g. Third-Worldism and Jihadist discourse) to efforts at accommodating scientific and technological innovations (e.g. evolution, bioethics ). The class ends by examining the efforts of American and European Muslim communities to carve out distinct spheres of identity in the larger global Muslim community ( umma) through expressions of popular culture (e.g. Hip-Hop).",
-    "instructor":null,
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
+    "instructor":"Najam I Haider",
+    "scheduled_time_start":"1:00pm",
+    "scheduled_time_end":"5:00pm",
     "call_number":"10202",
     "campus":null,
     "class_id":"S2305-20272-002",
@@ -6293,7 +6443,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":null,
+    "scheduled_days":"MW",
     "section_key":"20272RELI2305S002",
     "type":"LECTURE"
   },
@@ -6848,6 +6998,31 @@
     ],
     "scheduled_days":null,
     "section_key":"20272STAT1101S002",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"STAT S1101",
+    "course_title":"INTRODUCTION TO STATISTICS",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"10322",
+    "campus":null,
+    "class_id":"S1101-20272-001",
+    "course_subtitle":"INTRODUCTION TO STATISTIC",
+    "department":"Summer Session (SUMM)",
+    "department_code":"STAT",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/S1101-20272-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20272STAT1101S001",
     "type":"LECTURE"
   },
   {
