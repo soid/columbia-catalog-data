@@ -12212,33 +12212,6 @@
     "type":"LECTURE"
   },
   {
-    "course_code":"APMA E4300",
-    "course_title":"COMPUT MATH:INTRO-NUMERCL METH",
-    "course_descr":null,
-    "instructor":"Qihao Ye",
-    "scheduled_time_start":null,
-    "scheduled_time_end":null,
-    "call_number":"18054",
-    "campus":null,
-    "class_id":"E4300-20271-V01",
-    "course_subtitle":"COMPUT MATH:INTRO-NUMERCL",
-    "department":"Video Network",
-    "department_code":"APMA",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/APMA\/E4300-20271-V01\/",
-    "location":null,
-    "method_of_instruction":"On-Line Only",
-    "open_to":[
-      "Engineering:Graduate"
-    ],
-    "points":"3",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":null,
-    "section_key":"20271APMA4300EV01",
-    "type":"LECTURE"
-  },
-  {
     "course_code":"APMA E4301",
     "course_title":"NUMERICAL METHODS\/PDE'S",
     "course_descr":"Numerical solution of differential equations, in particular partial differential equations arising in various fields of application. Presentation emphasizes finite difference approaches to present theory on stability, accuracy, and convergence with minimal coverage of alternate approaches (left for other courses). Method coverage includes explicit and implicit time-stepping methods, direct and iterative solvers for boundary-value problems.",
@@ -12615,6 +12588,33 @@
     ],
     "scheduled_days":"MW",
     "section_key":"20271APPH4300E001",
+    "type":"LECTURE"
+  },
+  {
+    "course_code":"APPH E4300",
+    "course_title":"APPLIED ELECTRODYNAMICS",
+    "course_descr":null,
+    "instructor":"Ben Zhu",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"18059",
+    "campus":null,
+    "class_id":"E4300-20271-V01",
+    "course_subtitle":null,
+    "department":"Video Network",
+    "department_code":"APPH",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/APPH\/E4300-20271-V01\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":[
+      "Engineering:Graduate"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271APPH4300EV01",
     "type":"LECTURE"
   },
   {
@@ -130969,7 +130969,7 @@
     "course_code":"MDES UN1609",
     "course_title":"HINDI FOR HERITAGE SPEAKERS II",
     "course_descr":"This is a fast-paced course that compresses two years of Hindi into one year. It is for students of South Asian background who already possess limited speaking and listening skills in Hindi or Urdu. Non-heritage students who have some exposure to Hindi or Urdu and South Asian cultures may also take this course.\n  \nIt begins with an introduction to the Devanagari Script, which enables students to acquire basic reading and writing skills. They then build on their listening and speaking skills. To achieve these goals, students are introduced to a variety of materials, including literature, newspapers, folk tales, jokes, magazine articles, films, songs, commercials, and other kinds of audiovisual materials. These texts are related to language functions in daily personal and social life situations.\n  \nIt focuses on vocabulary enrichment by exposing students to a variety of cultural topics and developing knowledge of basic Hindi grammar. By the end of the semester, students will develop productive skills in reading, writing, and speaking and will be able to:\n  \n\u2022 speak about themselves and their environment, and initiate conversations on topics of general interest.\n  \n\u2022 Understand most of the basic sentence structures of Hindi in formal and informal registers.\n  \n\u2022 Write correspondence related to daily life, letters, short essays, and compositions on various topics.\n  \n\u2022 Learn some basic vocabulary related to aspects of Indian life, such as family life, social traditions, and education.\n  \n\u2022 Initiate and sustain conversations on a range of topics related to different aspects of Indian culture, social, and family life.\n  \nOn the first day of classes, there will be an interview\/placemat test to establish the proficiency level. Please come directly to class. If accepted, the department will register you internally.",
-    "instructor":"Rakesh Ranjan",
+    "instructor":"Christine Marrewa Karwoski",
     "scheduled_time_start":"2:40pm",
     "scheduled_time_end":"3:45pm",
     "call_number":"12697",
@@ -131229,7 +131229,7 @@
     "course_code":"MDES UN2007",
     "course_title":"What is Islam? Discussion Section",
     "course_descr":"Discussion section to accompany the course, MDES UN2006 What is Islam?.",
-    "instructor":null,
+    "instructor":"Laura F Sani",
     "scheduled_time_start":"9:10am",
     "scheduled_time_end":"10:00am",
     "call_number":"14833",
@@ -131256,7 +131256,7 @@
     "course_code":"MDES UN2007",
     "course_title":"What is Islam? Discussion Section",
     "course_descr":"Discussion section to accompany the course, MDES UN2006 What is Islam?.",
-    "instructor":null,
+    "instructor":"Laura F Sani",
     "scheduled_time_start":"10:10am",
     "scheduled_time_end":"11:00am",
     "call_number":"14834",
@@ -131283,7 +131283,7 @@
     "course_code":"MDES UN2007",
     "course_title":"What is Islam? Discussion Section",
     "course_descr":"Discussion section to accompany the course, MDES UN2006 What is Islam?.",
-    "instructor":null,
+    "instructor":"Elias M Taweel",
     "scheduled_time_start":"2:10pm",
     "scheduled_time_end":"3:00pm",
     "call_number":"14835",
@@ -131310,7 +131310,7 @@
     "course_code":"MDES UN2007",
     "course_title":"What is Islam? Discussion Section",
     "course_descr":"Discussion section to accompany the course, MDES UN2006 What is Islam?.",
-    "instructor":null,
+    "instructor":"Elias M Taweel",
     "scheduled_time_start":"3:10pm",
     "scheduled_time_end":"4:00pm",
     "call_number":"14836",
@@ -131331,6 +131331,56 @@
     ],
     "scheduled_days":"R",
     "section_key":"20271MDES2007W004",
+    "type":"DISCUSSION"
+  },
+  {
+    "course_code":"MDES UN2007",
+    "course_title":"What is Islam? Discussion Section",
+    "course_descr":null,
+    "instructor":"Omar Gebril",
+    "scheduled_time_start":"12:10pm",
+    "scheduled_time_end":"1:00pm",
+    "call_number":"18057",
+    "campus":null,
+    "class_id":"W2007-20271-005",
+    "course_subtitle":"What is Islam? Disc Secti",
+    "department":"Middle Eastern, South Asian and African Studies",
+    "department_code":"MDES",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/MDES\/W2007-20271-005\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"R",
+    "section_key":"20271MDES2007W005",
+    "type":"DISCUSSION"
+  },
+  {
+    "course_code":"MDES UN2007",
+    "course_title":"What is Islam? Discussion Section",
+    "course_descr":null,
+    "instructor":"Omar Gebril",
+    "scheduled_time_start":"1:10pm",
+    "scheduled_time_end":"2:00pm",
+    "call_number":"18058",
+    "campus":null,
+    "class_id":"W2007-20271-006",
+    "course_subtitle":"What is Islam? Disc Secti",
+    "department":"Middle Eastern, South Asian and African Studies",
+    "department_code":"MDES",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/MDES\/W2007-20271-006\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"0",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"R",
+    "section_key":"20271MDES2007W006",
     "type":"DISCUSSION"
   },
   {
@@ -188431,7 +188481,7 @@
     "course_title":"READINGS IN HISTORIAL SOCIOLGY",
     "course_descr":null,
     "instructor":"Peter Bearman",
-    "scheduled_time_start":"10:10am",
+    "scheduled_time_start":"9:00am",
     "scheduled_time_end":"12:00pm",
     "call_number":"18055",
     "campus":null,
