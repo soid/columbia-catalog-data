@@ -1799,7 +1799,7 @@
   {
     "course_code":"ECON S4465",
     "course_title":"PUBLIC ECONOMICS",
-    "course_descr":null,
+    "course_descr":"Prerequisites: ECON UN3211 and ECON UN3213. Types of market failures and rationales for government intervention in the economy. Benefit-cost analysis and the theory of public goods. Positive and normative aspects of taxation. The U.S. tax structure.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -1815,7 +1815,12 @@
     "open_to":null,
     "points":"3",
     "prerequisites":[
-
+      [
+        "ECON UN3211"
+      ],
+      [
+        "ECON UN3213"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272ECON4465S001",
@@ -7424,7 +7429,7 @@
   {
     "course_code":"VIAR S3411",
     "course_title":"PRINTMAKING I",
-    "course_descr":null,
+    "course_descr":"Introduction to the fundamentals of silkscreen techniques. Students gain familiarity with the technical processes of silkscreen and are encouraged to use the processes to develop their visual language. Students are involved in a great deal of drawing for assigned projects. Portfolio required at end.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
