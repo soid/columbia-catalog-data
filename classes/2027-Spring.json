@@ -24343,6 +24343,34 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"BMEN E4000",
+    "course_title":"SPECIAL TOPICS IN BIOMEDICAL ENGINEERING",
+    "course_descr":null,
+    "instructor":"John T Vaughan",
+    "scheduled_time_start":"4:10pm",
+    "scheduled_time_end":"6:40pm",
+    "call_number":"18071",
+    "campus":null,
+    "class_id":"E4000-20271-001",
+    "course_subtitle":"Ethical Choices in Sci & Tech",
+    "department":"Biomedical Engineering",
+    "department_code":"BMEN",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/BMEN\/E4000-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Engineering:Graduate",
+      "GSAS"
+    ],
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"W",
+    "section_key":"20271BMEN4000E001",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"BMEN E4002",
     "course_title":"QUANT PHYSIOLOGY II:ORGAN SYST",
     "course_descr":"Students are introduced to a quantitative, engineering approach to cellular biology and mammalian physiology. Beginning with biological issues related to the cell, the course progresses to considerations of the major physiological systems of the human body (nervous, circulatory, respiratory, renal).",
@@ -44993,7 +45021,7 @@
     "department":"Core (A&S)",
     "department_code":"COCI",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/COCI\/C1102-20271-056\/",
-    "location":"201 80 Claremont Ave",
+    "location":"304 Uris Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
@@ -81950,7 +81978,7 @@
     "call_number":"11088",
     "campus":null,
     "class_id":"K5250-20271-001",
-    "course_subtitle":"EXTERNAL STAKEHOLDER REQ",
+    "course_subtitle":"EXTERNAL STAKEHOLDER REQU",
     "department":"Enterprise Risk Management",
     "department_code":"ERMC",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ERMC\/K5250-20271-001\/",
@@ -83863,7 +83891,9 @@
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/EXRS\/G0001-20271-002\/",
     "location":null,
     "method_of_instruction":null,
-    "open_to":null,
+    "open_to":[
+      "GSAS"
+    ],
     "points":"0",
     "prerequisites":[
 
@@ -104278,7 +104308,7 @@
     "department":"Core (A&S)",
     "department_code":"HUMA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/HUMA\/C1002-20271-059\/",
-    "location":"304 Uris Hall",
+    "location":"201 80 Claremont Ave",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
@@ -189110,7 +189140,7 @@
     "department":"Sociology",
     "department_code":"SOCI",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCI\/W3661-20271-001\/",
-    "location":"501D Knox Hall",
+    "location":"602 Lewisohn Hall",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"4",
@@ -202647,7 +202677,7 @@
     "course_code":"STAT GR5294",
     "course_title":"TOPICS IN MACHINE LEARNING AND AI",
     "course_descr":"TOPICS IN MACHINE LEARNING AND AI will provide MA Statistics students with an opportunity to study specialized areas of statistics in more depth and to meet the educational needs of a rapidly growing field.",
-    "instructor":null,
+    "instructor":"Parijat Dube",
     "scheduled_time_start":"6:10pm",
     "scheduled_time_end":"7:25pm",
     "call_number":"16640",
@@ -202676,8 +202706,8 @@
     "course_title":"TOPICS IN MACHINE LEARNING AND AI",
     "course_descr":"TOPICS IN MACHINE LEARNING AND AI will provide MA Statistics students with an opportunity to study specialized areas of statistics in more depth and to meet the educational needs of a rapidly growing field.",
     "instructor":null,
-    "scheduled_time_start":"4:10pm",
-    "scheduled_time_end":"6:40pm",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
     "call_number":"16642",
     "campus":null,
     "class_id":"G5294-20271-004",
@@ -202685,7 +202715,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/G5294-20271-004\/",
-    "location":"402 Chandler",
+    "location":null,
     "method_of_instruction":"In-Person",
     "open_to":[
       "Engineering:Graduate",
@@ -202695,7 +202725,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":"F",
+    "scheduled_days":null,
     "section_key":"20271STAT5294G004",
     "type":"LECTURE"
   },
