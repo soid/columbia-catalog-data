@@ -3203,7 +3203,7 @@
   {
     "course_code":"GERM UN2125",
     "course_title":"ACCELERATED INTER GERMAN I-II",
-    "course_descr":null,
+    "course_descr":"German S2125 is an intensive intermediate level course that covers one year of intermediate German in 6 weeks. Students are advised that this course constitutes a full-time commitment. The workload of this course is very intense and students will be expected to spend 4-6 hours studying every day outside of class and additional time on weekends. German 2125 is the equivalent of UN2101 and UN2102 and can be used to fulfill the foreign language requirement. Unless you have completed UN 1101 and 1102 or S1121, a placement test is required. The course is conducted primarily in German and emphasizes the four basic language skills plus cultural awareness. We have a very ambitious agenda which targets:\n  \n1.Speaking in a variety of modes\n a. answering and asking questions\n b. circumlocution: defining\/describing when exact words fail\n c. acting (in self-written or other) skits and role playing\n d. responding to and formulating personalized questions\n e. negotiating and communicating in German\n  \n2. Reading for a variety of purposes\n a. gathering information\n b. establishing general ideas\n c. making generalizations\n d. sequencing events\n e. interpreting information (factual and fictional)\n  \n3. Hearing\/understanding instructor, peers, audio, video and film\n  \n4. Writing\n a. exercises (from recombination and copying to open-ended creative writing)\n b. communicative activities: making lists, taking notes, writing memos, etc.\n c. two topical essays (graded holistically)\n  \n5. Cultural awareness\n a. deeper interest in German language and in the culture of German-speaking countries\n b. sensitivity to issues and problems of contemporary life in German- speaking countries\n c. familiarity with recent political events in German-speaking countries\n d. increased awareness of cultural diversity in general\n e. preparedness for those interested in studying at the Freie Universit\u00e4t Berlin\n f. viewing art exhibitions related to the culture of German- speaking countries\n  \n6. Metacognitive skills: Awareness of\u00a0the language learning process.\n a. Formulating individual strategies\n b. Formulating individual goals and reflecting on them in the course of the semester\n  \nBy the end of the semester, if you have attended all classes, completed all written and listening assignments successfully, and received a minimum grade of B on all exam",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -3219,7 +3219,16 @@
     "open_to":null,
     "points":"6",
     "prerequisites":[
-
+      [
+        "S2125"
+      ],
+      [
+        "UN2101"
+      ],
+      [
+        "UN2102",
+        "S1121"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272GERM2125V001",
