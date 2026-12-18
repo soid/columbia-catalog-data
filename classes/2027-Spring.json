@@ -991,6 +991,31 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"AERO E4460",
+    "course_title":"Enabling Technologies for Spaceflight",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":"1:10pm",
+    "scheduled_time_end":"3:40pm",
+    "call_number":"18181",
+    "campus":null,
+    "class_id":"E4460-20271-001",
+    "course_subtitle":"Enabling Technology for S",
+    "department":"Mechanical Engineering",
+    "department_code":"AERO",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/AERO\/E4460-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"T",
+    "section_key":"20271AERO4460E001",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"AERO E4810",
     "course_title":"Introduction to Human Spaceflight",
     "course_descr":"Introduction to human spaceflight from a systems engineering perspective. Historical and current space programs and spacecraft. Motivation, cost, and rationale for human space exploration. Overview of space environment needed to sustain human life and health, including physiological and psychological concerns in space habitat. Astronaut selection and training processes, spacewalking, robotics, mission operations, and future program directions. Systems integration for successful operation of a spacecraft. Highlights from current events and space research, Space Shuttle, Hubble Space Telescope, and International Space Station (ISS). Includes team design project.",
@@ -10105,7 +10130,7 @@
     "department":"Applied Analytics",
     "department_code":"APAN",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/APAN\/K5400-20271-002\/",
-    "location":"303 Hamilton Hall",
+    "location":"318 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Professional Studies"
@@ -11669,7 +11694,7 @@
     "department":"Applied Analytics",
     "department_code":"APAN",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/APAN\/K5800-20271-001\/",
-    "location":"318 Hamilton Hall",
+    "location":"303 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Professional Studies"
@@ -32907,7 +32932,7 @@
     "department":"Chemistry",
     "department_code":"CHEM",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/CHEM\/W1408-20271-001\/",
-    "location":"303 Hamilton Hall",
+    "location":"509 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Barnard College",
@@ -55346,7 +55371,7 @@
         "SIPA IA6400"
       ]
     ],
-    "scheduled_days":"W",
+    "scheduled_days":"R",
     "section_key":"20271DVGO7350UR02",
     "type":"LECTURE"
   },
@@ -70050,7 +70075,7 @@
   {
     "course_code":"ELEN E6921",
     "course_title":"TPC: AI-Driven Analog and Power IC Desig",
-    "course_descr":"The course covers surrogate models, Bayesian optimization, reinforcement learning, and LLM-based topology generation and sizing. Amplifiers and power converters are the examples",
+    "course_descr":"This course covers how AI, including machine learning and large language models, is changing analog and power integrated circuit design, with amplifiers and power converters as running examples. Topics include simulation-in-the-loop design with open-source PDKs; circuits as graphs and ML surrogate models; Bayesian optimization and reinforcement learning for circuit sizing and topology selection; generative topology synthesis with language models; and LLM agents for analog design flows. The course combines lectures, student presentations of cutting-edge papers in this emerging field, guest talks from leading researchers, and a team research project. Open to EE, CE and CS students. Topics may change from year to year.",
     "instructor":"Xin Zhang",
     "scheduled_time_start":"7:00pm",
     "scheduled_time_end":"9:30pm",
@@ -72278,7 +72303,7 @@
     "department":"Engineering",
     "department_code":"ENGI",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/ENGI\/E5004-20271-011\/",
-    "location":"407 Mathematics Building",
+    "location":"425 Pupin Laboratories",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Engineering:Graduate"
@@ -87265,7 +87290,7 @@
     "department":"Film",
     "department_code":"FILM",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/FILM\/W4935-20271-001\/",
-    "location":null,
+    "location":"511 Dodge Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
@@ -109284,6 +109309,31 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"IEOR E4313",
+    "course_title":"AI-Driven Digital Transformation",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":"4:10pm",
+    "scheduled_time_end":"6:40pm",
+    "call_number":"18182",
+    "campus":null,
+    "class_id":"E4313-20271-001",
+    "course_subtitle":"AI Digital Transformation",
+    "department":"Industrial Engineering and Operations Research",
+    "department_code":"IEOR",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/IEOR\/E4313-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":null,
+    "points":"3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"T",
+    "section_key":"20271IEOR4313E001",
+    "type":"SEMINAR"
+  },
+  {
     "course_code":"IEOR E4402",
     "course_title":"Corporate Finance, Accounting & Investme",
     "course_descr":"Interpret financial statements, build cash flow models, value projects, value companies, and make corporate finance decisions. Key topics include: cost of capital, dividend policy, debt policy, impact of taxes, shareholder\/debtholder agency costs, dual-class shares, using option pricing theory to analyze management behavior, investment banking activities, including equity underwriting, syndicated lending, venture capital, private equity investing, private equity secondaries, and capital structure arbitrage. Real-world situations will be discussed e.g. the AI buildout.",
@@ -109901,10 +109951,7 @@
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/IEOR\/E4630-20271-001\/",
     "location":"332 Uris Hall",
     "method_of_instruction":"In-Person",
-    "open_to":[
-      "Engineering:Graduate",
-      "Engineering:Undergraduate"
-    ],
+    "open_to":null,
     "points":"3",
     "prerequisites":[
 
@@ -162928,42 +162975,6 @@
     "course_code":"PHYS UN1291",
     "course_title":"GENERAL PHYSICS I LAB",
     "course_descr":"Corequisites: PHYS UN1201 This course is the laboratory for the corequisite lecture course and can be taken only during the same term as the corresponding lecture.",
-    "instructor":null,
-    "scheduled_time_start":"4:10pm",
-    "scheduled_time_end":"7:10pm",
-    "call_number":"13420",
-    "campus":null,
-    "class_id":"W1291-20271-007",
-    "course_subtitle":null,
-    "department":"Physics",
-    "department_code":"PHYS",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/PHYS\/W1291-20271-007\/",
-    "location":"5TH FLR Pupin Laboratories",
-    "method_of_instruction":"In-Person",
-    "open_to":[
-      "Barnard College",
-      "Columbia College",
-      "Engineering:Undergraduate",
-      "General Studies",
-      "Global Programs",
-      "Journalism",
-      "Professional Studies",
-      "Schools of the Arts"
-    ],
-    "points":"1",
-    "prerequisites":[
-      [
-        "PHYS UN1201"
-      ]
-    ],
-    "scheduled_days":"T",
-    "section_key":"20271PHYS1291W007",
-    "type":"LABORATORY"
-  },
-  {
-    "course_code":"PHYS UN1291",
-    "course_title":"GENERAL PHYSICS I LAB",
-    "course_descr":"Corequisites: PHYS UN1201 This course is the laboratory for the corequisite lecture course and can be taken only during the same term as the corresponding lecture.",
     "instructor":"Giuseppina C Cambareri",
     "scheduled_time_start":"7:30pm",
     "scheduled_time_end":"10:30pm",
@@ -163021,33 +163032,6 @@
     ],
     "scheduled_days":"W",
     "section_key":"20271PHYS1291W010",
-    "type":"LABORATORY"
-  },
-  {
-    "course_code":"PHYS UN1291",
-    "course_title":"GENERAL PHYSICS I LAB",
-    "course_descr":"Corequisites: PHYS UN1201 This course is the laboratory for the corequisite lecture course and can be taken only during the same term as the corresponding lecture.",
-    "instructor":"Giuseppina C Cambareri",
-    "scheduled_time_start":"4:10pm",
-    "scheduled_time_end":"7:10pm",
-    "call_number":"14345",
-    "campus":null,
-    "class_id":"W1291-20271-011",
-    "course_subtitle":null,
-    "department":"Physics",
-    "department_code":"PHYS",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/PHYS\/W1291-20271-011\/",
-    "location":"5TH FLR Pupin Laboratories",
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"1",
-    "prerequisites":[
-      [
-        "PHYS UN1201"
-      ]
-    ],
-    "scheduled_days":"W",
-    "section_key":"20271PHYS1291W011",
     "type":"LABORATORY"
   },
   {
@@ -164630,40 +164614,6 @@
     "instructor":"Giuseppina C Cambareri",
     "scheduled_time_start":"2:40pm",
     "scheduled_time_end":"3:55pm",
-    "call_number":"12221",
-    "campus":null,
-    "class_id":"W1494-20271-004",
-    "course_subtitle":"INTRO TO EXPERIMENTAL PHY",
-    "department":"Physics",
-    "department_code":"PHYS",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/PHYS\/W1494-20271-004\/",
-    "location":"428 Pupin Laboratories, Wednesday 9:30am-12:30pm 5TH FLR Pupin Laboratories",
-    "method_of_instruction":"In-Person",
-    "open_to":null,
-    "points":"3",
-    "prerequisites":[
-      [
-        "PHYS W1401"
-      ],
-      [
-        "W1402",
-        "PHYS W1493"
-      ],
-      [
-        "W1494"
-      ]
-    ],
-    "scheduled_days":"M",
-    "section_key":"20271PHYS1494W004",
-    "type":"LABORATORY"
-  },
-  {
-    "course_code":"PHYS UN1494",
-    "course_title":"INTRO TO EXPERIMENTAL PHYS-LAB",
-    "course_descr":"Prerequisites: PHYS W1401 and W1402. Laboratory work associated with the two prerequisite lecture courses. Experiments in mechanics, thermodynamics, electricity, magnetism, optics, wave motion, atomic physics, and nuclear physics. Note: Students cannot receive credit for both PHYS W1493 and W1494.",
-    "instructor":"Giuseppina C Cambareri",
-    "scheduled_time_start":"2:40pm",
-    "scheduled_time_end":"3:55pm",
     "call_number":"12222",
     "campus":null,
     "class_id":"W1494-20271-005",
@@ -165905,7 +165855,7 @@
   },
   {
     "course_code":"PLAN A4587",
-    "course_title":"URBAN TECH, INNOVATIONS & PLNG INSTITUTI",
+    "course_title":"PLANNING INSTITUTIONS AND URBAN TECHNOLO",
     "course_descr":null,
     "instructor":"Anthony P Vanky",
     "scheduled_time_start":"10:00am",
@@ -170241,7 +170191,7 @@
     "department":"Political Science",
     "department_code":"POLS",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/POLS\/W3961-20271-002\/",
-    "location":"303 Hamilton Hall",
+    "location":"509 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"4",
@@ -173489,7 +173439,7 @@
     "course_code":"PSYC BC2151",
     "course_title":"ORGANIZATIONAL PSYCHOLOGY",
     "course_descr":"Prerequisites: BC1001 or permission of the instructor. Enrollment strictly limited to 45 students; decided upon and finalized first week of classes. Introduction to behavior of individuals and small groups in work organizations. Recent theory and research emphasizing both content and research methodology. Motivation and performance, attitudes and job satisfaction, power, influence, authority, leadership, cooperation and conflict, decision making, and communications. Enrollment limited to 45; and only seniors.",
-    "instructor":"Elisabeth Mah",
+    "instructor":null,
     "scheduled_time_start":"7:40pm",
     "scheduled_time_end":"8:55pm",
     "call_number":"00655",
@@ -181023,7 +180973,7 @@
     "department":"Religion",
     "department_code":"RELI",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/RELI\/W3047-20271-001\/",
-    "location":"509 Hamilton Hall",
+    "location":"C01 80 Claremont Ave",
     "method_of_instruction":"In-Person",
     "open_to":null,
     "points":"3",
@@ -187885,7 +187835,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-013\/",
-    "location":"823 International Affairs Building",
+    "location":null,
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188128,7 +188078,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-022\/",
-    "location":"405A International Affairs Building",
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188236,7 +188186,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-026\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188326,7 +188276,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":"R",
+    "scheduled_days":"M",
     "section_key":"20271SIPA9000U029",
     "type":"WORKSHOP"
   },
@@ -188344,7 +188294,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-030\/",
-    "location":null,
+    "location":"823 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188371,7 +188321,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-031\/",
-    "location":null,
+    "location":"823 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188398,7 +188348,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-032\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188425,7 +188375,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-033\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188452,7 +188402,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-034\/",
-    "location":null,
+    "location":"823 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188479,7 +188429,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-035\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188506,7 +188456,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-036\/",
-    "location":null,
+    "location":"823 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188587,7 +188537,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-041\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188614,7 +188564,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-042\/",
-    "location":null,
+    "location":"823 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188641,7 +188591,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-044\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188668,7 +188618,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-045\/",
-    "location":null,
+    "location":"823 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188722,7 +188672,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-047\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188776,7 +188726,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-049\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188794,8 +188744,8 @@
     "course_title":"Capstone Workshop",
     "course_descr":"Prerequisite: Course Application. \nA Capstone Workshop\u00a0is a live consulting project with an external client outside of SIPA. Each workshop\u00a0partners a team of about 6 graduate students\u00a0with a faculty advisor.\u00a0The goal is to provide clients with innovative analysis and practical recommendations while SIPA students gain experience by working on a real-world problem.\u00a0A core requirement for the\u00a0Master of International Affairs (MIA),\u00a0Master of Public Administration (MPA), the workshops give students an opportunity to put learning into practice. Serving as their culminating educational experience at SIPA, students work in teams of 6-8 students under the guidance of an expert faculty advisor to work on a real-world consultancy project with an external client.\u00a0For more information, visit: \nhttps:\/\/www.sipa.columbia.edu\/sipa-education\/capstone-workshops.",
     "instructor":"Sigridur Benediktsdottir",
-    "scheduled_time_start":"5:10pm",
-    "scheduled_time_end":"7:00pm",
+    "scheduled_time_start":"10:00am",
+    "scheduled_time_end":"11:50am",
     "call_number":"10526",
     "campus":null,
     "class_id":"U9000-20271-050",
@@ -188803,7 +188753,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-050\/",
-    "location":null,
+    "location":"823 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188812,7 +188762,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":"M",
+    "scheduled_days":"T",
     "section_key":"20271SIPA9000U050",
     "type":"WORKSHOP"
   },
@@ -188830,7 +188780,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-051\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188857,7 +188807,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-052\/",
-    "location":null,
+    "location":"823 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188884,7 +188834,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-053\/",
-    "location":null,
+    "location":"823 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188911,7 +188861,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-054\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188938,7 +188888,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-055\/",
-    "location":null,
+    "location":"402B International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -188992,7 +188942,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-057\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189019,7 +188969,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-058\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189046,7 +188996,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-059\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189073,7 +189023,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-061\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189100,7 +189050,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-062\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189127,7 +189077,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-063\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189154,7 +189104,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-064\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189181,7 +189131,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-065\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189235,7 +189185,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-067\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189262,7 +189212,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-060\/",
-    "location":null,
+    "location":"823 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189343,7 +189293,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-070\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189370,7 +189320,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-071\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189397,7 +189347,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-072\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189424,7 +189374,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-073\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189451,7 +189401,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-074\/",
-    "location":null,
+    "location":"405A International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -189505,7 +189455,7 @@
     "department":"SIPA Capstone Workshop Program",
     "department_code":"SIPA",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/SIPA\/U9000-20271-076\/",
-    "location":null,
+    "location":"418 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
@@ -193082,6 +193032,56 @@
     ],
     "scheduled_days":null,
     "section_key":"20271SOCW6010T099",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T6010",
+    "course_title":"GENERALIST SOCIAL WORK PRACTICUM",
+    "course_descr":null,
+    "instructor":"Katherine K Tineo",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"18187",
+    "campus":null,
+    "class_id":"T6010-20271-015",
+    "course_subtitle":"GENERALIST SW PRACTICUM",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6010-20271-015\/",
+    "location":null,
+    "method_of_instruction":null,
+    "open_to":null,
+    "points":"4.5",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6010T015",
+    "type":"PRACTICA"
+  },
+  {
+    "course_code":"SOCW T6010",
+    "course_title":"GENERALIST SOCIAL WORK PRACTICUM",
+    "course_descr":null,
+    "instructor":"Vanessa Zeigler",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"18188",
+    "campus":null,
+    "class_id":"T6010-20271-016",
+    "course_subtitle":"GENERALIST SW PRACTICUM",
+    "department":"Social Work",
+    "department_code":"SOCW",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/SOCW\/T6010-20271-016\/",
+    "location":null,
+    "method_of_instruction":null,
+    "open_to":null,
+    "points":"4.5",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271SOCW6010T016",
     "type":"PRACTICA"
   },
   {
@@ -205331,7 +205331,7 @@
     "call_number":"14459",
     "campus":null,
     "class_id":"G5293-20271-002",
-    "course_subtitle":"Statistical Aspects of Fi",
+    "course_subtitle":"STAT FOUNDATIONS FOR DATA",
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/G5293-20271-002\/",
@@ -205410,8 +205410,8 @@
     "course_title":"TOPICS IN MACHINE LEARNING AND AI",
     "course_descr":"TOPICS IN MACHINE LEARNING AND AI will provide MA Statistics students with an opportunity to study specialized areas of statistics in more depth and to meet the educational needs of a rapidly growing field.",
     "instructor":null,
-    "scheduled_time_start":"6:10pm",
-    "scheduled_time_end":"7:25pm",
+    "scheduled_time_start":"5:10pm",
+    "scheduled_time_end":"7:55pm",
     "call_number":"16640",
     "campus":null,
     "class_id":"G5294-20271-003",
@@ -205419,7 +205419,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/G5294-20271-003\/",
-    "location":"402 Chandler",
+    "location":null,
     "method_of_instruction":"In-Person",
     "open_to":[
       "Engineering:Graduate",
@@ -205429,7 +205429,7 @@
     "prerequisites":[
 
     ],
-    "scheduled_days":"TR",
+    "scheduled_days":"F",
     "section_key":"20271STAT5294G003",
     "type":"LECTURE"
   },
@@ -206496,35 +206496,6 @@
     "type":"LECTURE"
   },
   {
-    "course_code":"STAT GU4208",
-    "course_title":"OPTIMIZATION FOR DATA SCIENCE",
-    "course_descr":"Modern statistics and machine learning rely heavily on optimization. Estimation, inference, and prediction often reduce to solving structured optimization problems such as least squares, maximum likelihood estimation, regularized regression, empirical risk minimization, and variational inference. This course introduces the optimization principles underlying modern statistical and machine learning methods. Students will study convex optimization, gradient-based algorithms, stochastic optimization, and large-scale learning problems, with applications to regression, classification, deep learning, and probabilistic modeling.",
-    "instructor":"Gabriel Young",
-    "scheduled_time_start":"2:40pm",
-    "scheduled_time_end":"3:55pm",
-    "call_number":"14420",
-    "campus":null,
-    "class_id":"G4208-20271-001",
-    "course_subtitle":"OPTIMIZATION FOR DATA SCI",
-    "department":"Statistics",
-    "department_code":"STAT",
-    "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/G4208-20271-001\/",
-    "location":"903 School of Social Work",
-    "method_of_instruction":"In-Person",
-    "open_to":[
-      "Columbia College",
-      "Engineering:Undergraduate",
-      "General Studies"
-    ],
-    "points":"3",
-    "prerequisites":[
-
-    ],
-    "scheduled_days":"MW",
-    "section_key":"20271STAT4208G001",
-    "type":"LECTURE"
-  },
-  {
     "course_code":"STAT GU4221",
     "course_title":"TIME SERIES ANALYSIS",
     "course_descr":"Prerequisites: STAT GU4205 or the equivalent. Least squares smoothing and prediction, linear systems, Fourier analysis, and spectral estimation. Impulse response and transfer function. Fourier series, the fast Fourier transform, autocorrelation function, and spectral density. Univariate Box-Jenkins modeling and forecasting. Emphasis on applications. Examples from the physical sciences, social sciences, and business. Computing is an integral part of the course.",
@@ -206996,7 +206967,7 @@
     "department":"Statistics",
     "department_code":"STAT",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/STAT\/W4294-20271-001\/",
-    "location":"603 Hamilton Hall",
+    "location":"303 Hamilton Hall",
     "method_of_instruction":"In-Person",
     "open_to":[
       "Columbia College",
@@ -215276,7 +215247,7 @@
     "course_code":"URBS UN3451",
     "course_title":"URBAN ENVIRONMENTAL JUSTICE: GENDER, RAC",
     "course_descr":"In this course we will explore urban environmental inequalities through the lens of environmental justice.\u00a0 The concept of environmental justice has risen in prominence in the language of environmental activism, politics, and policymaking. Informed by critical studies of the environment, we will address the broad question of why, for some, the environment is representational of a healthy lifestyle and source of prosperity, while for others it is a source of risk and harm. Our course of study invites students to critically analyze environmental justice case studies and to develop an understanding of the complex relationships among urban populations and the social, political, and economic processes that lead to environmental inequality. We will also explore how racism is foundational to environmental exploitation and consider why global struggles for racial justice are crucial for protecting both people and the earth. We will pay particular attention to how environmental health inequalities are linked to race, class, gender, and nation. Drawing from academic texts, films, and photo essays we will explore how urban planning and economic development policies create environmental inequalities in the US and globally.",
-    "instructor":"Elizabeth Alexander",
+    "instructor":null,
     "scheduled_time_start":"5:40pm",
     "scheduled_time_end":"6:55pm",
     "call_number":"00109",
@@ -215723,7 +215694,7 @@
     "department":"Urban and Social Policy",
     "department_code":"URSP",
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/URSP\/U7282-20271-001\/",
-    "location":"402B International Affairs Building",
+    "location":"402 International Affairs Building",
     "method_of_instruction":"In-Person",
     "open_to":[
       "SIPA"
