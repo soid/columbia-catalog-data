@@ -29686,7 +29686,7 @@
   {
     "course_code":"CEEM E3899",
     "course_title":"Research Training",
-    "course_descr":null,
+    "course_descr":"Research training course. Recommended in preparation for laboratory related research.",
     "instructor":"Xuan Di",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -29713,7 +29713,7 @@
   {
     "course_code":"CEEM E4899",
     "course_title":"Research Training",
-    "course_descr":null,
+    "course_descr":"Research training course. Recommended in preparation for laboratory related research.",
     "instructor":"Xuan Di",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -69660,7 +69660,7 @@
   {
     "course_code":"ELEN E6003",
     "course_title":"MASTER'S THESIS",
-    "course_descr":null,
+    "course_descr":"Research in an area of Electrical Engineering culminating in a verbal presentation and a written thesis document approved by the thesis instructor. Must obtain permission from a thesis instructor to enroll. Thesis projects span at least two terms: an ELEN E6001 or E6002 Advanced Project followed by the E6003 Master\u2019s Thesis with the same instructor. Students must use a department recommended format for thesis writing. Counts towards the amount of research credit in the MS program.",
     "instructor":"Homayoon Beigi",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -69676,7 +69676,13 @@
     "open_to":null,
     "points":"3",
     "prerequisites":[
-
+      [
+        "E6003"
+      ],
+      [
+        "ELEN E6001",
+        "E6002"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20271ELEN6003E036",
@@ -69871,7 +69877,7 @@
   {
     "course_code":"ELEN E6596",
     "course_title":"Topics in Smart Electric Energy",
-    "course_descr":null,
+    "course_descr":"Selected advanced topics in smart electric\u00a0energy. Content varies from year to year.",
     "instructor":null,
     "scheduled_time_start":"1:10pm",
     "scheduled_time_end":"3:40pm",
@@ -109389,7 +109395,7 @@
   {
     "course_code":"IEOR E4199",
     "course_title":"MSIEOR Quantitative Bootcamp",
-    "course_descr":null,
+    "course_descr":"Zero-credit course. Primer on quantitative and mathematical concepts. Required for all incoming MSOR and MSIE students.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -156154,7 +156160,7 @@
   {
     "course_code":"PHED BC1004",
     "course_title":"Physical Education Courses",
-    "course_descr":null,
+    "course_descr":"The Barnard Physical Education Department offers a diverse range of course activities to accommodate student interests and abilities.\u00a0 Barnard students must complete one Physical Education course during their designated semester in their First Year.\u00a0 Transfer students must complete one semester of Physical Education by the end of the Junior Year (if their transfer credit evaluation necessitates a PE course).\u00a0 There are no exemptions from the PE requirement.\u00a0 Dance technique courses, intercollegiate athletic teams, and some Columbia clubs also fulfill the Physical Education requirement and have different registration procedures.\u00a0 Students should contact the Physical Education Department Chair with any questions.",
     "instructor":"Rebecca Bliss",
     "scheduled_time_start":"9:00am",
     "scheduled_time_end":"9:50am",
@@ -169317,7 +169323,7 @@
   {
     "course_code":"POLS GU4731",
     "course_title":"GAME THEORY & POL THEORY-DISC",
-    "course_descr":null,
+    "course_descr":"This is the required discussion section for POLS GU4730.",
     "instructor":"Disha Ghatak",
     "scheduled_time_start":"12:10pm",
     "scheduled_time_end":"1:00pm",
@@ -169333,7 +169339,9 @@
     "open_to":null,
     "points":"0",
     "prerequisites":[
-
+      [
+        "POLS GU4730"
+      ]
     ],
     "scheduled_days":"F",
     "section_key":"20271POLS4731W002",

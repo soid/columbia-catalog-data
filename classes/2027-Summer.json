@@ -202,7 +202,7 @@
   {
     "course_code":"AHIS S3792",
     "course_title":"Encountering Indian Art in New York: His",
-    "course_descr":null,
+    "course_descr":"This six-week course explores the historical trajectories of modern and contemporary Indian art, situating its development within the wider contexts of South Asia and its diasporas. Taking New York City as its extended classroom, the seminar investigates not only the artistic movements, individual practices, and historical circumstances that have shaped Indian art, but also the institutional, economic, and transnational processes through which it has acquired international visibility and significance.\n  \nConceived as an intensive summer seminar rather than a comprehensive survey, the course focuses on select moments of making and rupture\u2014from colonial visual culture and the emergence of Indian modernism to contemporary art and diasporic practices. We will consider how artists have negotiated questions of tradition and modernity, nationalism and identity, abstraction, political memory, gender, and migration, situating their work within broader South Asian and international contexts. Alongside these art-historical questions, we will examine how Indian art has been collected, exhibited, interpreted, and circulated internationally. We will pay particular attention to the roles of museums, galleries, collectors, and auction houses in shaping visibility, value, and art-historical narratives.\n  \nThrough visits to New York museums and galleries, close examination of artworks in study rooms, and conversations with artists, curators, and art-market professionals, students will engage directly with the objects, institutions, and networks through which Indian art is collected, exhibited and (re) interpreted.",
     "instructor":"Tara Kuruvilla",
     "scheduled_time_start":"1:00pm",
     "scheduled_time_end":"4:10pm",
@@ -227,7 +227,7 @@
   {
     "course_code":"AHIS S4506",
     "course_title":"Italian Renaissance Art for the Gilded A",
-    "course_descr":null,
+    "course_descr":"With instructional site visits to the Frick Collection, its Archive and Photo Archive, the Metropolitan Museum, the Morgan Library, and Christies, this course examines the lives of objects as they travelled in the late nineteenth century from dealers in Italy to Gilded Age buyers in New York.\u00a0 You will \u201cadopt\u201d an object from one of these collections and investigate its history, making use of relevant archives, photo archives, historical newspapers, auction catalogues.\u00a0 You will have the opportunity to meet with its curator to examine the work firsthand.\u00a0 We will look into the many ways in which objects are judged through provenance and art historical research, connoisseurship, and forensic resources.\u00a0 No Prerequisites.",
     "instructor":"Lynn Catterson",
     "scheduled_time_start":"1:00pm",
     "scheduled_time_end":"4:10pm",
@@ -2540,7 +2540,7 @@
   {
     "course_code":"ENGL UN3005",
     "course_title":"Reading Toni Morrison   s Trilogy: Belov",
-    "course_descr":null,
+    "course_descr":"This class is a deep reading and critical analysis of three of Toni Morrison\u2019s novels that were written as a trilogy: Beloved (1987), Jazz (1992), and Paradise (1997). As a group, these novels span over one hundred years of American history, from slavery, Reconstruction, the Great Migration, and Harlem Renaissance, to the 1970s, post-Civil Rights and Black Power Movements. Morrison herself indicated that this trilogy is designed to explore the challenges and joys of excessive love\u2014 love of a child, love of another, and love of community. This multi-part discussion of intraracial love will be placed in a productive tension with a conversation about other forms of recognition\/regard denied and afforded Black people in America. We will read these novels alongside critical explorations of them individually and as a trilogy, paying particular attention to Namwali Serpell\u2019s recent book On Morrison. In addition, we will also explore Morrison\u2019s work as a cultural historian in The Black Book, as well as her literary critical voice in her many essays (ex. The Source of Self-Regard).",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -2565,7 +2565,7 @@
   {
     "course_code":"ENGL UN3006",
     "course_title":"Zora Neale Hurston and Langston Hughes i",
-    "course_descr":null,
+    "course_descr":"Zora Neale Hurston and Langston Hughes in the 1920s explores the cultural history and aesthetic debates that animated the Harlem Renaissance through the work (poetry, fiction, essays, plays) that Hurston and Hughes wrote and published during that time. As Barnard and Columbia students, they juggled student life in Morningside Heights, and the joys and challenges of being major players in an artistic movement that changed African American and American culture. The best of friends and collaborators, they navigated the demands of being artists and representatives of \u201cthe race\u201d in similar and different ways; they worked together to shape the Renaissance according to their radical visions until they famously fell out in the early 1930s. The goal of this class is to plot their individual and shared artistic growth and\n experimentation during a signal moment in American history\u2013 when \u201cthe Negro was in vogue.\u201d",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -3612,7 +3612,7 @@
   {
     "course_code":"HIST UN2654",
     "course_title":"Latin American Civilization II",
-    "course_descr":null,
+    "course_descr":"This course is intended to offer a survey of the history of Latin America through two centuries.\u00a0 Topics will include colonialism and emancipation, nation building, urbanization and demographic growth, mass politics and populism, Cold War and revolutionary movements, neoliberal reform and resistance movements, including those focused on indigenous and women\u2019s rights.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -3637,7 +3637,7 @@
   {
     "course_code":"HIST UN3970",
     "course_title":"History of the Climate Crisis",
-    "course_descr":null,
+    "course_descr":"Current patterns of economic growth are no longer environmentally sustainable. Global industrialization and the associated transference of carbon from the ground to the air are leading to a rapid exhaustion of resources and a warming of the planet. These changes have triggered a set of dangerous climactic transformations that are likely to cause massive ecological disruptions and disturbances of food production systems. These changes, in turn, might have a profound impact on poverty, migration, and geopolitics. To better understand how we have arrived at the present predicament, this seminar explores the history of how social and economic theorists have conceptualized the interaction between the economy and nature. The focus will be on the relationship between economic growth and environmental sustainability. The course begins in the Renaissance and traces the evolution of the nature\/economy nexus to the present.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4862,7 +4862,7 @@
   {
     "course_code":"MATH GU4941",
     "course_title":"INTRO TO MODERN ALGEBRA I-REC",
-    "course_descr":null,
+    "course_descr":"Recitation section for MATH GU4041 Intro to Modern Algebra I.\n Students must register for both GU4041 and GU4941.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4878,7 +4878,13 @@
     "open_to":null,
     "points":"0",
     "prerequisites":[
-
+      [
+        "GU4941"
+      ],
+      [
+        "MATH GU4041",
+        "GU4041"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272MATH4941W001",
@@ -4887,7 +4893,7 @@
   {
     "course_code":"MATH GU4961",
     "course_title":"INTRO TO MODERN ANALYSIS I-REC",
-    "course_descr":null,
+    "course_descr":"Recitation section for MATH GU4061 Intro to Modern Analysis I.\n Students must register for both GU4061 and GU4961.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -4903,7 +4909,13 @@
     "open_to":null,
     "points":"0",
     "prerequisites":[
-
+      [
+        "GU4961"
+      ],
+      [
+        "MATH GU4061",
+        "GU4061"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20272MATH4961W001",
@@ -6739,7 +6751,7 @@
   {
     "course_code":"RELI UN2080",
     "course_title":"Intro to Africana Religious Studies",
-    "course_descr":null,
+    "course_descr":"Africana Religious Studies is a field that extends key developments in the study of black religion. This approach uses social scientific and historical research in black religion alongside Africanist critiques of Western epistemologies and the Christian overdetermination of the study of black religion. This course offers an introduction to key issues and debates shaping this field and highlights the trajectories of thinking black religion in terms that complicate standard narrations of continental and diasporic religions of African-descended peoples. The class examines the myths and histories of black religion that Africana Religious Studies interrogates and considers the creative methods employed to focus on the everyday practices and rituals that shape black approaches to life and death, power and politics, and the material cultures that make spirituality and significance in a racialized world.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -8063,7 +8075,7 @@
   {
     "course_code":"YIDD UN3520",
     "course_title":"MAGIC & MONSTERS IN YIDD LIT",
-    "course_descr":null,
+    "course_descr":"A Serious Man\n, the 2009 movie by the Coen Brothers opens with a Yiddish folk tale featuring a dybbuk.\u00a0 Dybbuks, golems, magicians, and monsters haunt not\u00a0 only Yiddish literature\u00a0 but also\u00a0 the contemporary\u00a0 cinema, as illustrated by such recent films as \nThe Unborn, The Possession\n, \nDemon\n, and \nDybbuk. \nWhy are we\u00a0 so attracted to dybbuks and spirit possession in the twenty-first century? This course will focus on magic,\u00a0 monsters,\u00a0 dybbuks,\u00a0 demons,\u00a0 and\u00a0 golems\u00a0 in\u00a0 Yiddish\u00a0 literature\u00a0 and\u00a0 beyond,\u00a0 including\u00a0 film\u00a0 and\u00a0 popular\u00a0 culture.\u00a0 Although\u00a0 Yiddish literature\u00a0 will\u00a0 be the focus\u00a0 of\u00a0 this\u00a0 course,\u00a0 the\u00a0 primary\u00a0 texts\u00a0 will\u00a0 engage\u00a0 with\u00a0 Jewish\u00a0 cultures\u00a0 set in\u00a0 various geographical\u00a0 contexts. We will approach\u00a0 the\u00a0 supernatural motif\u00a0 from\u00a0 the\u00a0 perspective of gender, body, memory and trauma studies, and will explore the questions of the collective\u00a0 cultural imaginary.\u00a0\u00a0\n  \nThis course aims to encourage students to discuss and critically engage with the various texts and films\u00a0 listed on the syllabus in an attempt to answer the following questions: In what ways do these works explore,\u00a0 interrogate with, and reflect on human experience, and trauma in particular? What do they tell us about the\u00a0 powers of good and evil? How relevant are they in the twenty-first century? The course puts emphasis on\u00a0 developing the skills of critical, analytical, and abstract thinking in relation to the discussed works, as well\u00a0 as the ability to express that critical thinking in writing. Students will also require archival research skills.\u00a0\n  \nThis course is part of the digital humanities project (winner of the Provost\u2019s Grant for Innovative Course\u00a0 Design) that\u00a0 focuses\u00a0 on\u00a0 building\u00a0 an\u00a0 online\u00a0 archive\u00a0 as\u00a0 a\u00a0 way\u00a0 of\u00a0 meaningful\u00a0 engagement\u00a0 with\u00a0 the\u00a0 past.\u00a0 Students will engage in archival research in order to create encyclopedia-style entries for publication on\u00a0 the\u00a0 Dybbuk\u00a0 Archives website.\u00a0\n  \nNo\u00a0 knowledge\u00a0 of\u00a0 Yiddish\u00a0 required;\u00a0 all\u00a0 texts\u00a0 will\u00a0 be\u00a0 taught\u00a0 in\u00a0 English\u00a0 translation.",
     "instructor":null,
     "scheduled_time_start":null,
     "scheduled_time_end":null,
