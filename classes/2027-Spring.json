@@ -17738,10 +17738,7 @@
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/BIDO\/K5030-20271-D01\/",
     "location":"ONLINE ONLY",
     "method_of_instruction":"On-Line Only",
-    "open_to":[
-      "GSAS",
-      "Professional Studies"
-    ],
+    "open_to":null,
     "points":"3",
     "prerequisites":[
 
@@ -17766,10 +17763,7 @@
     "link":"https:\/\/doc.sis.columbia.edu\/subj\/BIDO\/K5040-20271-D01\/",
     "location":"ONLINE ONLY",
     "method_of_instruction":"On-Line Only",
-    "open_to":[
-      "GSAS",
-      "Professional Studies"
-    ],
+    "open_to":null,
     "points":"3",
     "prerequisites":[
 
@@ -40413,6 +40407,33 @@
     "type":"LECTURE"
   },
   {
+    "course_code":"CIEN E4148",
+    "course_title":"Construction Engineering and Management",
+    "course_descr":null,
+    "instructor":null,
+    "scheduled_time_start":"12:30pm",
+    "scheduled_time_end":"3:00pm",
+    "call_number":"18296",
+    "campus":null,
+    "class_id":"E4148-20271-001",
+    "course_subtitle":"CEM Industry Field Studie",
+    "department":"Civil Engineering and Engineering Mechanics",
+    "department_code":"CIEN",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/CIEN\/E4148-20271-001\/",
+    "location":null,
+    "method_of_instruction":"In-Person",
+    "open_to":[
+      "Engineering:Graduate"
+    ],
+    "points":"1-3",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":"F",
+    "section_key":"20271CIEN4148E001",
+    "type":"LECTURE"
+  },
+  {
     "course_code":"CIEN E4150",
     "course_title":"LEADERSHIP IN DESIGN & CONSTRUCTION",
     "course_descr":"Introduces and employs various tools, concepts, and analytical frameworks to enhance students\u2019 ability to define and analyze leadership issues. In-depth analysis of the leadership literature and practical situational immersion using industry case studies. Multiple guest lecturers from the private and public sectors throughout the semester. Term project exploring leadership challenges in the design and construction industry.",
@@ -57808,6 +57829,33 @@
     ],
     "scheduled_days":null,
     "section_key":"20271EAEE9800E002",
+    "type":"INDEPENDENT"
+  },
+  {
+    "course_code":"EAEE E9800",
+    "course_title":"DOCTORAL RESEARCH INSTRUCTION",
+    "course_descr":null,
+    "instructor":"Upmanu Lall",
+    "scheduled_time_start":null,
+    "scheduled_time_end":null,
+    "call_number":"18295",
+    "campus":null,
+    "class_id":"E9800-20271-501",
+    "course_subtitle":"DOCTORAL RESEARCH INSTRUC",
+    "department":"Video Network",
+    "department_code":"EAEE",
+    "link":"https:\/\/doc.sis.columbia.edu\/subj\/EAEE\/E9800-20271-501\/",
+    "location":null,
+    "method_of_instruction":"On-Line Only",
+    "open_to":[
+      "Engineering:Graduate"
+    ],
+    "points":"0-12",
+    "prerequisites":[
+
+    ],
+    "scheduled_days":null,
+    "section_key":"20271EAEE9800E501",
     "type":"INDEPENDENT"
   },
   {
