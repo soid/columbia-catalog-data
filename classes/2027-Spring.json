@@ -18282,7 +18282,7 @@
   {
     "course_code":"BIET PS5998",
     "course_title":"INDEPENDENT STUDY",
-    "course_descr":null,
+    "course_descr":"Various Independent Study opportunities available upon Program approval.\u00a0 Course points may range from 1.5 to 3, depending upon the nature and scope of the project.",
     "instructor":"Robert L Klitzman",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -40546,7 +40546,7 @@
   {
     "course_code":"CIEN E4148",
     "course_title":"Construction Engineering and Management",
-    "course_descr":null,
+    "course_descr":"Expose students to various aspects of project management in the construction industry, enhance learning experience with real-world challenges and prepare for internships and future employment. Run for two semesters. First semester focuses on Traditional Project Management, and second semester focuses on Agile Project Management. For class project, development of a Project Management Plan (PMP) and an Operations Dashboard based on real-life examples of contracts (traditional project management) and operational excellence initiatives (agile project management).",
     "instructor":null,
     "scheduled_time_start":"12:30pm",
     "scheduled_time_end":"3:00pm",
@@ -51440,7 +51440,7 @@
   {
     "course_code":"CSOR W4231",
     "course_title":"ANALYSIS OF ALGORITHMS I",
-    "course_descr":null,
+    "course_descr":"Prerequisites: (COMS W3134 or COMS W3136COMS W3137) and (COMS W3203) Introduction to the design and analysis of efficient algorithms. Topics include models of computation, efficient sorting and searching, algorithms for algebraic problems, graph algorithms, dynamic programming, probabilistic methods, approximation algorithms, and NP-completeness.",
     "instructor":"Eleni Drinea",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -51458,7 +51458,16 @@
     ],
     "points":"3",
     "prerequisites":[
-
+      [
+        "COMS W3134",
+        "COMS W3136"
+      ],
+      [
+        "COMS W3137"
+      ],
+      [
+        "COMS W3203"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20271CSOR4231WV01",
@@ -57971,7 +57980,7 @@
   {
     "course_code":"EAEE E9800",
     "course_title":"DOCTORAL RESEARCH INSTRUCTION",
-    "course_descr":null,
+    "course_descr":"A candidate for the Eng.Sc.D. degree in mineral engineering must register for 12 points of doctoral research instruction. Registration in EAEE E9800 may not be used to satisfy the minimum residence requirement for the degree.",
     "instructor":"Upmanu Lall",
     "scheduled_time_start":null,
     "scheduled_time_end":null,
@@ -57989,7 +57998,9 @@
     ],
     "points":"0-12",
     "prerequisites":[
-
+      [
+        "EAEE E9800"
+      ]
     ],
     "scheduled_days":null,
     "section_key":"20271EAEE9800E501",
@@ -59485,7 +59496,7 @@
   {
     "course_code":"ECON GR5005",
     "course_title":"MICROECONOMIC ANALYSIS II-DISC",
-    "course_descr":null,
+    "course_descr":"Corequisites: ECON GR5215 Discussion Section for Economics MA Course Microeconomics Analysis II.",
     "instructor":"Bowen You",
     "scheduled_time_start":"2:00pm",
     "scheduled_time_end":"3:30pm",
@@ -59503,7 +59514,9 @@
     ],
     "points":"0",
     "prerequisites":[
-
+      [
+        "ECON GR5215"
+      ]
     ],
     "scheduled_days":"T",
     "section_key":"20271ECON5005G001",
@@ -59512,7 +59525,7 @@
   {
     "course_code":"ECON GR5005",
     "course_title":"MICROECONOMIC ANALYSIS II-DISC",
-    "course_descr":null,
+    "course_descr":"Corequisites: ECON GR5215 Discussion Section for Economics MA Course Microeconomics Analysis II.",
     "instructor":"Zihao Li",
     "scheduled_time_start":"10:00am",
     "scheduled_time_end":"11:30am",
@@ -59530,7 +59543,9 @@
     ],
     "points":"0",
     "prerequisites":[
-
+      [
+        "ECON GR5215"
+      ]
     ],
     "scheduled_days":"F",
     "section_key":"20271ECON5005G002",
@@ -70248,7 +70263,7 @@
   {
     "course_code":"ELEN E6595",
     "course_title":"Topics in Smart Electric Energy",
-    "course_descr":null,
+    "course_descr":"Selected advanced topics in smart electric\u00a0energy. Content varies from year to year.",
     "instructor":null,
     "scheduled_time_start":"1:10pm",
     "scheduled_time_end":"3:40pm",
